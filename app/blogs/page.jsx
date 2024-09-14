@@ -1,5 +1,8 @@
 import React from 'react'
 import Image from '../../components/Image'
+import Input from '../../components/Input'
+
+import { FaYoutube , FaFacebookSquare ,FaPinterest,FaInstagram,FaTwitter,FaPlus} from "react-icons/fa";
 
 const HeadingAndText = ({heading1,desc,heading2})=>{
   return (<>
@@ -56,7 +59,32 @@ const page = () => {
     </div>
 
     <div>
-      <div></div>
+      <div className='text-center'>
+        <HeadingAndText heading1={'Follow :'}/>
+      </div>
+
+      <div className='border-2 border-black text-2xl flex justify-center gap-3'>
+      <FaTwitter  />
+      <FaInstagram />
+      <FaPinterest />
+      <FaYoutube />
+      <FaFacebookSquare />
+      <FaPlus />
+      </div>
+
+      <div>
+      <div className='text-center '>
+        <HeadingAndText heading1={'Subscribe'} desc={"We ll keep you updated with travel news, inspiration and giveaway"}/>
+      </div>
+
+<div>
+<form action="">
+<Input type={'text'} name={'name'} id={'name'} placeholder={'Enter your name'} value={''} required={false} />
+</form>
+
+</div>
+
+      </div>
     </div>
 </>
   )
