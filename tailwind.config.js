@@ -12,6 +12,9 @@ module.exports = {
         foreground: "var(--foreground)",
         heading:'#FFAB00'
       },
+      boxShadow: {
+        'custom1': '0px 5px 15px rgba(0, 0, 0, 0.35)',
+      },
     },
   },
   plugins: [],
