@@ -12,7 +12,7 @@ const Page = () => {
     console.log('Button clicked!');
   };
   return (
-    <div className="px-6 py-8">
+    <div className="px-6 py-8 z-10">
       {/* Hero Section */}
       <Hero />
       {/* Features Section */}

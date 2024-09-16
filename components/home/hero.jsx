@@ -71,7 +71,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full">
+    <div className="z-20 border bg-black h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full">
       {/* Left Section */}
       <motion.div
         ref={leftRef}
@@ -110,16 +110,17 @@ const Hero = () => {
 
       {/* Right Section */}
       <motion.div
-        ref={rightRef}
-        className="w-full md:w-1/2 p-4 flex justify-center items-center"
+        ref={leftRef}
+        className="z-10 relative border bg-black w-full md:w-1/2 p-4 flex justify-center items-center"
         initial={{ x: 200, opacity: 0 }}
+        
         animate={rightControls}
         transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
       >
         <img
           src="/home/hero.png"
           alt="Right Side Image"
-          className="max-w-full h-fit object-cover"
+          className="relative  max-w-full h-fit object-cover"
           style={{
             animation: 'float 3s ease-in-out infinite',
           }}

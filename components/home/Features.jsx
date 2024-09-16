@@ -14,43 +14,6 @@ const cardData = [
   { icon: 'FaPencilRuler', heading: 'Pixel-Perfect Precision', description: 'Designs crafted with meticulous attention to detail.' },
 ];
 
-const keyframes = `
-  @keyframes snatchLeft {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-10px); }
-  }
-  @keyframes snatchUp {
-    0% { transform: translateY(0); }
-    100% { transform: translateY(-10px); }
-  }
-  @keyframes snatchRight {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(10px); }
-  }
-
-  .card-hover-left:hover {
-    animation: snatchLeft 0.3s ease-in-out;
-    background-color: #ffab00;
-    color: #1992B2; /* Icon color */
-  }
-
-  .card-hover-up:hover {
-    animation: snatchUp 0.3s ease-in-out;
-    background-color: #ffab00;
-    color: #1992B2; /* Icon color */
-  }
-
-  .card-hover-right:hover {
-    animation: snatchRight 0.3s ease-in-out;
-    background-color: #ffab00;
-    color: #1992B2; /* Icon color */
-  }
-`;
-
-const style = document.createElement('style');
-style.innerHTML = keyframes;
-document.head.appendChild(style);
-
 const Features = () => {
   const [number, setNumber] = useState(200);
   const [hover, setHover] = useState(false);
@@ -97,10 +60,54 @@ const Features = () => {
     }
   }, [inView, controls]);
 
+  // Ensure that the style element is added only in the browser
+  useEffect(() => {
+    const keyframes = `
+      @keyframes snatchLeft {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-10px); }
+      }
+      @keyframes snatchUp {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-10px); }
+      }
+      @keyframes snatchRight {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(10px); }
+      }
+
+      .card-hover-left:hover {
+        animation: snatchLeft 0.3s ease-in-out;
+        background-color: #ffab00;
+        color: #1992B2; /* Icon color */
+      }
+
+      .card-hover-up:hover {
+        animation: snatchUp 0.3s ease-in-out;
+        background-color: #ffab00;
+        color: #1992B2; /* Icon color */
+      }
+
+      .card-hover-right:hover {
+        animation: snatchRight 0.3s ease-in-out;
+        background-color: #ffab00;
+        color: #1992B2; /* Icon color */
+      }
+    `;
+
+    const style = document.createElement('style');
+    style.innerHTML = keyframes;
+    document.head.appendChild(style);
+
+    return () => {
+      // Cleanup the style element when the component is unmounted
+      document.head.removeChild(style);
+    };
+  }, []);
+
   const handleClick = () => {
     alert('Button clicked!');
   };
-
   return (
     <div className="flex flex-col-reverse md:flex-row gap-4">
       {/* Left Section */}
