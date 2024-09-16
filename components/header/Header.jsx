@@ -15,9 +15,9 @@ const Header = () => {
 
   return (
     <div>
-      <div className="flex flex-wrap place-items-center z-[90000000]">
-        <section className="relative mx-auto">
-          <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-screen py-4 backdrop-blur-md backdrop-brightness-110">
+      <div className="flex flex-wrap place-items-center z-[90000000] w-full">
+        <section className="relative mx-auto w-full">
+          <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
               <div className="text-3xl font-bold font-heading" href="#">
                 <div className="xl:h-16 lg:h-15 sm:h-10 h-10 ">
