@@ -1,13 +1,11 @@
 // Input.js
-
 import React from 'react';
 
-const Input = ({ label, type, name, value, onChange, required, placeholder }) => {
+const Input = ({ label, type, name, value, onChange, required, placeholder,Size }) => {
   return (
-    <div className="input-component">
+    <div className={`${Size} mx-auto`}>
       {label && <label htmlFor={name}>{label}</label>}
-      <input
-
+      <input  className="w-full p-4  border-2 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
         type={type}
         name={name}
         id={name}
@@ -16,8 +14,6 @@ const Input = ({ label, type, name, value, onChange, required, placeholder }) =>
     
         placeholder={placeholder}
         {...(required ? { required: true } : {})}
-     className='rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500  p-4'
- style={{width:'100%',border:"1px solid grey" }}
       />
     </div>
   );
