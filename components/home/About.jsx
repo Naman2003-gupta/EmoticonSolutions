@@ -13,7 +13,7 @@ const cardData = [
 ];
 
 const About = () => {
-  const [currentIcon, setCurrentIcon] = useState(cardData[0]?.icon || null); // Default to first card's icon
+  const [currentIcon, setCurrentIcon] = useState(cardData[0]?.icon || null);
   const controls = useAnimation();
 
   useEffect(() => {
@@ -22,41 +22,27 @@ const About = () => {
       const indicator = document.querySelector('.indicator');
       const scrollHeight = document.documentElement.scrollHeight;
       const clientHeight = document.documentElement.clientHeight;
-      const scrollTop = window.scrollY || window.pageYOffset;
-  
-      // Calculate the percentage of scroll
-      const scrollPercent = (scrollTop / (scrollHeight - clientHeight)) * 100;
-  
-      // Determine the current card index based on scroll position
+      const scrollTop = window.scrollY;
+
+      const offset = 520;
+      const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 100;
+      const boundedScrollPercent = Math.max(0, Math.min(100, scrollPercent));
       const numCards = cardData.length;
-      const cardHeight = clientHeight / numCards; // Adjust based on how much height each card occupies
-  
-      const index = Math.floor(scrollPercent / (100 / numCards)); // Correctly map percentage to card index
+      const index = Math.floor(boundedScrollPercent / (100 / numCards));
+
       setCurrentIcon(cardData[Math.min(index, numCards - 1)]?.icon || null);
-  
-      // Set the height of the timeline bar
-      if (bar) bar.style.height = `${scrollPercent}%`;
-  
-      // Calculate and set the top position of the indicator
+
+      if (bar) bar.style.height = `${boundedScrollPercent}%`;
       if (indicator) {
         const barHeight = bar.getBoundingClientRect().height;
-        const maxIndicatorTop = barHeight - indicator.clientHeight; // Calculate the max position based on bar height
-        const indicatorTop = (scrollPercent / 100) * maxIndicatorTop; // Set position proportional to scroll percent
-        indicator.style.top = `${Math.min(indicatorTop, maxIndicatorTop)}px`; // Ensure it doesn't overflow
+        const maxIndicatorTop = barHeight - indicator.clientHeight;
+        indicator.style.top = `${maxIndicatorTop}px`;
       }
     };
-  
+
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-  
-
-    // Initially set the correct icon
-  //   setCurrentIcon(cardData[0]?.icon);
-
-  //   window.addEventListener('scroll', handleScroll);
-  //   return () => window.removeEventListener('scroll', handleScroll);
-  // }, []);
 
   useEffect(() => {
     controls.start({ opacity: 1, x: 0, transition: { duration: 0.6 } });
@@ -65,7 +51,8 @@ const About = () => {
   return (
     <div className="text-white mt-20 relative">
       <div className="relative max-w-4xl mx-auto z-10">
-        <div className="relative flex flex-col items-center">
+        {/* For md and above */}
+        <div className="hidden md:flex relative flex-col items-center">
           {/* Vertical Bar */}
           <div className="absolute timeline-bar bg-[#00abf0] w-[4px] top-0 left-1/2 transform -translate-x-1/2"></div>
 
@@ -87,13 +74,44 @@ const About = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 <div
-                  className={`text-box bg-gray-100 text-black rounded-lg border-[${card.color}] w-64 h-64 flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white hover:shadow-[0_8px_24px_rgba(0,0,255,0.5)]`}
+                  className={`text-box bg-gray-100 text-black px-[2vw] py-[1vw] rounded-lg border-[${card.color}] w-64 h-auto flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white hover:shadow-[0_8px_24px_rgba(0,0,255,0.5)]`}
                 >
                   {/* Icon */}
                   <div
                     className="flex items-center justify-center text-4xl"
                     style={{ color: card.color }}
                   >
+                    {card.icon}
+                  </div>
+                  {/* Content */}
+                  <div className="text-center">
+                    <h2 className={`text-[${card.color}] text-xl font-bold mb-2`}>{card.title}</h2>
+                    <p>{card.description}</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
+        {/* For sm view */}
+        <div className="flex flex-row md:hidden">
+          {/* Timeline Bar on Left */}
+          <div className="timeline-bar bg-[#00abf0] w-[4px] h-full mt-8"></div>
+
+          {/* Cards on the Right */}
+          <div className="flex flex-col w-full pl-4">
+            {cardData.map((card, index) => (
+              <motion.div
+                key={index}
+                className="py-4 flex items-center transition-transform duration-300 transform hover:scale-105 hover:cursor-pointer"
+                initial={{ opacity: 0, x: 100 }}
+                animate={controls}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+              >
+                <div className={`text-box bg-gray-100 text-black rounded-lg border-[${card.color}] w-full flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white`}>
+                  {/* Icon */}
+                  <div className="flex items-center justify-center text-4xl" style={{ color: card.color }}>
                     {card.icon}
                   </div>
                   {/* Content */}
