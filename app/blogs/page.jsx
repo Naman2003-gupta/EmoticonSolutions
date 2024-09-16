@@ -7,24 +7,27 @@ import { ST } from 'next/dist/shared/lib/utils';
 
 const HeadingAndText = ({heading1,desc,heading2,Size,color1,color2})=>{
   return (<>
-      <div className={ `text-center flex flex-col text-4xl font-extrabold gap-2`}>
-        <span className={`${color1}`}>{heading1}
-          <span className={` ${color2}`}>{heading2}</span>
+      <div className={ `text-center flex flex-col gap-2 `}>
+     <div className='flex justify-center gap-4 text-4xl font-extrabold text-heading'>
+     <span className={`${color1} `}>{heading1}
           </span>
+          <span className={` ${color1}`}>{heading2}</span>
+
      
       </div>
-      <div className='text-center'>
-        <span>{desc}</span>
+      <div className='text-center text-blue-500'>
+        <span className={`${color2}`}>{desc}</span>
       </div>
+           </div>
   </>)
 }
 
 const Stylebar = ({title})=>{
   return (<>
    <div className='flex  justify-center items-center gap-2'>
-    <div className=" border-b w-[35%] border-black "></div>
-   <div className=''>
-   <HeadingAndText desc={title}/>
+    <div className="border-b w-[35%] border-black "></div>
+   <div className='text-blue-500 font-bold text-lg flex pb-2'>
+   <HeadingAndText desc={title} />
    </div>
     <div className=" border-b w-[35%] border-black"></div>
     </div>
@@ -39,50 +42,50 @@ const page = () => {
  
   return (
 <>
-<div className='w-4/5 mx-auto'>
+<div className='w-[90%] mx-auto'>
 <div className='border-2 flex flex-col gap-5'>
    
    <Stylebar title={'Buy the book '}/>
 
-    <HeadingAndText heading1={'Hello'} heading2={'world'} desc={'hii are you all we are kreativan technologies '}/>
+    <HeadingAndText heading1={'Web'} heading2={'Development'} color1={'text-heading'} color2={'text-blue-500'} desc={'hii are you all we are kreativan technologies '}/>
 
    <div className='border-2'>
-    <Image width={'w-full'} height={'min-h-20'} path={'https://wallpaperaccess.com/full/829018.jpg'}/>
+    <Image width={'w-full'} height={'min-h-20'} path={'https://img.freepik.com/premium-photo/it-manager-ai-researcher-department-abstract-design_1297153-16299.jpg?w=826'}/>
    </div>
 
 
-   <HeadingAndText heading1={'Hello'} heading2={'world'} desc={'hii are you all we are kreativan technologies '}/>
+   <HeadingAndText heading1={'Hello'} color1={'text-heading'} heading2={'world'} desc={'hii are you all we are kreativan technologies '}/>
 
 
     <HeadingAndText heading1={'Hello'} heading2={'world'} desc={'hii are you all we are kreativan technologies '}/>
 
 <div className='border-2 flex gap-2'>
-<div  className='w-1/2'><Image height={'min-h-20'} width={'w-full'} path={'https://wallpapercave.com/wp/wp9225784.jpg'}/></div>
-<div className='w-1/2'><Image height={'min-h-20'} path={'https://wallpapercave.com/wp/wp9225784.jpg'} width={'w-full'}/></div>
+<div  className='w-1/2'><Image height={'min-h-20'} width={'w-full'} path={'https://img.freepik.com/free-vector/html5-programming-internet-website-development-web-application-engineering-script-writing-html-code-optimization-programmer-fixing-bugs_335657-2678.jpg?t=st=1726467629~exp=1726471229~hmac=27707b37065bafdfe4ccae912ee52ec15e7a281548ee22ea14da94c767d299d1&w=826'}/></div>
+<div className='w-1/2 border-2'><Image height={'min-h-20'} path={'https://img.freepik.com/free-vector/flat-design-illustration-web-developers_23-2148817995.jpg?uid=R110537133&ga=GA1.1.1393843524.1724482606'} width={'w-full'}/></div>
 
 </div>
 
 <div className='border-2'>
-<Image width={'w-full'} path={'https://wallpaperaccess.com/full/210938.jpg'} height={''}/>
+<Image width={'w-full'} path={'https://images.pexels.com/photos/16587314/pexels-photo-16587314/free-photo-of-webpage-of-chatgpt-a-prototype-ai-chatbot-is-seen-on-the-website-of-openai-on-a-smartphone-examples-capabilities-and-limitations-are-shown.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'} height={''}/>
 </div>
 
 
 
-<HeadingAndText heading1={'Hello'} heading2={'world'} desc={'hii are you all we are kreativan technologies '}/>
+<HeadingAndText heading1={'Seo'} heading2={''} color1={'text-heading'} desc={'hii are you all we are kreativan technologies '}/>
 
     <div className='flex flex-col gap-14'>
-    <div><Image width={'w-full'} height={''} path={'https://getwallpapers.com/wallpaper/full/a/f/0/1160349-top-tech-hd-wallpapers-1920x1080.jpg'}/></div>
-    <div><Image width={'w-full'} height={''} path={'https://getwallpapers.com/wallpaper/full/a/f/0/1160349-top-tech-hd-wallpapers-1920x1080.jpg'}/></div>
-    <div><Image width={'w-full'} height={''} path={'https://getwallpapers.com/wallpaper/full/a/f/0/1160349-top-tech-hd-wallpapers-1920x1080.jpg'}/></div>
+    <div><Image width={'w-full'} height={''} path={'https://img.freepik.com/premium-photo/seo-search-engine-optimization-process-with-magnification-glass-design-concept_992054-306.jpg?w=826'}/></div>
+    <div><Image width={'w-full'} height={''} path={'https://cdn.pixabay.com/photo/2017/12/09/21/33/sunset-3008779_1280.jpg'}/></div>
+    <div><Image width={'w-full'} height={''} path={'https://www.rd.com/wp-content/uploads/sites/2/2017/09/Google-Reveals-What-The-Most-Searched-For-%E2%80%9CHow-To%E2%80%99s%E2%80%9D-Are-via-google.com_.jpg'}/></div>
     </div>
   </div>
 
-  <div>
+  <div className='border-2 border-black flex flex-col gap-10'>
     <div className='text-center'>
-      <HeadingAndText heading1={'Follow :'}/>
+      <HeadingAndText heading1={'Follow :'} color1={'text-heading'}/>
     </div>
 
-    <div className='border-2 border-black text-2xl flex justify-center gap-3'>
+    <div className='border-2 border-black text-3xl flex justify-center text-blue-500 gap-3'>
     <FaTwitter  />
     <FaInstagram />
     <FaPinterest />
@@ -93,7 +96,7 @@ const page = () => {
 
     <div>
     <div className='text-center '>
-      <HeadingAndText heading1={'Subscribe'} desc={"We ll keep you updated with travel news, inspiration and giveaway"}/>
+      <HeadingAndText heading1={'Subscribe'} color1={'text-heading'} desc={"We ll keep you updated with travel news, inspiration and giveaway"}/>
     </div>
 
 <div className='border-2 border-black flex flex-col gap-4 pb-4'>
