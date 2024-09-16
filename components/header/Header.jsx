@@ -29,7 +29,7 @@ const Header = () => {
               <ul className="hidden md:flex items-center justify-between px-4 mx-auto font-semibold font-heading space-x-12">
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
-                <li><a className="hover:text-gray-200 zoom-large from-center" ><DropDown/></a></li>
+                <li><a className="hover:text-gray-200 zoom-large from-center bg-gradient-to-r from-[#423f3f] via-[#423f3f] to-[#1993B3] bg-clip-text text-transparent" ><DropDown/></a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
               </ul>
 

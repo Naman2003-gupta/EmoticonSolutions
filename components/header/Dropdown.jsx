@@ -29,11 +29,11 @@ const DropDown = () => {
       >
         {/* Button to toggle dropdown */}
         <button
-          className="relative z-10 flex items-center "
+          className="relative z-10 flex items-center bg-gradient-to-r from-[#423f3f] via-[#423f3f] to-[#1993B3] bg-clip-text text-transparent "
         >
-      <a>
+
       Services
-      </a>
+  
           <svg
             className="w-5 h-5 mx-1 text-black"
             viewBox="0 0 24 24"
@@ -55,7 +55,7 @@ const DropDown = () => {
     {/* Web Development */}
     <Link
       href="/webDevelopment"
-      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:hover-primary"
+      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform  hover-primary"
     >
       <FaCode className="mr-2" />
       Web Development
@@ -64,7 +64,7 @@ const DropDown = () => {
     {/* App Development */}
     <a
       href="/appDevelopment"
-      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:hover-primary"
+      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover-primary"
     >
       <FaMobileAlt className="mr-2" />
       App Development
@@ -73,7 +73,7 @@ const DropDown = () => {
     {/* Graphics */}
     <a
       href="/uiux"
-      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:hover-primary"
+      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover-primary"
     >
       <FaPaintBrush className="mr-2" />
       Graphics
@@ -82,7 +82,7 @@ const DropDown = () => {
     {/* SEO */}
     <a
       href="digitalMarketing"
-      className="zoom-small flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:hover-primary"
+      className="bg-black flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-black "
     >
       <FaSearch className="mr-2" />
       Digital Marketing

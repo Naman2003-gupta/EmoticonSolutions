@@ -1,12 +1,13 @@
 "use client";
 
 import React from 'react';
-import Hero from '../components/home/Hero'; 
+
 import Features from '../components/home/Features';
 import About from '../components/home/About';
 import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
 import CustomTimeline from '../components/home/Aisehi'; // Ensure the correct import
+import Hero from '@/components/home/hero';
 
 const Page = () => {
   const handleButtonClick = () => {

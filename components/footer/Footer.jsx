@@ -11,7 +11,7 @@ const Footer = () => {
             <div className=" w-full max-w-xs lg:max-w-sm  flex items-center justify-center  py-2">
               <Image 
                 src={logo} 
-                layout="responsive" 
+                layout="cover" 
                 width={500} // or the actual width of your image
                 height={300} // or the actual height of your image
                 className="object-contain" 

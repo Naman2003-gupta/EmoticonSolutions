@@ -71,8 +71,8 @@ const Hero = () => {
   };
 
   return (
-    <div className="z-20 border bg-black h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full">
-      {/* Left Section */}
+    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full">
+   
       <motion.div
         ref={leftRef}
         className="w-full md:w-1/2 p-4 flex flex-col gap-3 h-auto md:gap-7"
@@ -80,21 +80,21 @@ const Hero = () => {
         animate={leftControls}
         transition={{ duration: 0.5, ease: "easeOut" }}
       >
-        {/* Tick Icon and Top Text */}
+      
         <div className="flex items-center gap-2">
-          {/* Icon inside a small circle with background color */}
+   
           <div className="bg-[#ffab00] p-2 rounded-full">
             <FaCheck className="w-4 h-4 text-white" />
           </div>
           <p className="text-lg font-semibold">InnoHub Marketing Agency</p>
         </div>
 
-        {/* Heading */}
+  
         <h1 className="text-3xl md:text-6xl font-bold">
           We are available for <span className="text-[#ffab00]">Marketing</span>
         </h1>
 
-        {/* Paragraph */}
+  
         <p className="mt-4 text-[3vw] md:text-[1.5vw] leading-relaxed">
           This is a paragraph that spans multiple lines. It will be responsive and adapt to various screen sizes. The text size will adjust to ensure readability across devices.
         </p>
@@ -108,26 +108,25 @@ const Hero = () => {
         </div>
       </motion.div>
 
-      {/* Right Section */}
+
       <motion.div
-        ref={leftRef}
-        className="z-10 relative border bg-black w-full md:w-1/2 p-4 flex justify-center items-center"
+        ref={rightRef}
+        className="w-full md:w-1/2 p-4 flex justify-center items-center"
         initial={{ x: 200, opacity: 0 }}
-        
         animate={rightControls}
         transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
       >
         <img
           src="/home/hero.png"
           alt="Right Side Image"
-          className="relative  max-w-full h-fit object-cover"
+          className="max-w-full h-fit object-cover"
           style={{
             animation: 'float 3s ease-in-out infinite',
           }}
         />
       </motion.div>
 
-      {/* Inline keyframes using JSX style prop */}
+   
       <style jsx>{`
         @keyframes float {
           0%, 100% {
