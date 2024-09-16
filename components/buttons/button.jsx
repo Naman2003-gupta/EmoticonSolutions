@@ -1,4 +1,4 @@
-"use client"; // Enable client-side interactivity
+"use client";
 
 import React, { useState } from 'react';
 
