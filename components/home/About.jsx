@@ -13,7 +13,7 @@ const cardData = [
 ];
 
 const About = () => {
-  const [currentCards, setCurrentCards] = useState([]);
+  const [currentIcon, setCurrentIcon] = useState(cardData[0]?.icon || null); // Default to first card's icon
   const controls = useAnimation();
 
   useEffect(() => {
@@ -23,35 +23,40 @@ const About = () => {
       const scrollHeight = document.documentElement.scrollHeight;
       const clientHeight = document.documentElement.clientHeight;
       const scrollTop = window.scrollY || window.pageYOffset;
-
+  
       // Calculate the percentage of scroll
       const scrollPercent = (scrollTop / (scrollHeight - clientHeight)) * 100;
-      bar.style.height = `${scrollPercent}%`;
-
-      // Calculate which cards are currently in view
-      const cardElements = document.querySelectorAll('.card');
-      let newCurrentCards = [];
-      cardElements.forEach((card, index) => {
-        const rect = card.getBoundingClientRect();
-        if (rect.top <= clientHeight / 2 && rect.bottom >= clientHeight / 2) {
-          newCurrentCards.push(index);
-        }
-      });
-
-      setCurrentCards(newCurrentCards);
-
-      // Adjust the position of the indicator
-      const barHeight = bar.clientHeight;
-      const numCards = cardElements.length;
-      const indicatorHeight = barHeight / numCards;
-      const lastCardIndex = newCurrentCards[newCurrentCards.length - 1];
-      const indicatorPosition = indicatorHeight * (lastCardIndex + 1);
-      indicator.style.top = `${indicatorPosition}px`;
+  
+      // Determine the current card index based on scroll position
+      const numCards = cardData.length;
+      const cardHeight = clientHeight / numCards; // Adjust based on how much height each card occupies
+  
+      const index = Math.floor(scrollPercent / (100 / numCards)); // Correctly map percentage to card index
+      setCurrentIcon(cardData[Math.min(index, numCards - 1)]?.icon || null);
+  
+      // Set the height of the timeline bar
+      if (bar) bar.style.height = `${scrollPercent}%`;
+  
+      // Calculate and set the top position of the indicator
+      if (indicator) {
+        const barHeight = bar.getBoundingClientRect().height;
+        const maxIndicatorTop = barHeight - indicator.clientHeight; // Calculate the max position based on bar height
+        const indicatorTop = (scrollPercent / 100) * maxIndicatorTop; // Set position proportional to scroll percent
+        indicator.style.top = `${Math.min(indicatorTop, maxIndicatorTop)}px`; // Ensure it doesn't overflow
+      }
     };
-
+  
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+  
+
+    // Initially set the correct icon
+  //   setCurrentIcon(cardData[0]?.icon);
+
+  //   window.addEventListener('scroll', handleScroll);
+  //   return () => window.removeEventListener('scroll', handleScroll);
+  // }, []);
 
   useEffect(() => {
     controls.start({ opacity: 1, x: 0, transition: { duration: 0.6 } });
@@ -59,17 +64,17 @@ const About = () => {
 
   return (
     <div className="text-white mt-20 relative">
-      {/* Parallax Background */}
-      {/* Uncomment if you want to use a parallax background */}
-      {/* <div className="absolute inset-0 bg-[url('https://img.freepik.com/free-vector/city-space-scene_1308-31586.jpg?t=st=1726434805~exp=1726438405~hmac=b91368db2f5579e07482f0c6b87d2f7a4cf8f1c6cbb4b7740a017f0399bc46ee&w=1060')] bg-cover bg-fixed bg-center parallax-background"></div> */}
-
       <div className="relative max-w-4xl mx-auto z-10">
         <div className="relative flex flex-col items-center">
           {/* Vertical Bar */}
           <div className="absolute timeline-bar bg-[#00abf0] w-[4px] top-0 left-1/2 transform -translate-x-1/2"></div>
 
           {/* Indicator */}
-          <div className="absolute indicator bg-[#00abf0] w-4 h-4 rounded-full left-1/2 transform -translate-x-1/2 z-20"></div>
+          <div className="absolute indicator w-12 h-12 rounded-full bg-[#ffa500] left-1/2 transform -translate-x-1/2 z-20 flex items-center justify-center" style={{ top: '0' }}>
+            <div className="text-2xl" style={{ color: '#fff' }}>
+              {currentIcon}
+            </div>
+          </div>
 
           {/* Card Container */}
           <div className="w-full">
@@ -102,16 +107,6 @@ const About = () => {
           </div>
         </div>
       </div>
-
-      <style jsx>{`
-        .parallax-background {
-          height: 100%;
-          width: 100%;
-          background-attachment: fixed;
-          background-color: rgba(255, 255, 255, 0.5);
-          background-blend-mode: overlay;
-        }
-      `}</style>
     </div>
   );
 };

@@ -6,11 +6,13 @@ import Features from '../components/home/Features';
 import About from '../components/home/About';
 import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
+import CustomTimeline from '../components/home/Aisehi'; // Ensure the correct import
 
 const Page = () => {
   const handleButtonClick = () => {
     console.log('Button clicked!');
   };
+
   return (
     <div className="px-6 py-8">
       {/* Hero Section */}
@@ -18,7 +20,7 @@ const Page = () => {
       {/* Features Section */}
       <Features />
       {/* About Section */}
-      <About/>
+      <About />
       {/* Parallax Section */}
       <ParallaxSection
         heading="Welcome to Our Company"
@@ -27,8 +29,9 @@ const Page = () => {
         buttonSize="py-2 px-6"
         buttonOnClick={handleButtonClick}
       />
+
       {/* Testimonial Section */}
-      <Testimonials/>
+      <Testimonials />
     </div>
   );
 };
