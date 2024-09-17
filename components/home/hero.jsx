@@ -71,7 +71,7 @@ const Hero = () => {
   };
 
   return (
-    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full">
+    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full overflow-hidden">
    
       <motion.div
         ref={leftRef}
