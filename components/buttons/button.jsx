@@ -2,7 +2,12 @@
 
 import React, { useState } from 'react';
 
+<<<<<<< Updated upstream
 const Button = ({ size, name, onClick=()=>{}, type='' }) => {
+=======
+const Button = ({ size, name, onClick }) => {
+  
+>>>>>>> Stashed changes
   const [isHovered, setIsHovered] = useState(false);
 
   return (

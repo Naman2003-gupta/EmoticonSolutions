@@ -1,58 +1,67 @@
-"use client"
-
 import React from "react";
+import Button from './buttons/button';
 
-const ServiceHeero = () => {
+const ServiceHeero = ({
+  title,
+  description,
+  buttonText,
+  onButtonClick,
+  gifUrl,
+  logos,
+  stats
+}) => {
   return (
-    <div className=" text-white min-h-screen">
-
-      <div className="relative bg-cover bg-no-repeat bg-center" style={{ backgroundImage: "url('https://img.freepik.com/free-vector/ai-technology-brain-background-vector-digital-transformation-concept_53876-117817.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid')" }}>
-        <div className="container mx-auto text-left pl-24 py-28">
-
-          <h1 className="text-5xl font-bold">Digital Marketing</h1>
-          <p className="text-lg mt-4 max-w-2xl ">
-            As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition.
-          </p>
-
-          <button className="mt-8 bg-[#1a73e8] hover:bg-[#1458a9] text-white font-semibold py-3 px-8 rounded-full transition duration-300">
-            Schedule a Free Consultation!
-          </button>
+    <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center bg-white">
+      <div
+        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
+      >
+        <div className="mt-8 lg:mt-0 lg:w-1/2 flex justify-center lg:justify-start">
+          <div className="relative">
+            <img
+              src={gifUrl} 
+              alt="GIF"
+              className="rounded-lg shadow-lg max-w-full"
+            />
+          </div>
         </div>
 
-        <div className="container  text-left pl-24 mt-2">
-          <p className="text-lg font-semibold mb-4">We Are Trusted By</p>
-          <div className="flex justify-between py-10">
-            <div className="flex  space-x-10 mt-4">
-              <img src="https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid" alt="Visutate" className="h-10 " />
-              <img src="https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid" alt="Zome" className="h-10 " />
-              <img src="https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid" alt="Aeon XR" className="h-10" />
-              <img src="https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid" alt="AR Anatomy" className="h-10" />
+        <div className="text-left lg:w-1/2 lg:pl-8">
+          <h1 className="text-3xl lg:text-4xl font-bold">{title}</h1>
+          <p className="text-md lg:text-lg mt-4 text-gray-500">
+            {description}
+          </p>
+          <div className="mt-8">
+            <Button
+              size="px-8 py-3 text-lg"
+              name={buttonText}
+              onClick={onButtonClick}
+              className="bg-blue-600 text-white hover:bg-blue-700"
+            />
+          </div>
+          <div className="container mx-auto text-left lg:pt-8">
+            <p className="text-lg font-semibold mb-4 text-center lg:text-left">We Are Trusted By</p>
+            <div className="flex flex-wrap justify-center lg:justify-start space-x-6 lg:space-x-10 mt-4">
+              {logos.map((logo, index) => (
+                <img
+                  key={index}
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="h-10"
+                />
+              ))}
             </div>
-          
+          </div>
+        </div>
+      </div>
 
-          <div>
-            <div className="container mx-auto  text-center">
-              <div className="grid grid-cols-4  max-w-2xl mx-auto">
-                <div>
-                  <h2 className="text-3xl font-bold">11+</h2>
-                  <p>Years of Experience</p>
-                </div>
-                <div>
-                  <h2 className="text-3xl font-bold">25+</h2>
-                  <p>Countries Served</p>
-                </div>
-                <div>
-                  <h2 className="text-3xl font-bold">250+</h2>
-                  <p>Tech Enthusiasts</p>
-                </div>
-                <div>
-                  <h2 className="text-3xl font-bold">1000+</h2>
-                  <p>Products Delivered</p>
-                </div>
-              </div>
+      <div className="container mx-auto p-8 text-center">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
+          {stats.map((stat, index) => (
+            <div key={index}>
+              <h2 className="text-3xl font-bold">{stat.value}</h2>
+              <p>{stat.label}</p>
             </div>
-          </div>
-          </div>
+          ))}
         </div>
       </div>
     </div>
@@ -60,8 +69,3 @@ const ServiceHeero = () => {
 };
 
 export default ServiceHeero;
-
-
-
-
-
