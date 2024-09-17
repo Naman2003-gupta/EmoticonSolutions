@@ -1,0 +1,30 @@
+/* AnimatedBackground.module.css */
+
+@keyframes gradientMove {
+    0% {
+      border-radius: 20%;
+      background-position: 0% 50%;
+      transform: scale(1) rotate(0deg);
+      /* border: 4px solid rgba(255, 255, 255, 0.4); */
+      /* box-shadow: 0 0 20px rgba(255, 255, 255, 0.7), 0 0 40px rgba(0, 128, 255, 0.5); */
+    }
+    50% {
+      background-position: 10% 50%;
+      transform: scale(1.05) rotate(2deg);
+      /* border: 4px solid rgba(255, 255, 255, 0.6); */
+      /* box-shadow: 0 0 30px rgba(255, 255, 255, 0.9), 0 0 60px rgba(0, 128, 255, 0.7); */
+    }
+    100% {
+      background-position: 0% 50%;
+      transform: scale(1) rotate(0deg);
+      /* border: 4px solid rgba(255, 255, 255, 0.4); */
+      /* box-shadow: 0 0 20px rgba(255, 255, 255, 0.7), 0 0 40px rgba(0, 128, 255, 0.5); */
+    }
+  }
+  
+  .animatedBackground {
+    animation: gradientMove 15s ease-in-out infinite alternate;
+    background: linear-gradient(45deg, #8CC9D9, #FAA61D, #1993B3, #8CC9D9);
+    background-size: 400% 400%;
+  }
+  

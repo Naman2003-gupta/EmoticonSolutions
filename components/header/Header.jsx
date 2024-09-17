@@ -5,9 +5,19 @@ import Image from 'next/image';
 import ExpansionTile from './ExpansionTile'; // Import the new component
 import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-icons/fa';
 import DropDown from './Dropdown';
+import ContactForm from '../contactForm/ContactForm';
 
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
+  const[ isModalOpen , setIsModalOpen] = useState(false);
+
+  const open = () => {
+    setIsModalOpen(true);
+  }
+
+  const close = () => {
+    setIsModalOpen(false);
+  }
 
   const toggleDrawer = () => {
     setIsDrawerOpen(!isDrawerOpen);
@@ -15,7 +25,8 @@ const Header = () => {
 
   return (
     <div>
-      <div className="flex flex-wrap place-items-center z-[90000000] w-full">
+         <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
+      <div className="flex flex-wrap place-items-center  w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
@@ -33,8 +44,8 @@ const Header = () => {
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
               </ul>
 
-              <div className="hidden xl:flex space-x-5 items-center">
-                <button className='btn-one px-4 py-2'>Contact US</button>
+              <div className="hidden md:flex space-x-5 items-center">
+                <button onClick={open} className='btn-one px-4 py-2'>Contact US</button>
               </div>
 
               {/* Hamburger Menu for Small Screens */}
@@ -88,7 +99,7 @@ const Header = () => {
             </ExpansionTile>
           </li>
           <li><a className="hover:text-gray-700" href="#">Blogs</a></li>
-          <li><a className="hover:text-gray-700" href="#">Contact Us</a></li>
+          <li><a className="hover:text-gray-700" href="#" onClick={open}>Contact Us</a></li>
         </ul>
       </div>
 
@@ -105,6 +116,7 @@ const Header = () => {
           </a>
         </div>
       </div>
+   
     </div>
   );
 }

@@ -8,6 +8,7 @@ import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
 import CustomTimeline from '../components/home/Aisehi'; // Ensure the correct import
 import Hero from '@/components/home/hero';
+import ContactForm from '@/components/contactForm/ContactForm';
 
 const Page = () => {
   const handleButtonClick = () => {
@@ -17,6 +18,7 @@ const Page = () => {
   return (
     <div className="px-6 py-8 z-10">
       {/* Hero Section */}
+      <ContactForm/>
       <Hero />
       {/* Features Section */}
       <Features />

@@ -7,7 +7,25 @@ module.exports = {
   ],
   theme: {
     extend: {
-      
+      keyframes: {
+        gradientMove: {
+          '0%': {
+            backgroundPosition: '0% 0%',
+            backgroundColor: 'rgba(99, 102, 241, 0.5)', // Adjust colors if needed
+          },
+          '50%': {
+            backgroundPosition: '100% 100%',
+            backgroundColor: 'rgba(59, 130, 246, 0.5)', // Adjust colors if needed
+          },
+          '100%': {
+            backgroundPosition: '0% 0%',
+            backgroundColor: 'rgba(99, 102, 241, 0.5)', // Adjust colors if needed
+          },
+        },
+      },
+      animation: {
+        gradientMove: 'gradientMove 10s ease infinite', // Adjust duration as needed
+      },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",

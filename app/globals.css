@@ -129,6 +129,7 @@ a.zoom-large:hover {
   .btn-one:hover::after {
     opacity: 0; 
     transform: scale(0.1, 1);
+  
   }
 
 
@@ -141,3 +142,6 @@ a.zoom-large:hover {
         @apply hover:bg-[#FEA618] bg-opacity-50 text-[#712b2b]
     }
   }
+
+
+  

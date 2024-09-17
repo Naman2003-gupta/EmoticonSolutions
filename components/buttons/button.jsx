@@ -2,11 +2,12 @@
 
 import React, { useState } from 'react';
 
-const Button = ({ size, name, onClick }) => {
+const Button = ({ size, name, onClick=()=>{}, type='' }) => {
   const [isHovered, setIsHovered] = useState(false);
 
   return (
     <button
+    type={type}
       onClick={onClick}
       className={`rounded-full transition-all duration-300 ease-in-out border-2 border-[#1992B2] ${size}`}
       style={{
