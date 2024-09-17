@@ -99,13 +99,14 @@ const Hero = () => {
           This is a paragraph that spans multiple lines. It will be responsive and adapt to various screen sizes. The text size will adjust to ensure readability across devices.
         </p>
 
-        <div className="w-1/2 md:w-1/4">
+        <div className="w-full md:w-1/2">
           <Button
-            size="px-4 py-2 text-lg"
+            size="py-2 px-4 text-lg"
             name="Get Started"
             onClick={handleClick}
           />
         </div>
+
       </motion.div>
 
 
