@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-[white] via-[#c7e1f7] to-[#1993B3]">
+    <footer className="bg-gradient-to-r from-[#b4d6f3] via-[#1993B3] to-[#1993B3]">
       <div className="max-w-screen-xl px-4 py-16 mx-auto sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="flex flex-col items-center lg:items-start">
@@ -48,20 +48,19 @@ const Footer = () => {
             <div>
               <p className="font-medium">Company</p>
               <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
-                <a className="hover:opacity-75" href="#">About</a>
-                <a className="hover:opacity-75" href="#">Meet the Team</a>
+                <a className="hover:opacity-75" href="/aboutUs">About</a>
+                <a className="hover:opacity-75" href="/blogs">blog</a>
                 <a className="hover:opacity-75" href="#">History</a>
-                <a className="hover:opacity-75" href="#">Careers</a>
+                <a className="hover:opacity-75" href="/careers">Careers</a>
               </nav>
             </div>
             <div>
               <p className="font-medium">Services</p>
               <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
-                <a className="hover:opacity-75" href="#">1on1 Coaching</a>
-                <a className="hover:opacity-75" href="#">Company Review</a>
-                <a className="hover:opacity-75" href="#">Accounts Review</a>
-                <a className="hover:opacity-75" href="#">HR Consulting</a>
-                <a className="hover:opacity-75" href="#">SEO Optimisation</a>
+                <a className="hover:opacity-75" href="/webDevelopment">Web Development</a>
+                <a className="hover:opacity-75" href="/appDevelopment">App Development</a>
+                <a className="hover:opacity-75" href="/uiux">Graphic Design</a>
+                <a className="hover:opacity-75" href="/digitalMarketing">Digital Marketing</a>
               </nav>
             </div>
             <div>
@@ -75,10 +74,10 @@ const Footer = () => {
             <div>
               <p className="font-medium">Legal</p>
               <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
-                <a className="hover:opacity-75" href="#">Privacy Policy</a>
-                <a className="hover:opacity-75" href="#">Terms & Conditions</a>
-                <a className="hover:opacity-75" href="#">Returns Policy</a>
-                <a className="hover:opacity-75" href="#">Accessibility</a>
+                <a className="hover:opacity-75" href="/privacypolicy">Privacy Policy</a>
+                <a className="hover:opacity-75" href="/termsandconditions">Terms & Conditions</a>
+                <a className="hover:opacity-75" href="/returnspolicy">Returns Policy</a>
+                <a className="hover:opacity-75" href="/accessibility">Accessibility</a>
               </nav>
             </div>
           </div>

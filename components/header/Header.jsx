@@ -26,7 +26,7 @@ const Header = () => {
   return (
     <div>
          <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
-      <div className="flex flex-wrap place-items-center  w-full">
+      <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
@@ -38,9 +38,9 @@ const Header = () => {
 
               {/* Desktop Navigation */}
               <ul className="hidden md:flex items-center justify-between px-4 mx-auto font-semibold font-heading space-x-12">
-                <li><a className="hover:text-gray-200 zoom-large from-center" href="/">Home</a></li>
+                <li><a className="hover:text-gray-200  zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
-                <li><a className="hover:text-gray-200 zoom-large from-center bg-gradient-to-r from-[#423f3f] via-[#423f3f] to-[#1993B3] bg-clip-text text-transparent" ><DropDown/></a></li>
+                <li><a className="hover:text-gray-200 zoom-large text-blacktext" ><DropDown/></a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
               </ul>
 

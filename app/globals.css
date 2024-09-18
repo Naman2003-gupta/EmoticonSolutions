@@ -5,14 +5,14 @@
 a {
   display: inline-block;
   text-decoration: none;
-  color: #1993B3;
+  /* color: #1993B3; */
   
   font-family: sans-serif;
   transition: transform 250ms ease-in-out; 
-  background-image: linear-gradient(90deg, rgb(66, 63, 63),rgb(66, 63, 63), #1993B3); 
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent; 
+  /* background-image: linear-gradient(90deg, rgb(66, 63, 63),rgb(66, 63, 63), #1993B3);  */
+  /* -webkit-background-clip: text; */
+  /* background-clip: text; */
+  /* color: white;  */
 }
 a:after {
   display: block;
@@ -135,11 +135,11 @@ a.zoom-large:hover {
 
   @layer utilities {
     a{
-        @apply hover:text-gray-200 hover:bg-[#FEA618]
+        @apply hover:text-gray-200 text-blacktext
     }
 
     .hover-primary{
-        @apply hover:bg-[#FEA618] bg-opacity-50 text-[#712b2b]
+        @apply hover:bg-[#FEA618] bg-opacity-50 
     }
   }
 

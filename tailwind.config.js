@@ -7,6 +7,7 @@ module.exports = {
   ],
   theme: {
     extend: {
+   
       keyframes: {
         gradientMove: {
           '0%': {
@@ -29,7 +30,8 @@ module.exports = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        heading:'#FFAB00'
+        heading:'#FFAB00',
+         blacktext:'#0C0E16'
       },
       boxShadow: {
         'custom1': '0px 5px 15px rgba(0, 0, 0, 0.35)',

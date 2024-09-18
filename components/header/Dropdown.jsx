@@ -29,7 +29,7 @@ const DropDown = () => {
       >
         {/* Button to toggle dropdown */}
         <button
-          className="relative z-10 flex items-center bg-gradient-to-r from-[#423f3f] via-[#423f3f] to-[#1993B3] bg-clip-text text-transparent "
+          className="relative z-10 flex items-center "
         >
 
       Services
@@ -82,7 +82,7 @@ const DropDown = () => {
     {/* SEO */}
     <a
       href="digitalMarketing"
-      className="bg-black flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-black "
+      className=" flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover-primary "
     >
       <FaSearch className="mr-2" />
       Digital Marketing
