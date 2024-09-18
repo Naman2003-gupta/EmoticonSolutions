@@ -7,6 +7,7 @@ import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
 import Hero from '../components/home/hero';
 import WhyChooseUs from '../components/aboutUs/WhyChooseUs';
+import ContactForm from '@/components/contactForm/ContactForm';
 
 const Page = () => {
   const sectionData = {
@@ -49,6 +50,10 @@ const Page = () => {
 
       {/* Testimonial Section */}
       <Testimonials />
+      <div className='flex justify-center bg-white p-1'>
+      <ContactForm/>
+      </div>
+   
 
       {/* Why Choose Us  */}
       <WhyChooseUs sectionData={sectionData} />
