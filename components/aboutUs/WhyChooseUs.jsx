@@ -1,6 +1,20 @@
 import { React, useState, useRef, useEffect } from 'react';
 
-function WhyChooseUs({ sectionData }) {
+function WhyChooseUs() {
+  const sectionData = {
+    title: 'Why Choose Us',
+    description:
+      'More the years, the better the solutions! We have been partnering with brands and offering our expertise for more than a decade.',
+    imageSrc:
+      'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/06/30185457/hm_whychs-new.png',
+    features: [
+      { title: 'Quality', description: 'We aim to deliver high-quality products.' },
+      { title: 'Reliability', description: 'We are always dependable and consistent.' },
+      { title: 'Flexibility', description: 'We adapt to meet our clients\' needs.' },
+      { title: 'Competence', description: 'Our team consists of highly skilled professionals.' }
+    ],
+  };
+
   const useIntersectionObserver = (ref, options) => {
     const [isIntersecting, setIsIntersecting] = useState(false);
 
