@@ -46,11 +46,11 @@ const testimonials = [
 const Testimonials = () => {
   const [items, setItems] = useState(testimonials);
 
-  // Auto-slide functionality (set to 10 seconds)
+  // Auto-slide functionality (set to 2 seconds)
   useEffect(() => {
     const interval = setInterval(() => {
       handleClick(1); // Move to the next slide automatically
-    }, 10000); // Change the slide every 10 seconds
+    }, 2000); // Change the slide every 2 seconds
     return () => clearInterval(interval);
   }, [items]);
 
@@ -74,7 +74,6 @@ const Testimonials = () => {
     return newPos;
   };
 
-  // Instantly change to the clicked testimonial
   const handleNavClick = (index) => {
     const currentActiveIndex = items.find((item) => item.pos === 0).id - 1;
     const newActivePos = index - currentActiveIndex;
