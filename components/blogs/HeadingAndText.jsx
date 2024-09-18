@@ -1,17 +1,23 @@
-const HeadingAndText = ({ heading1, desc, heading2, Size, color1, color2 }) => {
-    return (
-      <>
-        <div className={`text-center flex flex-col gap-2`}>
-          <div className='flex justify-center gap-4 text-4xl font-extrabold text-heading'>
-            <span className={`${color1}`}>{heading1}</span>
-            <span className={` ${color1}`}>{heading2}</span>
-          </div>
-          <div className='text-center text-blue-700'>
-            <span className={`${color2} ${Size}`}>{desc}</span>
-          </div>
-        </div>
-      </>
-    )
-  }
+const HeadingAndText = ({ heading1, desc, Size,classname }) => {
 
-  export default HeadingAndText;
+  const title =heading1? heading1.split(' ') : [' '];
+  const middleIndex = Math.floor(title.length/2);
+  const title1 = title.slice(0,middleIndex).join(' ')
+  const title2 = title.slice(middleIndex).join(' ')
+  
+      return (
+        <>
+          <div className={`   gap-2`}>
+            <div className={`flex ${Size}   flex-wrap leading-tight`} >
+              <span className={` `}>{title1}</span>
+              <span className={`text-heading `}>{title2}</span>
+            </div>
+            <div className=' mt-3'>
+              <span className={`${classname} `}>{desc}</span>
+            </div>
+          </div>
+        </>
+      )
+    }
+  
+    export default HeadingAndText;
