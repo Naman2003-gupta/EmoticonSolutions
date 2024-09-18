@@ -50,6 +50,10 @@ const Page = () => {
 
       {/* Testimonial Section */}
       <Testimonials />
+      <div className='flex justify-center bg-white p-1'>
+      <ContactForm/>
+      </div>
+   
 
       {/* Why Choose Us  */}
       <WhyChooseUs sectionData={sectionData} />

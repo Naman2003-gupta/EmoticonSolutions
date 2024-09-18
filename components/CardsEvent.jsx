@@ -28,7 +28,7 @@ const EventCard = () => {
   return (
     <>
       <div className="p-5">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 bg-[#5a6383] p-4 sm:p-7 lg:pr-16 lg:pl-16 shadow-2xl shadow-[#D4F5F5] rounded-3xl">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 bg-[#1993B3] p-4 sm:p-7 lg:pr-16 lg:pl-16 shadow-2xl shadow-[#D4F5F5] rounded-3xl">
           {data.map((column, colIndex) => (
             <div key={colIndex} className="grid gap-4">
               {column.map((item, imgIndex) => (
@@ -39,8 +39,8 @@ const EventCard = () => {
                     alt={`image-${colIndex}-${imgIndex}`}
                   />
                   {/* Overlay with text on hover */}
-                  <div className="absolute inset-0 flex justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black bg-opacity-50 rounded-lg">
-                    <p className="text-white text-xl font-bold p-2">{item.text}</p>
+                  <div className="absolute inset-0 flex justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#8CC9D9] bg-opacity-80 rounded-lg">
+                    <p className="text-black   p-2">{item.text}</p>
                   </div>
                 </div>
               ))}

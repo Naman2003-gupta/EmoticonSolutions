@@ -71,22 +71,7 @@ const ContactFormModal = ({ isModalOpen, setIsModalOpen }) => {
         <button onClick={closeModal} className="hidden md:flex absolute top-4 right-4 text-gray-600 hover:text-gray-900">
               <AiOutlineClose size={24} />
             </button>
-          <div className="relative z-10 py-3 w-full md:w-auto sm:bg-transparent  ">
-            <div className="">
-              <div className=" relative px-6 py-10 bg-white  rounded-3xl border-gray-200 sm:p-20">
-                <div className="">
-                <button onClick={closeModal} className="flex md:hidden absolute top-4 right-4 text-gray-600 hover:text-gray-900">
-              <AiOutlineClose size={24} />
-            </button>
-             <ContactForm/>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="hidden lg:flex w-[40%]">
-            <img src="https://img.freepik.com/free-vector/hand-drawn-innovative-idea-concept_52683-76423.jpg?ga=GA1.1.625339193.1724837797&semt=ais_hybrid" />
-          </div>
+ <ContactForm/>
         </div>
       </div>
     );

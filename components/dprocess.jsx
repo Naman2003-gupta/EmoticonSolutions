@@ -2,11 +2,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-const DigitalMarketingProcess = ({ steps, title,
-  description }) => {
-    
+const DigitalMarketingProcess = ({ steps, title, description }) => {
   return (
     <div className="container mx-auto p-8">
+      <h1 className="text-4xl font-bold text-center mb-8">Digital Marketing Process</h1>
       <h2 className="text-3xl font-bold text-center mb-12">{title}</h2>
       <p className="text-center text-gray-600 mb-12">{description}</p>
 
