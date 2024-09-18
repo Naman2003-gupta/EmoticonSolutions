@@ -5,7 +5,7 @@ import Image from 'next/image';
 import ExpansionTile from './ExpansionTile';
 import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-icons/fa';
 import DropDown from './Dropdown';
-import ContactForm from '../contactForm/ContactForm';
+import ContactForm from '../contactForm/ContactFormModal';
 import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 const Header = () => {

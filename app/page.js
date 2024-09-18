@@ -7,7 +7,7 @@ import About from '../components/home/About';
 import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
 import Hero from '@/components/home/hero';
-import ContactForm from '@/components/contactForm/ContactForm';
+import ContactForm from '@/components/contactForm/ContactFormModal';
 
 const Page = () => {
   const handleButtonClick = () => {
