@@ -4,7 +4,7 @@ import Button from '../buttons/button';
 const ParallaxSection = ({ heading, description, buttonText, buttonSize, buttonOnClick, backgroundImage }) => {
   return (
     <div className="relative h-auto overflow-hidden my-[0vw] mx-[5vw]">
-       {/* Parallax Background */}
+      {/* Parallax Background */}
       <div
         className="absolute inset-0 bg-cover bg-center rounded-lg"
         style={{

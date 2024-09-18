@@ -1,39 +1,57 @@
 "use client";
 
 import React from 'react';
-
 import Features from '../components/home/Features';
 import About from '../components/home/About';
 import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
-import Hero from '@/components/home/hero';
-import ContactForm from '@/components/contactForm/ContactForm';
+import Hero from '../components/home/hero';
+import WhyChooseUs from '../components/aboutUs/WhyChooseUs';
 
 const Page = () => {
+  const sectionData = {
+    title: 'Why Choose Us',
+    description:
+      'More the years, the better the solutions! We have been partnering with brands and offering our expertise for more than a decade.',
+    imageSrc:
+      'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/06/30185457/hm_whychs-new.png',
+    features: [
+      { title: 'Quality', description: 'We aim to deliver high-quality products.' },
+      { title: 'Reliability', description: 'We are always dependable and consistent.' },
+      { title: 'Flexibility', description: 'We adapt to meet our clients\' needs.' },
+      { title: 'Competence', description: 'Our team consists of highly skilled professionals.' }
+    ],
+  };
+
   const handleButtonClick = () => {
     console.log('Button clicked!');
   };
 
   return (
-    <div className="px-6 py-8 z-10">
+    <div className="px-6 z-10">
       {/* Hero Section */}
-      <ContactForm/>
       <Hero />
       {/* Features Section */}
       <Features />
       {/* About Section */}
       <About />
       {/* Parallax Section */}
-      <ParallaxSection
-        heading="Welcome to Our Company"
-        description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
-        buttonText="Learn More"
-        buttonSize="py-2 px-6"
-        buttonOnClick={handleButtonClick}
-      />
+      <div className="py-8">
+        <ParallaxSection
+          heading="Welcome to Our Company"
+          description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
+          buttonText="Learn More"
+          buttonSize="py-2 px-6"
+          buttonOnClick={handleButtonClick}
+          backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
+        />
+      </div>
 
       {/* Testimonial Section */}
       <Testimonials />
+
+      {/* Why Choose Us  */}
+      <WhyChooseUs sectionData={sectionData} />
     </div>
   );
 };

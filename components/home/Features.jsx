@@ -109,7 +109,7 @@ const Features = () => {
     alert('Button clicked!');
   };
   return (
-    <div className="flex flex-col-reverse md:flex-row gap-4 overflow-hidden">
+    <div className="flex flex-col-reverse md:flex-row gap-4 overflow-hidden py-8">
       {/* Left Section */}
       <motion.div
         className="flex flex-col md:w-3/5 w-full gap-4"
