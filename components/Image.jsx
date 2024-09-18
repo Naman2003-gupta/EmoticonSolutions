@@ -10,7 +10,9 @@ function Image({path,width,height,shadow}) {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
               >
-<img src={path} alt=""  className={`${width} ${height}`} />
+<img src={path} alt=""  className={`${width} ${height} rounded-md`}
+ loading="lazy" 
+/>
  
               </motion.div>
     </>

@@ -3,6 +3,7 @@ import React from 'react'
 import { useParams } from 'next/navigation';
 import Image from '../../../components/Image';
 import HeadingAndText from '@/components/blogs/HeadingAndText';
+import Advertisement from '@/components/blogs/Advertisement';
 function BlogsPost() {
 const BlogData = [
     {
@@ -51,17 +52,18 @@ const BlogData = [
    
   return (
     <>
-    <div className='w-[90%] mx-auto mt-8'>
+<div className='flex w-4/5 mx-auto p-8 mt-8 md:flex-row flex-col '>
+<div className='w-[70%] mx-auto  '>
     <div className=''>
     <div className=''>
-    <HeadingAndText heading1={BlogPost.heading} Size={'font-extrabold text-3xl'}/>
-    <HeadingAndText heading1={BlogPost.author} Size={'font-extrabold text-3xl '}/>
-    <HeadingAndText desc={BlogPost.date} Size={'text-lg font-semibold'}/>
+    <HeadingAndText heading2={BlogPost.heading} Size={'font-extrabold text-3xl'}/>
+    <HeadingAndText heading2={BlogPost.author} Size={'font-extrabold text-3xl '}/>
+    <HeadingAndText desc={BlogPost.date} classname={'text-lg font-bold'}/>
     </div>
 
     
     </div>
-    <div className=' '>
+    <div className=' mt-4'>
       <Image path={BlogPost.path}></Image>
     </div>
 
@@ -70,26 +72,26 @@ const BlogData = [
       
     </div>
 
- 
+    
+  
     
     </div>
 
-    <div className='  p-8'>
-    <HeadingAndText heading1={'SubHeading'} Size={'font-extrabold text-3xl'}/>
-    <div className=' '>
-      <Image path={BlogPost.path}></Image>
-    </div>
-    <HeadingAndText desc={'      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum, voluptatibus dolorum quod minus fuga illo optio. Labore maiores molestiae quas cumque. Ut incidunt sit saepe at fugit, atque alias modi dicta quae, odit ea assumenda, obcaecati maxime cumque blanditiis. Reiciendis molestias labore animi voluptatem distinctio amet consectetur corporis, molestiae obcaecati, maxime quis veniam atque quas praesentium recusandae perferendis modi sit. Voluptates odio veritatis ea, consectetur mollitia voluptatibus, debitis, consequuntur maiores porro quidem officiis expedita adipisci minus eveniet soluta architecto doloremque sint corporis laborum. Deserunt quos, culpa temporibus, nostrum ipsam rem quod repellendus mollitia sequi ad, nobis dolorem vero vitae provident.'} Size={'text-lg '}/>
+<div className=' md:w-[30%]  w-full hidden md:block'>
 
-    </div>
-    <div className='  p-4'>
-    <HeadingAndText heading1={'SubHeading'} Size={'font-extrabold text-3xl'}/>
-    <div className=' '>
-      <Image path={BlogPost.path}></Image>
-    </div>
-    <HeadingAndText desc={'      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum, voluptatibus dolorum quod minus fuga illo optio. Labore maiores molestiae quas cumque. Ut incidunt sit saepe at fugit, atque alias modi dicta quae, odit ea assumenda, obcaecati maxime cumque blanditiis. Reiciendis molestias labore animi voluptatem distinctio amet consectetur corporis, molestiae obcaecati, maxime quis veniam atque quas praesentium recusandae perferendis modi sit. Voluptates odio veritatis ea, consectetur mollitia voluptatibus, debitis, consequuntur maiores porro quidem officiis expedita adipisci minus eveniet soluta architecto doloremque sint corporis laborum. Deserunt quos, culpa temporibus, nostrum ipsam rem quod repellendus mollitia sequi ad, nobis dolorem vero vitae provident.'} Size={'text-lg '}/>
+  <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={' md:flex-col '} color={'black'}/>
+</div>
 
-    </div>
+
+<div>
+
+  
+<div className='border-2 md:hidden'>
+  <Image path={'https://th.bing.com/th/id/R.a004067273fbb4bbcf72f13cf13e1b55?rik=3ufPx6Er4Il0aQ&riu=http%3a%2f%2fwww.blogflickr.com%2fwp-content%2fuploads%2f2018%2f02%2fAdvertisement-Media.jpg&ehk=EucyrHZJ7aAY5eMF0Gz0jkM77R3XJbWb9Ks1XmwRGuw%3d&risl=&pid=ImgRaw&r=0'}/>
+</div>
+
+</div>
+</div>
     </>
   )
 }

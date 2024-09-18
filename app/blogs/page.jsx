@@ -1,6 +1,7 @@
 
 import dynamic from 'next/dynamic';
 import { FaYoutube, FaFacebookSquare, FaPinterest, FaInstagram, FaTwitter, FaPlus } from 'react-icons/fa';
+
 // import Button from '../../components/buttons/button';
 // import Input from '../../components/Input';
 import { motion } from 'framer-motion';
@@ -16,8 +17,7 @@ const Button = dynamic(() => import('../../components/buttons/button'), { ssr: f
 
 
 const Input = dynamic(() => import('../../components/Input'), { ssr: false });
-
-
+import Advertisement from '@/components/blogs/Advertisement';
 
 const page = () => {
 
@@ -100,36 +100,12 @@ const page = () => {
             </div>
           </div>
 
-          <div className='md:w-[30%]'>
-            <Stylebar title={'Advertisement'} />
-            <div className='flex flex-col gap-6  md:w-4/5 mx-auto shadow-custom2 md:shadow-custom1 mt-4'>
-              <HeadingAndText heading1={'Seo'} Size={'text-4xl font-extrabold justify-center'} />
-             
-                <Image path={'https://img.freepik.com/free-vector/seo-concept-retro-symbol-isolated_98292-4572.jpg?t=st=1726477485~exp=1726481085~hmac=8a1251949e2544f4f0fd546979ff02698b1fa5461592a49c01982410ccfa485a&w=826'} shadow={'shadow-custom1'} />
-              
-              <HeadingAndText heading1={'Web Development'} Size={'text-4xl font-extrabold justify-center'} />
-             
-                <Image path={'https://img.freepik.com/premium-psd/virus-bug-website-creative-development-3d_66255-2002.jpg?w=826'} />
-              
-              <HeadingAndText heading1={'Digital Marketing'} Size={'text-4xl font-extrabold justify-center'} />
-             
-                <Image path={'https://img.freepik.com/premium-photo/3d-flat-icon-public-relations-specialist-with-microphone-notes-whimsical-background-busine_980716-400106.jpg?w=740'} />
-              
-            </div>
+        
+          <Advertisement classname={'md:w-[30%]'} visibilityOfBlog={'hidden'} />
 
-            <div className='mt-20'>
-              <Stylebar title={'Follow The Journey'} />
-              <div className='flex justify-center items-center gap-2 text-blue-500 mt-10 lg:w-3/4 mx-auto rounded py-2 px-1'>
-                <span className='text-5xl'> <FaInstagram /></span>
-                <div className='flex pb-2 justify-center items-center'>
-                  <Button name={'Follow on Instagram'} size={'py-2 leading-tight px-2 font-semibold'} />
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
 
-        <div className='gap-2 border-green-700 mt-10'>
+        <div className='gap-2 border-green-700 mt-10 '>
           <HeadingAndText heading1={'Essential Tools for Modern Web Development'} Size={'text-[4vw] font-extrabold leading-none '}  />
           <div className='md:flex mt-6 '>
             {
@@ -190,19 +166,20 @@ const page = () => {
               <div className='mt-4'>
                 <Input type={'email'} name={'email'} id={'email'} placeholder={'Enter your email'} required={false} />
               </div>
+              <div className='border-2 mt-4 p-4 '>
+                <textarea name="message" placeholder='Give your feedback' id="" cols="30" rows="5" className='w-full focus:outline-none '></textarea>
+              </div>
               <div className='flex justify-center mt-4'>
                 <Button size={'w-28 p-3 semi-bold'} name={'Submit '} />
               </div>
+             
             </form>
           </div>
-          <div className='md:w-1/4 w-4/5 mt-6 mx-auto '>
+          <div className='md:w-1/4  flex justify-center items-center top-0 right-0 w-4/5 mt-6 mx-auto '>
             <Image path={'https://img.freepik.com/free-vector/flat-design-customer-support-concept-illustrated_52683-59663.jpg?t=st=1726572121~exp=1726575721~hmac=b71f9313d5e656bfdfca51326dcf91aaadccc2d7ca74461d8ca75c1efd477e2d&w=740'}/>
           </div>
        </div>
 
-          <div className='w-4/5 mx-auto 1'>
-            <HeadingAndText heading1={'Travel With Us'} Size={'text-4xl font-bold '} color1={'text-heading'} desc={'Get the latest offers, travel inspiration, and news directly to your inbox.'} />
-          </div>
         </div>
       </div>
     </div>

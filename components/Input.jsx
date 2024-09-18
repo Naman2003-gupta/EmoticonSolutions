@@ -15,6 +15,7 @@ const Input = ({ label, type, name, value, onChange, required, placeholder,Size 
         placeholder={placeholder}
         {...(required ? { required: true } : {})}
       />
+      
     </div>
   );
 };
