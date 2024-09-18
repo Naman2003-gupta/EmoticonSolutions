@@ -6,6 +6,7 @@ import WhatWeOffer from '@/components/aboutUs/WhatWeOffer';
 import WhyChooseUS from '@/components/aboutUs/WhyChooseUs';
 import QnA from '@/components/aboutUs/QnA';
 import ParallaxSection from '@/components/home/ParallaxSection';
+import OurJourney from '@/components/aboutUs/OurJourney';
 
 const Page = () => {
 
@@ -34,7 +35,7 @@ const Page = () => {
       </div>
 
       {/* Section-7 --> ParallelxSection*/}
-      <div className="w-full h-[50%] mb-[2vw] px-[5%] ">
+      <div className="w-full mb-[2vw] px-10 py-6 ">
         <ParallaxSection/>
       </div>
 
@@ -42,6 +43,10 @@ const Page = () => {
       <div class="divider">
         <QnA/>
       </div>
+
+      {/* <div className="w-full h-screen">
+        <OurJourney/>
+      </div> */}
 
     </div>
   )
