@@ -40,17 +40,17 @@ const Page = () => {
       </div>
 
 
-       {/* Section-2 -->  Our Team */}
+      {/* Section-2 -->  Our Team */}
       <div className="">
         <OurTeam />
       </div>
 
-       {/* Section-3 --> What we offer  */}
+      {/* Section-3 --> What we offer */}
       <div className="">
         <WhatWeOffer />
       </div>
 
-       {/* Section-5 --> Why Choose US  */}
+      {/* Section-5 --> Why Choose US */}
       <div className="">
         <WhyChooseUS sectionData={sectionData} />
       </div>

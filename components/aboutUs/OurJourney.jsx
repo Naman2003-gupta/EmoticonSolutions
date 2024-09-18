@@ -1,16 +1,22 @@
 import { useState, useEffect } from "react";
 import Button from '../buttons/button';
 import ReactCurvedText from 'react-curved-text';
-import JourneyCard from "./JourneyCard";
+import JouneyCard from "./JouneyCard";
 
 
 
-
+const cardData = [
+    { year: '2013', title: 'Code Brew', status: 'Launched',},
+    { year: '2015', title: 'SkyLine', status: 'Started',},
+    { year: '2018', title: 'MoonBase', status: 'Deployed',},
+    { year: '2021', title: 'AstroTech', status: 'In Progress',},
+    { year: '2021', title: 'AstroTech', status: 'In Progress',},
+    { year: '2021', title: 'AstroTech', status: 'In Progress',},
+];
 
 
 
 function Temp() {
-    
     const [angle, setAngle] = useState(0);
 
     useEffect(() => {
@@ -43,7 +49,7 @@ function Temp() {
                         </p>
                     </div>
 
-                     {/* Text Circular Animation */}
+                    {/* Text Circular Animation */}
                     <div className="w-1/3 h-full hidden lg:block">
                         <div className="h-full w-full flex justify-end">
                             <div className="relative h-full w-full flex justify-center items-center">
@@ -76,11 +82,11 @@ function Temp() {
                     </div>
                 </div>
 
-                {/* Cards Section  */}
+                {/* Cards Section */}
                 <div className="h-screen w-full">
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                         {cardData.map((card, index) => (
-                            <JourneyCard
+                            <JouneyCard
                                 key={index}
                                 year={card.year}
                                 title={card.title}
