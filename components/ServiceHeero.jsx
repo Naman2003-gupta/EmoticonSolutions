@@ -1,5 +1,30 @@
-import React from "react";
+"use client";
+import React, { useEffect, useState } from "react";
 import Button from './buttons/button';
+
+// Custom hook for counting up
+function useCountUp(start, end, duration) {
+    const [count, setCount] = useState(start);
+
+    useEffect(() => {
+        let startTime;
+        const step = timestamp => {
+            if (!startTime) startTime = timestamp;
+            const progress = timestamp - startTime;
+            const progressPercentage = Math.min(progress / duration, 1);
+            const currentCount = Math.floor(progressPercentage * (end - start) + start);
+            setCount(currentCount);
+
+            if (progressPercentage < 1) {
+                requestAnimationFrame(step);
+            }
+        };
+
+        requestAnimationFrame(step);
+    }, [start, end, duration]);
+
+    return count;
+}
 
 const ServiceHeero = ({
   title,
@@ -10,11 +35,14 @@ const ServiceHeero = ({
   logos,
   stats
 }) => {
+  // Initialize counters for each stat
+  const clientCount = useCountUp(0, stats[0].value, 2000);
+  const projectCount = useCountUp(0, stats[1].value, 2000);
+  const yearsCount = useCountUp(0, stats[2].value, 2000);
+
   return (
     <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center bg-white">
-      <div
-        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
-      >
+      <div className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16">
         <div className="mt-8 lg:mt-0 lg:w-1/2 flex justify-center lg:justify-start">
           <div className="relative">
             <img
@@ -54,14 +82,21 @@ const ServiceHeero = ({
         </div>
       </div>
 
+      {/* Stats Section */}
       <div className="container mx-auto p-8 text-center">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
-          {stats.map((stat, index) => (
-            <div key={index}>
-              <h2 className="text-3xl font-bold">{stat.value}</h2>
-              <p>{stat.label}</p>
-            </div>
-          ))}
+          <div>
+            <h2 className="text-3xl font-bold">{clientCount}</h2>
+            <p>{stats[0].label}</p>
+          </div>
+          <div>
+            <h2 className="text-3xl font-bold">{projectCount}</h2>
+            <p>{stats[1].label}</p>
+          </div>
+          <div>
+            <h2 className="text-3xl font-bold">{yearsCount}</h2>
+            <p>{stats[2].label}</p>
+          </div>
         </div>
       </div>
     </div>

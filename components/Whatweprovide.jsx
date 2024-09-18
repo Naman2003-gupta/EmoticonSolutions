@@ -6,7 +6,11 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
 }) => {
     
   return (
+    <div>
+            
+
     <div className="flex flex-col lg:flex-row items-center">
+      
       <motion.div
         className="lg:w-1/2 px-6 lg:px-16 py-8 lg:py-0"
         initial={{ opacity: 0, x: -100 }}
@@ -63,6 +67,7 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
           />
         
       </motion.div>
+    </div>
     </div>
   );
 };

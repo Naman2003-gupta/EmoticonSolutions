@@ -2,11 +2,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-const DigitalMarketingProcess = ({ steps }) => {
+const DigitalMarketingProcess = ({ steps, title,
+  description }) => {
+    
   return (
     <div className="container mx-auto p-8">
-      <h2 className="text-3xl font-bold text-center mb-12">Our Proven Digital Marketing Process</h2>
-      <p className="text-center text-gray-600 mb-12">We meticulously follow a data-driven approach to ensure each step of your digital marketing journey yields the best results for your business.</p>
+      <h2 className="text-3xl font-bold text-center mb-12">{title}</h2>
+      <p className="text-center text-gray-600 mb-12">{description}</p>
 
       <div className="relative">
         <div className="absolute left-1/2 top-0 w-px h-full bg-gray-300 transform -translate-x-1/2 z-0"></div>
