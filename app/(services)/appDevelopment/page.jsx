@@ -95,7 +95,7 @@ const App = () => {
 Development Company"
         description="Apptunix is the best mobile application development company. With 11+ years of experience in Android, iOS, & web mobile application development services. Join hands with expert mobile app developers and curate seamless digital transformation to stay ahead of the curve."
         buttonText="Build Your Dream App"
-        gifUrl={gifUrl}
+        gifUrl="https://media1.tenor.com/m/aD7y5Tg9BzwAAAAC/web-design-modern-web-gif.gif"
         logos={logos}
         stats={stats}
       />

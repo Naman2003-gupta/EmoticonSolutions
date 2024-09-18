@@ -6,6 +6,11 @@ import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
 import Whatweprovide2 from "@/components/Whatweprovide2";
 import Seosem from "@/components/Seosem";
+import Techweuse from "@/components/Techweuse";
+import WhatWeOffer from "@/components/WhatWeOffer";
+// import Scrousel from "@/components/Scrousel";
+import CardsEvent from "@/components/CardsEvent";
+import UIUXBanner from "@/components/Uiuxbanner";
 
 
 const App = () => {
@@ -93,7 +98,7 @@ const App = () => {
         title="Digital Marketing"
         description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
         buttonText="Schedule a Free Consultation"
-        gifUrl={gifUrl}
+        gifUrl="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjZiZ2htbml5aGwxdXkzOG9jZWR0dTRyZXE0cmVyZ2QydWYwbWZ0OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4tnhW4SZOPqmIf9Avt/giphy.webp"
         logos={logos}
         stats={stats}
       />
@@ -101,12 +106,20 @@ const App = () => {
       <div>
         <DProcess steps={steps} />
       </div>
-      {/* <Project /> */}
-      <div className="flex justify-center  items-center py-10 ">
-    <Project
-      cardData={cardData}
-    />
-  </div>
+      
+     
+      <div>
+        <Techweuse />
+      </div>
+     
+      
+      {/* <div>
+        <Scrousel />
+      </div> */}
+      <div>
+        <CardsEvent />
+      </div>
+      
 
       <div>
         <Whatweprovide
@@ -139,7 +152,11 @@ const App = () => {
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
         />;
         </div>
-      < Seosem />
+      {/* < Seosem /> */}
+      <div>
+        <UIUXBanner 
+         buttonText="Reach Out Now!"/>
+      </div>
       <div className="mt-20">
         <Whatweprovide2
           mtitle="SMM"
@@ -160,7 +177,15 @@ const App = () => {
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/layer-0-copy@2x.png"
         />;
         </div>
-  
+        <div className="flex justify-center  items-center py-10 ">
+    <Project
+      cardData={cardData}
+    />
+  </div>
+        <div>
+        <WhatWeOffer />
+      </div>
+     
     </div>
 
 
