@@ -50,16 +50,16 @@ const Page = () => {
 
       {/* Testimonial Section */}
       <Testimonials />
-      <div className='flex justify-center bg-white p-1'>
-      <ContactForm/>
-      </div>
+
    
 
       {/* Why Choose Us  */}
       <WhyChooseUs sectionData={sectionData} />
 
       {/* Contact Us */}
-      <ContactForm />
+      <div className='flex justify-center bg-white p-1'>
+      <ContactForm/>
+      </div>
 
       {/* Thank You */}
       <div className="py-8">
