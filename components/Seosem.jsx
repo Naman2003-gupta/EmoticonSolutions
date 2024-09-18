@@ -2,7 +2,7 @@ import React from 'react';
 
 const SeoSemSection = () => {
   return (
-    <section className="bg-gray-900 py-16 px-4 sm:px-8 lg:px-16 flex flex-col items-center text-white">
+    <section className="bg-[#1992B2] py-16 px-4 sm:px-8 lg:px-16 flex flex-col items-center text-white">
       <div className="flex flex-col items-center space-y-6 md:space-y-8">
         <div className="flex items-center space-x-4 md:space-x-6">
           <div className="flex flex-col items-center space-y-2">
@@ -25,7 +25,7 @@ const SeoSemSection = () => {
           </div>
         </div>
 
-        <ul className="space-y-4 text-gray-400 max-w-xl">
+        <ul className="space-y-4 text-gray-600 max-w-xl">
           <li className="flex items-start space-x-2">
             <span className="text-white">•</span>
             <p>

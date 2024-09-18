@@ -6,7 +6,6 @@ import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
 import Whatweprovide2 from "@/components/Whatweprovide2";
 import Seosem from "@/components/Seosem";
-import Technologies from "@/components/Technologies";
 const App = () => {
   const logos = [
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "Visutate" },
@@ -21,6 +20,7 @@ const App = () => {
     { value: "250+", label: "Tech Enthusiasts" },
     { value: "1000+", label: "Products Delivered" },
   ];
+
 
   const steps = [
     {
@@ -68,78 +68,99 @@ const App = () => {
   ];
 
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
-    
-   
-  // const imageUrl = [
-  //   { src: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png", alt: "Visutate" }
-  // ];
+  const cardData = [
+    {
+      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
+    },
+    {
+      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
+    },
+    {
+      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
+    },
+  ];
+
+
   return (
     <div>
-    <ServiceHeero
-      
-      title="Digital Marketing"
-      description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
-      buttonText="Schedule a Free Consultation"
-      gifUrl={gifUrl} 
-      logos={logos}
-      stats={stats}
-    />
+      <ServiceHeero
 
-     <div>
-      <DProcess steps={steps} />
+        title="Digital Marketing"
+        description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
+        buttonText="Schedule a Free Consultation"
+        gifUrl={gifUrl}
+        logos={logos}
+        stats={stats}
+      />
+
+      <div>
+        <DProcess steps={steps} />
+      </div>
+      {/* <Project /> */}
+      <div className="flex justify-center  items-center py-10 ">
+    <Project
+      cardData={cardData}
+    />
+  </div>
+
+      <div>
+        <Whatweprovide
+          mtitle="web design"
+          title="Crafting Experiences That Bring Results"
+          buttonText="Boost Your Customer Experience"
+          facts="You have just 10 seconds before an average consumer forms an opinion about your brand."
+          description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
+          imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
+        />;
+        </div>
+        
+      <div className="mt-20">
+        <Whatweprovide2
+          mtitle="SEO"
+          title="Increasing Traffic Organically"
+          buttonText="Start Ranking Higher On The Search Engines "
+          facts="The top 5 results in Google get almost 70% of all clicks"
+          description="We help you drive high quality traffic from relevant back-links, which is though time-consuming process yet promises great results."
+          imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/2447845@2x.jpg"
+        />;
+        </div>
+      <div className="mt-20">
+        <Whatweprovide
+          mtitle="SEM"
+          title="Reach Your Audience Faster Than Ever"
+          buttonText="Drive More Qualified Leads & Conversions"
+          facts="Targeting wrong audience is held responsible for failure of 54% businesses"
+          description="Connect with the right audience at the right time through different marketing services on the right platform."
+          imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
+        />;
+        </div>
+      < Seosem />
+      <div className="mt-20">
+        <Whatweprovide2
+          mtitle="SMM"
+          title="Grow Your Brand With Social Media"
+          buttonText="Amplify Your Business Socially "
+          facts="71% of consumers who have had a good social media service experience with a brand recommend it to others"
+          description="Make your brand heard & shared with social media strategy/campaign crafted after in-depth study of your business goals."
+          imageUrl="https://www.code-brew.com/wp-content/uploads/2019/11/341547-pa-98-ea-576-copy@2x.jpg"
+        />
+        </div>
+      <div className="mt-20">
+        <Whatweprovide
+          mtitle="Content Marketin"
+          title="Educate, Engage & Convert"
+          buttonText="Increase Your Brand Awareness & Loyalty"
+          facts="47% of buyers consume nearly 5 pieces of content before talking to a sales rep"
+          description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
+          imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/layer-0-copy@2x.png"
+        />;
+        </div>
     </div>
-    <Technologies/>
-    <div>
-    <Project/> </div>
-    <div>
-    <Whatweprovide
-    mtitle="web design"
-    title="Crafting Experiences That Bring Results"
-    buttonText="Boost Your Customer Experience"
-    facts="You have just 10 seconds before an average consumer forms an opinion about your brand."
-    description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
-    imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png" 
-  />;</div>
-  <div className="mt-20">
-   <Whatweprovide2 
-    mtitle="SEO"
-    title="Increasing Traffic Organically"
-    buttonText="Start Ranking Higher On The Search Engines "
-    facts="The top 5 results in Google get almost 70% of all clicks"
-    description="We help you drive high quality traffic from relevant back-links, which is though time-consuming process yet promises great results."
-    imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/2447845@2x.jpg"
-  />;</div>
-  <div  className="mt-20">
-   <Whatweprovide
-    mtitle="SEM"
-    title="Reach Your Audience Faster Than Ever"
-    buttonText="Drive More Qualified Leads & Conversions"
-    facts="Targeting wrong audience is held responsible for failure of 54% businesses"
-    description="Connect with the right audience at the right time through different marketing services on the right platform."
-    imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
-  />;</div>
-  < Seosem/>
-   <div className="mt-20">
-   <Whatweprovide2 
-    mtitle="SMM"
-    title="Grow Your Brand With Social Media"
-    buttonText="Amplify Your Business Socially "
-    facts="71% of consumers who have had a good social media service experience with a brand recommend it to others"
-    description="Make your brand heard & shared with social media strategy/campaign crafted after in-depth study of your business goals."
-    imageUrl="https://www.code-brew.com/wp-content/uploads/2019/11/341547-pa-98-ea-576-copy@2x.jpg"
-  /></div>
-  <div  className="mt-20">
-   <Whatweprovide
-    mtitle="Content Marketin"
-    title="Educate, Engage & Convert"
-    buttonText="Increase Your Brand Awareness & Loyalty"
-    facts="47% of buyers consume nearly 5 pieces of content before talking to a sales rep"
-    description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
-    imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/layer-0-copy@2x.png"
-  />;</div>
-    </div>
-  
-    
+
+
   );
 };
 
