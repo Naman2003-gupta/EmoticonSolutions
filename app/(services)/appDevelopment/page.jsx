@@ -2,6 +2,7 @@ import React from 'react'
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
+import Crousel from "@/components/Crousel";
 
 const page = () => {
   const steps = [
@@ -76,6 +77,11 @@ const page = () => {
   <div>
       <DProcess steps={steps} />
     </div>
+    <div>
+    <Crousel/>
+    </div>
+    
+
 </div>
   )
 }

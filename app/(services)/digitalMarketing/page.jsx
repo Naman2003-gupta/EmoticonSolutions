@@ -6,7 +6,8 @@ import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
 import Whatweprovide2 from "@/components/Whatweprovide2";
 import Seosem from "@/components/Seosem";
-import Technologies from "@/components/Technologies";
+import Crousel from "@/components/Crousel";
+// import Carousal from "@/components/Carousal";
 const App = () => {
   const logos = [
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "Visutate" },
@@ -88,8 +89,10 @@ const App = () => {
      <div>
       <DProcess steps={steps} />
     </div>
-    <Technologies/>
+     
     <div>
+    <Crousel/>
+    </div>    <div>
     <Project/> </div>
     <div>
     <Whatweprovide
