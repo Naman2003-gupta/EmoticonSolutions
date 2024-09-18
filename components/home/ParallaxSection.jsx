@@ -1,14 +1,14 @@
 import React from 'react';
-import Button from '../buttons/button'
+import Button from '../buttons/button';
 
-const ParallaxSection = ({ heading, description, buttonText, buttonSize, buttonOnClick }) => {
+const ParallaxSection = ({ heading, description, buttonText, buttonSize, buttonOnClick, backgroundImage }) => {
   return (
-    <div className="relative h-auto overflow-hidden mt-20">
+    <div className="relative h-auto overflow-hidden my-[0vw] mx-[5vw]">
       {/* Parallax Background */}
       <div
         className="absolute inset-0 bg-cover bg-center rounded-lg"
         style={{
-          backgroundImage: 'url(https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg)',
+          backgroundImage: `url(${backgroundImage})`,
           backgroundAttachment: 'fixed',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
