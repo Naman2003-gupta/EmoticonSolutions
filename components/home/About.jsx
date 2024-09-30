@@ -21,10 +21,10 @@ const About = () => {
       const bar = document.querySelector('.timeline-bar');
       const indicator = document.querySelector('.indicator');
       const scrollHeight = document.documentElement.scrollHeight;
-      const clientHeight = document.documentElement.clientHeight;
+      const clientHeight = window.innerHeight; // Adjust based on window height
       const scrollTop = window.scrollY;
 
-      const offset = 520;
+      const offset = 220; // Distance before the animation starts
       const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 100;
       const boundedScrollPercent = Math.max(0, Math.min(100, scrollPercent));
       const numCards = cardData.length;
@@ -32,11 +32,14 @@ const About = () => {
 
       setCurrentIcon(cardData[Math.min(index, numCards - 1)]?.icon || null);
 
-      if (bar) bar.style.height = `${boundedScrollPercent}%`;
+      if (bar) {
+        bar.style.height = `${boundedScrollPercent}%`; // Adjust the height based on scroll
+      }
+
       if (indicator) {
         const barHeight = bar.getBoundingClientRect().height;
         const maxIndicatorTop = barHeight - indicator.clientHeight;
-        indicator.style.top = `${maxIndicatorTop}px`;
+        indicator.style.top = `${Math.min(maxIndicatorTop, barHeight)}px`; // Keep indicator within bounds
       }
     };
 
@@ -54,7 +57,7 @@ const About = () => {
         {/* For md and above */}
         <div className="hidden md:flex relative flex-col items-center">
           {/* Vertical Bar */}
-          <div className="absolute timeline-bar bg-[#00abf0] w-[4px] top-0 left-1/2 transform -translate-x-1/2"></div>
+          <div className="absolute timeline-bar bg-[#00abf0] w-[4px] top-0 left-1/2 transform -translate-x-1/2" style={{ height: '0%' }}></div>
 
           {/* Indicator */}
           <div className="absolute indicator w-12 h-12 rounded-full bg-[#ffa500] left-1/2 transform -translate-x-1/2 z-20 flex items-center justify-center" style={{ top: '0' }}>
@@ -77,10 +80,7 @@ const About = () => {
                   className={`text-box bg-gray-100 text-black px-[2vw] py-[1vw] rounded-lg border-[${card.color}] w-64 h-auto flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white hover:shadow-[0_8px_24px_rgba(0,0,255,0.5)]`}
                 >
                   {/* Icon */}
-                  <div
-                    className="flex items-center justify-center text-4xl"
-                    style={{ color: card.color }}
-                  >
+                  <div className="flex items-center justify-center text-4xl" style={{ color: card.color }}>
                     {card.icon}
                   </div>
                   {/* Content */}

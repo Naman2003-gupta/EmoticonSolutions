@@ -18,13 +18,15 @@ const itemsData = [
   { id: 11, img1: "https://img.freepik.com/free-photo/middle-age-friends-night-having-dinner_23-2149190919.jpg?t=st=1726478239~exp=1726481839~hmac=1f124ca5cf94332375deb5fd274958abd846dca672f5265136ce0d77fb78a230&w=996", title: 'Nexus',content:"is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",arrow:<FaArrowCircleRight />,explore:"Explore More"  }
 ];
 
+
+
 const responsive = {
   0: { items: 1 },
   568: { items: 2 },
   1024: { items: 3 },
 };
 
-const Carousel2 = () => {
+const Crousel = () => {
   const items = itemsData.map((item) => (
     <div key={item.id} className="item  rounded-3xl shadow-2xl shadow-slate-300  m-2 ">
       <div className="">
@@ -56,4 +58,4 @@ const Carousel2 = () => {
   );
 };
 
-export default Carousel2;
+export default Crousel;

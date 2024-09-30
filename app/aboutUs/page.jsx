@@ -34,7 +34,7 @@ const Page = () => {
   return (
     <div className="bg-white flex flex-col gap-[5vw] text-black">
 
-      {/* Section-1 --> hero section */}
+      {/* { Section-1 --> hero section */}
       <div className="w-full h-full">
         <HeroSec />
       </div>

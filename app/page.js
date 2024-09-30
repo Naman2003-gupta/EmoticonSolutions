@@ -7,6 +7,7 @@ import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
 import Hero from '../components/home/hero';
 import WhyChooseUs from '../components/aboutUs/WhyChooseUs';
+import ContactForm from '../components/contactForm/ContactForm';
 
 const Page = () => {
   const sectionData = {
@@ -50,8 +51,28 @@ const Page = () => {
       {/* Testimonial Section */}
       <Testimonials />
 
+   
+
       {/* Why Choose Us  */}
       <WhyChooseUs sectionData={sectionData} />
+
+      {/* Contact Us */}
+      <div className='flex justify-center bg-white p-1'>
+      <ContactForm/>
+      </div>
+
+      {/* Thank You */}
+      <div className="py-8">
+        <ParallaxSection
+          heading="Thank You for Reaching Out!"
+          description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
+          buttonText="Email Us"
+          buttonSize="py-2 px-6"
+          buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
+          backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+        />
+
+      </div>
     </div>
   );
 };

@@ -2,10 +2,11 @@
 import React, { useState } from 'react';
 import logo from '../../public/home/emoticon-logo.png';
 import Image from 'next/image';
-import ExpansionTile from './ExpansionTile'; // Import the new component
+import ExpansionTile from './ExpansionTile';
 import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-icons/fa';
 import DropDown from './Dropdown';
-import ContactForm from '../contactForm/ContactForm';
+import ContactForm from '../contactForm/ContactFormModal';
+import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
@@ -109,13 +110,27 @@ const Header = () => {
       )}
 
       {/* Twitter Link */}
-      <div className="absolute bottom-0 right-0 mb-4 mr-4 z-10">
-        <div>
-          <a title="Follow me on twitter" href="https://www.twitter.com/asad_codes" target="_blank" className="block w-16 h-16 rounded-full transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12">
-            <img className="object-cover object-center w-full h-full rounded-full" src="https://www.imore.com/sites/imore.com/files/styles/large/public/field/image/2019/12/twitter-logo.jpg" alt="Twitter Logo"/>
-          </a>
-        </div>
-      </div>
+      <div className="fixed bottom-0 right-0 mb-4 mr-4 z-10 flex space-x-4">
+      <a
+        title="Follow me on Instagram"
+        href="https://www.instagram.com/yourprofile"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+      >
+        <FaInstagram className="text-3xl text-gray-800" />
+      </a>
+      <a
+        title="Follow me on LinkedIn"
+        href="https://www.linkedin.com/in/yourprofile"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+      >
+        <FaLinkedin className="text-3xl text-gray-800" />
+      </a>
+    </div>
+
    
     </div>
   );

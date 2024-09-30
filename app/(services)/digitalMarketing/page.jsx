@@ -6,6 +6,12 @@ import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
 import Whatweprovide2 from "@/components/Whatweprovide2";
 import Seosem from "@/components/Seosem";
+import Techweuse from "@/components/Techweuse";
+import WhatWeOffer from "@/components/WhatWeOffer";
+import Scrousel from "@/components/Scrousel";
+import CardsEvent from "@/components/CardsEvent";
+
+
 const App = () => {
   const logos = [
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "Visutate" },
@@ -99,12 +105,20 @@ const App = () => {
       <div>
         <DProcess steps={steps} />
       </div>
-      {/* <Project /> */}
-      <div className="flex justify-center  items-center py-10 ">
-    <Project
-      cardData={cardData}
-    />
-  </div>
+      
+     
+      <div>
+        <Techweuse />
+      </div>
+     
+      
+      {/* <div>
+        <Scrousel />
+      </div> */}
+      <div>
+        <CardsEvent />
+      </div>
+      
 
       <div>
         <Whatweprovide
@@ -158,6 +172,14 @@ const App = () => {
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/layer-0-copy@2x.png"
         />;
         </div>
+        <div className="flex justify-center  items-center py-10 ">
+    <Project
+      cardData={cardData}
+    />
+  </div>
+        <div>
+        <WhatWeOffer />
+      </div>
     </div>
 
 

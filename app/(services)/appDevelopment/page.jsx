@@ -6,6 +6,8 @@ import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
 import Whatweprovide2 from "@/components/Whatweprovide2";
 import Appwe from "@/components/Appdev";
+import WhatWeOffer from "@/components/WhatWeOffer";
+import CardsEvent from "@/components/CardsEvent";
 
 const App = () => {
   const logos = [
@@ -93,7 +95,7 @@ const App = () => {
 Development Company"
         description="Apptunix is the best mobile application development company. With 11+ years of experience in Android, iOS, & web mobile application development services. Join hands with expert mobile app developers and curate seamless digital transformation to stay ahead of the curve."
         buttonText="Build Your Dream App"
-        gifUrl={gifUrl}
+        gifUrl="https://media1.tenor.com/m/aD7y5Tg9BzwAAAAC/web-design-modern-web-gif.gif"
         logos={logos}
         stats={stats}
       />
@@ -164,6 +166,10 @@ Development Company"
           description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
           imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190528/Easy-Communication.png"
         />;
+        </div>
+        <div className="bg-gray-500 p-2">
+        <WhatWeOffer />
+        <CardsEvent />
         </div>
     </div>
 
