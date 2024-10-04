@@ -23,7 +23,7 @@ const Features = () => {
   const startCountAnimation = () => {
     const start = 200;
     const end = 280;
-    const duration = 4000; 
+    const duration = 4000;
     const incrementTime = 50;
     const incrementAmount = (end - start) / (duration / incrementTime);
 
@@ -109,7 +109,7 @@ const Features = () => {
 
   return (
     <div className="flex flex-col-reverse md:flex-row gap-4 overflow-hidden py-8">
-      {/* Left Section */}
+
       <motion.div
         className="flex flex-col md:w-3/5 w-full gap-4"
         initial={{ opacity: 0, x: -100 }}
