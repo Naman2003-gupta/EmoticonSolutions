@@ -118,7 +118,7 @@ const Header = () => {
           rel="noopener noreferrer"
           className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
-          <FaInstagram className="text-5xl text-gray-800 ml-5" /> {/* Added ml-5 for left margin */}
+          <FaInstagram className="text-5xl text-gray-800 ml-5" /> 
         </a>
         <a
           title="Follow me on LinkedIn"
@@ -127,7 +127,7 @@ const Header = () => {
           rel="noopener noreferrer"
           className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
-          <FaLinkedin className="text-5xl text-gray-800 ml-5" /> {/* Added ml-5 for left margin */}
+          <FaLinkedin className="text-5xl text-gray-800 ml-5" /> 
         </a>
       </div>
 

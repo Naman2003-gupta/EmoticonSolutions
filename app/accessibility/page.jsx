@@ -64,10 +64,3 @@ export default function Accessibility() {
     </>
   );
 }
-
-
-// .text-3xl {
-//   margin-left: 20px;
-//   font-size: 5.875rem;
-//   line-height: 2.25rem;
-// }
