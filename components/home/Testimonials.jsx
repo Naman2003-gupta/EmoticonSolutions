@@ -1,5 +1,3 @@
-import React, { useMemo, useState } from "react";
-
 const testimonials = [
   {
     id: 1,
@@ -45,6 +43,7 @@ const testimonials = [
       "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500",
   },
 ];
+import React, {  useMemo,useState } from "react";
 
 const Testimonials = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -94,11 +93,11 @@ const Testimonials = () => {
 
   return (
     <div className="w-full flex flex-col items-center justify-center pt-16 pb-10">
-      <ul className="relative flex justify-center w-[90vw] md:w-[60vw] lg:w-[50vw] h-[50vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300">
+      <ul className="relative flex justify-center w-[60vw] h-[50vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300">
         {testimonials.map((item, index) => (
           <li
             key={item.id}
-            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[80%] md:w-[40%] h-full p-4 text-white text-lg transition-transform duration-300"
+            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[40vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300"
             style={{
               background: `linear-gradient(45deg, ${
                 item.id % 2 === 0 ? "#fdbb2d" : "#22c1c3"
@@ -112,33 +111,35 @@ const Testimonials = () => {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-[25vw] h-[25vw] md:w-36 md:h-36 rounded-full"
+                  className="w-[20vw] h-[20vw] md:w-36 md:h-36 rounded-full"
                 />
-                <h3 className="text-lg font-bold mb-2">{item.name}</h3>
-                <p className="text-lg italic mb-2">{item.role}</p>
-                <p className="text-base text-center">{item.feedback}</p>
+                <h3 className="text-[1.5vw] font-bold mb-2">{item.name}</h3>
+                <p className="text-[1.7vw] md:text-lg lg:text-xl italic mb-[1vw]">
+                  {item.role}
+                </p>
+                <p className="text-[1.5vw] text-center">{item.feedback}</p>
               </>
             ) : (
               <>
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-[15vw] h-[15vw] md:w-20 md:h-20 rounded-full opacity-80"
+                  className="w-[10vw] h-[10vw] md:w-20 md:h-20 rounded-full opacity-80"
                 />
-                <h3 className="text-base font-semibold mt-4">{item.name}</h3>
-                <p className="text-sm opacity-70">{item.role}</p>
+                <h3 className="text-[1.5vw] font-semibold mt-4">{item.name}</h3>
+                <p className="text-[1.2vw] opacity-70">{item.role}</p>
               </>
             )}
           </li>
         ))}
       </ul>
 
-      <div className="flex mt-10 space-x-4 overflow-x-auto hidden md:flex">
+      <div className="flex mt-10 space-x-6 hidden md:flex">
         {testimonials.map((item, index) => (
           <div
             key={item.id}
             onClick={() => setActiveIndex(index)}
-            className={`w-12 h-12 md:w-16 md:h-16 rounded-full cursor-pointer transition-transform duration-200 ${
+            className={`w-14 h-14 md:w-16 md:h-16 rounded-full cursor-pointer transition-transform duration-200 ${
               activeIndex === index
                 ? "border-4 border-blue-500 transform scale-110"
                 : "opacity-60"

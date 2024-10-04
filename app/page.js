@@ -1,22 +1,23 @@
 "use client";
 
-import React from 'react';
-import Features from '../components/home/Features';
-import About from '../components/home/About';
-import Testimonials from '../components/home/Testimonials';
-import ParallaxSection from '../components/home/ParallaxSection';
-import Hero from '../components/home/Hero';
-import WhyChooseUs from '../components/aboutUs/WhyChooseUs';
-import ContactForm from '../components/contactForm/ContactForm';
-import Blog from '../components/home/Blog'; 
-import Feature  from '../components/home/Feature';
+import React, { Suspense, lazy } from 'react';
+
+const Features = lazy(() => import('../components/home/Features'));
+const About = lazy(() => import('../components/home/About'));
+const Testimonials = lazy(() => import('../components/home/Testimonials'));
+const ParallaxSection = lazy(() => import('../components/home/ParallaxSection'));
+const Hero = lazy(() => import('../components/home/Hero'));
+const WhyChooseUs = lazy(() => import('../components/aboutUs/WhyChooseUs'));
+const ContactForm = lazy(() => import('../components/contactForm/ContactForm'));
+const Blog = lazy(() => import('../components/home/Blog'));
+const Feature = lazy(() => import('../components/home/Feature'));
 
 const Page = () => {
   const sectionData = {
     title: 'Why Choose Us',
     description:
       'More the years, the better the solutions! We have been partnering with brands and offering our expertise for more than a decade.',
-    imageSrc:'/home/Hww.jpg',
+    imageSrc: '/home/Hww.jpg',
     features: [
       { title: 'Quality', description: 'We aim to deliver high-quality products.' },
       { title: 'Reliability', description: 'We are always dependable and consistent.' },
@@ -31,60 +32,69 @@ const Page = () => {
 
   return (
     <div className="px-6 z-10">
-      {/* Hero Section */}
-      <Hero />
+      <Suspense fallback={<div>Loading...</div>}>
+        <Hero />
+      </Suspense>
       
-      {/* Features Section */}
-      <Features />
+      <Suspense fallback={<div>Loading...</div>}>
+        <Features />
+      </Suspense>
       
-      {/* Features */}
       <div className="py-8">
-        <Feature /> 
+        <Suspense fallback={<div>Loading...</div>}>
+          <Feature /> 
+        </Suspense>
       </div>
 
-      {/* About Section */}
-      <About />
+      <Suspense fallback={<div>Loading...</div>}>
+        <About />
+      </Suspense>
       
-      {/* Parallax Section */}
       <div className="py-8">
-        <ParallaxSection
-          heading="Welcome to Our Company"
-          description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
-          buttonText="Learn More"
-          buttonSize="py-2 px-6"
-          buttonOnClick={handleButtonClick}
-          backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
-        />
+        <Suspense fallback={<div>Loading...</div>}>
+          <ParallaxSection
+            heading="Welcome to Our Company"
+            description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
+            buttonText="Learn More"
+            buttonSize="py-2 px-6"
+            buttonOnClick={handleButtonClick}
+            backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
+          />
+        </Suspense>
       </div>
 
-      {/* Testimonial Section */}
-      <Testimonials />
+      <Suspense fallback={<div>Loading...</div>}>
+        <Testimonials />
+      </Suspense>
 
-      {/* Why Choose Us  */}
-      <WhyChooseUs sectionData={sectionData} />
+      <Suspense fallback={<div>Loading...</div>}>
+        <WhyChooseUs sectionData={sectionData} />
+      </Suspense>
       
-      {/* Blog*/}
+
       <div className="py-8">
-        <Blog />
+        <Suspense fallback={<div>Loading...</div>}>
+          <Blog />
+        </Suspense>
       </div>
 
-
-
-      {/* Contact Us */}
       <div className='flex justify-center bg-white p-1'>
-        <ContactForm />
+        <Suspense fallback={<div>Loading...</div>}>
+          <ContactForm />
+        </Suspense>
       </div>
 
-      {/* Thank You */}
       <div className="py-8">
-        <ParallaxSection
-          heading="Thank You for Reaching Out!"
-          description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
-          buttonText="Email Us"
-          buttonSize="py-2 px-6"
-          buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
-          backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-        />
+        <Suspense fallback={<div>Loading...</div>}>
+          <ParallaxSection
+            heading="Thank You for Reaching Out!"
+            description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
+            buttonText="Email Us"
+            buttonSize="py-2 px-6"
+            buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
+            backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+          />
+        </Suspense>
       </div>
     </div>
   );
