@@ -24,8 +24,8 @@ const About = () => {
       const clientHeight = window.innerHeight; 
       const scrollTop = window.scrollY;
 
-      const offset = 1000; 
-      const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 500;
+      const offset = 1300; 
+      const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 400;
       const boundedScrollPercent = Math.max(0, Math.min(100, scrollPercent));
       const numCards = cardData.length;
       const index = Math.floor(boundedScrollPercent / (100 / numCards));
@@ -130,3 +130,7 @@ const About = () => {
 };
 
 export default About;
+
+
+
+

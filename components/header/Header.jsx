@@ -10,7 +10,7 @@ import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-  const[ isModalOpen , setIsModalOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   const open = () => {
     setIsModalOpen(true);
@@ -26,14 +26,14 @@ const Header = () => {
 
   return (
     <div>
-         <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
+      <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
       <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
               <div className="text-3xl font-bold font-heading" href="#">
                 <div className="xl:h-16 lg:h-15 sm:h-10 h-10 ">
-                  <Image layout='cover' className="h-full w-full object-cover" src={logo} alt="logo"/>
+                  <Image layout='cover' className="h-full w-full object-cover" src={logo} alt="logo" />
                 </div>
               </div>
 
@@ -41,7 +41,7 @@ const Header = () => {
               <ul className="hidden md:flex items-center justify-between px-4 mx-auto font-semibold font-heading space-x-12">
                 <li><a className="hover:text-gray-200  zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
-                <li><a className="hover:text-gray-200 zoom-large text-blacktext" ><DropDown/></a></li>
+                <li><a className="hover:text-gray-200 zoom-large text-blacktext" ><DropDown /></a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
               </ul>
 
@@ -111,27 +111,28 @@ const Header = () => {
 
       {/* Twitter Link */}
       <div className="fixed bottom-0 right-0 mb-4 mr-4 z-10 flex space-x-4">
-      <a
-        title="Follow me on Instagram"
-        href="https://www.instagram.com/yourprofile"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
-      >
-        <FaInstagram className="text-3xl text-gray-800" />
-      </a>
-      <a
-        title="Follow me on LinkedIn"
-        href="https://www.linkedin.com/in/yourprofile"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
-      >
-        <FaLinkedin className="text-3xl text-gray-800" />
-      </a>
-    </div>
+        <a
+          title="Follow me on Instagram"
+          href="https://www.instagram.com/yourprofile"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+        >
+          <FaInstagram className="text-5xl text-gray-800 ml-5" /> {/* Added ml-5 for left margin */}
+        </a>
+        <a
+          title="Follow me on LinkedIn"
+          href="https://www.linkedin.com/in/yourprofile"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+        >
+          <FaLinkedin className="text-5xl text-gray-800 ml-5" /> {/* Added ml-5 for left margin */}
+        </a>
+      </div>
 
-   
+
+
     </div>
   );
 }

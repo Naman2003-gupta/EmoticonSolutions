@@ -37,6 +37,11 @@ const Page = () => {
       {/* Features Section */}
       <Features />
       
+      {/* Features */}
+      <div className="py-8">
+        <Feature /> 
+      </div>
+
       {/* About Section */}
       <About />
       
@@ -63,10 +68,7 @@ const Page = () => {
         <Blog />
       </div>
 
-      {/* Features */}
-      <div className="py-8">
-        <Feature /> 
-      </div>
+
 
       {/* Contact Us */}
       <div className='flex justify-center bg-white p-1'>
