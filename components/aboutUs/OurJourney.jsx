@@ -19,7 +19,7 @@ function Temp() {
     useEffect(() => {
         const interval = setInterval(() => {
             setAngle((prevAngle) => (prevAngle + 1) % 360);
-        }, 45);
+        }, 40);
 
         return () => clearInterval(interval);
     }, []);
@@ -98,7 +98,7 @@ function Temp() {
                 </div>
 
                 {/* Cards Section */}
-                <div className="h-screen w-full">
+                <div className="h-full w-full">
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                         {cardData.map((card, index) => (
                             <JouneyCard
