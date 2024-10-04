@@ -28,10 +28,10 @@ const Blog = () => {
     ];
 
     return (
-        <div className="container mx-auto px-6 py-10">
+        <div className="container mx-auto px-4 sm:px-6 py-10">
             <h2 className="text-3xl font-bold text-center mb-8">FEATURED BLOG</h2>
             <motion.div
-                className="flex gap-6"
+                className="flex flex-col md:flex-row gap-6"
                 initial="hidden"
                 animate="visible"
                 variants={{
@@ -39,31 +39,30 @@ const Blog = () => {
                     visible: { opacity: 1, transition: { staggerChildren: 0.3 } },
                 }}
             >
-                <div className="flex flex-col w-1/2 gap-4">
+                <div className="flex flex-col w-full md:w-1/2 gap-4">
                     {blogPosts.slice(0, 2).map((post, index) => (
                         <motion.div
                             key={index}
-                            className="bg-gray-100 text-black px-[2vw] py-[1vw] rounded-lg shadow-lg overflow-hidden flex transition-transform transform hover:bg-[#ffab00] hover:text-white hover:shadow-xl"
+                            className="bg-gray-100 text-black px-4 py-6 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row transition-transform transform hover:bg-[#ffab00] hover:text-white hover:shadow-xl"
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             whileHover={{ scale: 1.02 }}
                             transition={{ duration: 0.5 }}
-                            style={{ height: '50%' }}
                         >
                             <img
                                 src={post.image}
                                 alt={post.title}
-                                className="w-1/2 h-auto object-cover"
+                                className="w-full h-40 object-cover md:w-1/2 md:h-auto"
                                 loading="lazy" 
                             />
-                            <div className="p-4 w-1/2 flex flex-col justify-between">
+                            <div className="p-4 flex flex-col justify-between w-full md:w-1/2">
                                 <div>
                                     <h3 className="text-xl font-semibold">{post.title}</h3>
                                     <p className="mt-1 text-gray-500">{post.date}</p>
                                     <p className="mt-2 text-gray-600">{post.summary}</p>
                                 </div>
                                 <Button
-                                    size="py-1.5 px-3"
+                                    size="py-1.5 px-3 mt-2"
                                     name="Learn More"
                                     onClick={() => window.location.href = post.link}
                                 />
@@ -72,29 +71,28 @@ const Blog = () => {
                     ))}
                 </div>
 
-                <div className="w-1/2 flex flex-col">
+                <div className="flex flex-col w-full md:w-1/2">
                     <motion.div
-                        className="bg-gray-100 text-black px-[2vw] py-[1vw] rounded-lg shadow-lg overflow-hidden flex transition-transform transform hover:bg-[#ffab00] hover:text-white hover:shadow-xl"
+                        className="bg-gray-100 text-black px-4 py-6 rounded-lg shadow-lg overflow-hidden flex flex-col transition-transform transform hover:bg-[#ffab00] hover:text-white hover:shadow-xl"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         whileHover={{ scale: 1.02 }}
                         transition={{ duration: 0.5 }}
-                        style={{ height: '100%' }}
                     >
                         <img
                             src={blogPosts[2].image} 
                             alt={blogPosts[2].title}
-                            className="w-1/2 h-auto object-cover"
+                            className="w-full h-40 object-cover md:w-1/2 md:h-auto"
                             loading="lazy"  
                         />
-                        <div className="p-4 w-1/2 flex flex-col justify-between">
+                        <div className="p-4 flex flex-col justify-between">
                             <div>
                                 <h3 className="text-xl font-semibold">{blogPosts[2].title}</h3>
                                 <p className="mt-1 text-gray-500">{blogPosts[2].date}</p>
                                 <p className="mt-2 text-gray-600">{blogPosts[2].summary}</p>
                             </div>
                             <Button
-                                size="py-1.5 px-3"
+                                size="py-1.5 px-3 mt-2"
                                 name="Learn More"
                                 onClick={() => window.location.href = blogPosts[2].link}
                             />

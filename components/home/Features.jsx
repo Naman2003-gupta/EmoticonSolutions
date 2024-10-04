@@ -60,7 +60,6 @@ const Features = () => {
     }
   }, [inView, controls]);
 
-  // Ensure that the style element is added only in the browser
   useEffect(() => {
     const keyframes = `
       @keyframes snatchLeft {
@@ -100,7 +99,6 @@ const Features = () => {
     document.head.appendChild(style);
 
     return () => {
-      // Cleanup the style element when the component is unmounted
       document.head.removeChild(style);
     };
   }, []);
@@ -108,6 +106,7 @@ const Features = () => {
   const handleClick = () => {
     alert('Button clicked!');
   };
+
   return (
     <div className="flex flex-col-reverse md:flex-row gap-4 overflow-hidden py-8">
       {/* Left Section */}
@@ -142,14 +141,14 @@ const Features = () => {
         transition={{ duration: 0.6 }}
       >
         <div
-          className="flex justify-around flex-col mb-20 lg:mb-0"
+          className="flex flex-col justify-center mb-20 lg:mb-0"
           onMouseEnter={() => setHover(true)}
           onMouseLeave={() => setHover(false)}
         >
-          <h2 className="text-[4vw] sm:text-[3vw] md:text-[2.5vw] lg:text-[2vw] font-bold">
+          <h2 className="text-[5vw] sm:text-[4vw] md:text-[3vw] lg:text-[2.5vw] font-bold text-center md:text-left">
             Crafting Tomorrow&apos;s <span className="text-[#ffab00]">Digital</span> Solutions
           </h2>
-          <p className="mt-4 text-[3vw] sm:text-[2vw] md:text-[1.5vw] lg:text-[1vw] leading-relaxed">
+          <p className="mt-4 text-[4vw] sm:text-[3vw] md:text-[2vw] lg:text-[1.5vw] leading-relaxed">
             We deliver pixel-perfect, responsive, and scalable solutions that streamline your digital presence. Our dynamic approach ensures every project is optimized for growth, performance, and creativity.
           </p>
           <div className="w-full md:w-1/2 pt-3">
@@ -158,10 +157,10 @@ const Features = () => {
         </div>
 
         <div className="hidden md:flex flex-col items-center justify-center p-3 bg-gray-200 rounded-lg shadow-lg">
-          <div className="text-[2vw] md:text-[2.5vw] lg:text-[3vw] font-bold text-[#1992B2] mb-1">
+          <div className="text-[4vw] md:text-[3vw] lg:text-[2.5vw] font-bold text-[#1992B2] mb-1">
             {number}
           </div>
-          <p className="text-[1.5vw] md:text-[2vw] lg:text-[2.5vw] text-gray-700 font-semibold">Projects Completed</p>
+          <p className="text-[3vw] md:text-[2vw] lg:text-[1.5vw] text-gray-700 font-semibold">Projects Completed</p>
         </div>
       </motion.div>
     </div>

@@ -26,7 +26,7 @@ const Feature = () => {
     ];
 
     return (
-        <div className="container mx-auto px-6 py-10">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-10">
             <h2 className="text-3xl font-bold text-center mb-8">FEATURES</h2>
             <motion.div
                 className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6"
@@ -40,7 +40,7 @@ const Feature = () => {
                 {featuresData.map((feature, index) => (
                     <motion.div
                         key={index}
-                        className="bg-gray-100 text-black px-[2vw] py-[1vw] rounded-lg border-[#f06529] w-64 h-auto flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white hover:shadow-lg"
+                        className="bg-gray-100 text-black p-4 rounded-lg border border-[#f06529] flex flex-col items-center justify-center gap-4 transition-all duration-300 ease-in-out hover:bg-[#ffab00] hover:text-white hover:shadow-lg"
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
                         whileHover={{ scale: 1.05 }}
@@ -49,14 +49,14 @@ const Feature = () => {
                         <motion.img
                             src={feature.image}
                             alt={feature.title}
-                            className="w-32 h-32 mb-4 rounded-full object-cover"
+                            className="w-24 h-24 mb-4 rounded-full object-cover"
                             loading="lazy"
                             initial={{ rotate: 0 }}
                             whileHover={{ rotate: 360 }}
                             transition={{ duration: 0.5 }}
                         />
-                        <h3 className="text-xl font-semibold">{feature.title}</h3>
-                        <p className="text-center">{feature.description}</p>
+                        <h3 className="text-lg font-semibold text-center">{feature.title}</h3>
+                        <p className="text-center text-sm">{feature.description}</p>
                     </motion.div>
                 ))}
             </motion.div>
