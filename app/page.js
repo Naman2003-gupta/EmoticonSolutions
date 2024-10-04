@@ -5,9 +5,11 @@ import Features from '../components/home/Features';
 import About from '../components/home/About';
 import Testimonials from '../components/home/Testimonials';
 import ParallaxSection from '../components/home/ParallaxSection';
-import Hero from '../components/home/hero';
+import Hero from '../components/home/Hero';
 import WhyChooseUs from '../components/aboutUs/WhyChooseUs';
 import ContactForm from '../components/contactForm/ContactForm';
+import Blog from '../components/home/Blog'; 
+import Feature  from '../components/home/Feature';
 
 const Page = () => {
   const sectionData = {
@@ -32,10 +34,13 @@ const Page = () => {
     <div className="px-6 z-10">
       {/* Hero Section */}
       <Hero />
+      
       {/* Features Section */}
       <Features />
+      
       {/* About Section */}
       <About />
+      
       {/* Parallax Section */}
       <div className="py-8">
         <ParallaxSection
@@ -51,14 +56,22 @@ const Page = () => {
       {/* Testimonial Section */}
       <Testimonials />
 
-   
-
       {/* Why Choose Us  */}
       <WhyChooseUs sectionData={sectionData} />
+      
+      {/* Blog*/}
+      <div className="py-8">
+        <Blog />
+      </div>
+
+      {/* Features */}
+      <div className="py-8">
+        <Feature /> 
+      </div>
 
       {/* Contact Us */}
       <div className='flex justify-center bg-white p-1'>
-      <ContactForm/>
+        <ContactForm />
       </div>
 
       {/* Thank You */}
@@ -71,7 +84,6 @@ const Page = () => {
           buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
           backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
         />
-
       </div>
     </div>
   );
