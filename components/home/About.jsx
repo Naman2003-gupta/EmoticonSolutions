@@ -21,11 +21,11 @@ const About = () => {
       const bar = document.querySelector('.timeline-bar');
       const indicator = document.querySelector('.indicator');
       const scrollHeight = document.documentElement.scrollHeight;
-      const clientHeight = window.innerHeight; // Adjust based on window height
+      const clientHeight = window.innerHeight; 
       const scrollTop = window.scrollY;
 
-      const offset = 220; // Distance before the animation starts
-      const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 100;
+      const offset = 1000; 
+      const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 500;
       const boundedScrollPercent = Math.max(0, Math.min(100, scrollPercent));
       const numCards = cardData.length;
       const index = Math.floor(boundedScrollPercent / (100 / numCards));
@@ -33,13 +33,13 @@ const About = () => {
       setCurrentIcon(cardData[Math.min(index, numCards - 1)]?.icon || null);
 
       if (bar) {
-        bar.style.height = `${boundedScrollPercent}%`; // Adjust the height based on scroll
+        bar.style.height = `${boundedScrollPercent}%`; 
       }
 
       if (indicator) {
         const barHeight = bar.getBoundingClientRect().height;
         const maxIndicatorTop = barHeight - indicator.clientHeight;
-        indicator.style.top = `${Math.min(maxIndicatorTop, barHeight)}px`; // Keep indicator within bounds
+        indicator.style.top = `${Math.min(maxIndicatorTop, barHeight)}px`; 
       }
     };
 
