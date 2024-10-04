@@ -16,8 +16,7 @@ const Page = () => {
     title: 'Why Choose Us',
     description:
       'More the years, the better the solutions! We have been partnering with brands and offering our expertise for more than a decade.',
-    imageSrc:
-      'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/06/30185457/hm_whychs-new.png',
+    imageSrc:'/home/Hww.jpg',
     features: [
       { title: 'Quality', description: 'We aim to deliver high-quality products.' },
       { title: 'Reliability', description: 'We are always dependable and consistent.' },

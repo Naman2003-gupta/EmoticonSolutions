@@ -15,7 +15,7 @@ const sectionData = {
   description:
     'More the years, the better the solutions! We have been partnering with brands and offering our expertise for more than a decade.',
   imageSrc:
-    'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/06/30185457/hm_whychs-new.png',
+    'https://img.freepik.com/free-vector/people-asking-questions-concept-illustration_114360-24181.jpg?t=st=1728022960~exp=1728026560~hmac=39155551897575077a99dcf0a59f767b2245a447a658924d98ec00d7724ed460&w=996',
   features: [
     { title: 'Quality', description: 'We aim to deliver high-quality products.' },
     { title: 'Reliability', description: 'We are always dependable and consistent.' },
