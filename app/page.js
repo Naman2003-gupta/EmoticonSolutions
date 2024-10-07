@@ -6,7 +6,7 @@ const Features = lazy(() => import('../components/home/Features'));
 const About = lazy(() => import('../components/home/About'));
 const Testimonials = lazy(() => import('../components/home/Testimonials'));
 const ParallaxSection = lazy(() => import('../components/home/ParallaxSection'));
-const Hero = lazy(() => import('../components/home/Hero'));
+const Hero = lazy(() => import('@/components/home/hero'));
 const WhyChooseUs = lazy(() => import('../components/aboutUs/WhyChooseUs'));
 const ContactForm = lazy(() => import('../components/contactForm/ContactForm'));
 const Blog = lazy(() => import('../components/home/Blog'));
