@@ -7,7 +7,7 @@ import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-i
 import DropDown from './Dropdown';
 import ContactForm from '../contactForm/ContactFormModal';
 import { FaInstagram, FaLinkedin } from 'react-icons/fa';
-
+import Topbar from '../global/TopBar';
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -25,7 +25,8 @@ const Header = () => {
   };
 
   return (
-    <div>
+    <div className=''>
+      <Topbar/>
       <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
       <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
