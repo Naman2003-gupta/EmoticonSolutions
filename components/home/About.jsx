@@ -97,10 +97,10 @@ const About = () => {
         {/* For sm view */}
         <div className="flex flex-row md:hidden">
           {/* Timeline Bar on Left */}
-          <div className="timeline-bar bg-[#00abf0] w-[4px] h-full mt-8"></div>
+          <div className="timeline-bar bg-[#00abf0] w-[4px] h-full mt-8 hidden "></div>
 
           {/* Cards on the Right */}
-          <div className="flex flex-col w-full pl-4">
+          <div className="flex flex-col w-full">
             {cardData.map((card, index) => (
               <motion.div
                 key={index}

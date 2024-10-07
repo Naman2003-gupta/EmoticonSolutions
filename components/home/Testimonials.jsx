@@ -93,11 +93,11 @@ const Testimonials = () => {
 
   return (
     <div className="w-full flex flex-col items-center justify-center pt-16 pb-10">
-      <ul className="relative flex justify-center w-[60vw] h-[50vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300">
+      <ul className="relative flex justify-center w-[60vw] h-[40vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300">
         {testimonials.map((item, index) => (
           <li
             key={item.id}
-            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[40vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300"
+            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[31vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300"
             style={{
               background: `linear-gradient(45deg, ${
                 item.id % 2 === 0 ? "#fdbb2d" : "#22c1c3"
@@ -111,13 +111,13 @@ const Testimonials = () => {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-[20vw] h-[20vw] md:w-36 md:h-36 rounded-full"
+                  className="w-[16vw] h-[16vw] md:w-36 md:h-36 rounded-full pb-[0.4vw]"
                 />
-                <h3 className="text-[1.5vw] font-bold mb-2">{item.name}</h3>
-                <p className="text-[1.7vw] md:text-lg lg:text-xl italic mb-[1vw]">
+                <h3 className="text-[2.6vw] md:text-[2vw] lg:text-[1.8vw] font-bold pb-[1vw]">{item.name}</h3>
+                <p className="text-[2vw] md:text-[1.7vw] lg:text-[1.5vw] italic pb-[0.3vw]">
                   {item.role}
                 </p>
-                <p className="text-[1.5vw] text-center">{item.feedback}</p>
+                <p className="text-[0.6rem] leading-[2.8vw] text-center sm:text-[1.5vw] sm:leading-none md:text-[2vw] md:leading-none">{item.feedback}</p>
               </>
             ) : (
               <>
