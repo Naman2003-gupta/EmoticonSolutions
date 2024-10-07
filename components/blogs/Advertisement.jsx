@@ -12,7 +12,7 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}
     const ad = [
         {
             path:'https://img.freepik.com/free-vector/seo-concept-retro-symbol-isolated_98292-4572.jpg?t=st=1726477485~exp=1726481085~hmac=8a1251949e2544f4f0fd546979ff02698b1fa5461592a49c01982410ccfa485a&w=826',
-            heading1:'Web Development',
+            heading1:'Web Dev',
             Size:'text-4xl font-extrabold justify-center',
              
         },
@@ -45,7 +45,7 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}
     ]
   return (
 
-          <div className={`${classname}`}>
+          <div className={`${classname}   `}>
             <Stylebar title={'Advertisement'} />
             <div className={`flex flex-col gap-6  md:w-4/5 mx-auto shadow-custom2 md:shadow-custom1 mt-4 `}>
 <div className={`   ${visibilityOfAd} `}>

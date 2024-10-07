@@ -2,13 +2,8 @@
 import dynamic from 'next/dynamic';
 import { FaYoutube, FaFacebookSquare, FaPinterest, FaInstagram, FaTwitter, FaPlus } from 'react-icons/fa';
 
-// import Button from '../../components/buttons/button';
-// import Input from '../../components/Input';
-import { motion } from 'framer-motion';
 import Link from 'next/link';
-// import Image from '../../components/Image'
 
-// Dynamically import components with SSR disabled
 
 const HeadingAndText = dynamic(() => import('@/components/blogs/HeadingAndText'), { ssr: false });
 const Stylebar = dynamic(() => import('../../components/blogs/Stylebar'), { ssr: false });
@@ -43,7 +38,7 @@ const page = () => {
   }
 
   return (
-    <div className='w-4/5 mx-auto pb-14 mt-20'>
+    <div className='w-[90%] mx-auto pb-14 mt-20 '>
       <div className='  flex justify-center pb-4'>
         <HeadingAndText heading1={'Blogs'} Size={'text-5xl font-extrabold '} />
       </div>
@@ -51,8 +46,8 @@ const page = () => {
       <div className='flex flex-col mt-2 gap-5 '>
         <Stylebar title={'Buy the book'} />
 
-        <div className='md:flex'>
-          <div className='lg:w-[68%] md:px-6  flex flex-col gap-6'>
+        <div className='md:flex  '>
+          <div className='md:w-[60%] md:px-6  flex flex-col gap-6 border-2'>
          <div className='  '>
          <HeadingAndText
               heading1={'Web'}
@@ -60,14 +55,14 @@ const page = () => {
               heading2={'Development'}
               color1={'text-heading'}
               
-              desc={`Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Tempore, libero culpa repellendus labore deserunt inventore eum iusto assumenda cum molestias consequatur eligendi.
-                Voluptatem, incidunt quidem dolor dicta assumenda hic deleniti.`}
+              desc={`**Web Development: The Latest Trends and Innovations**
+
+Web development continues to evolve rapidly, with new tools and technologies transforming the way websites and applications are built. The rise of **JAMstack architecture**, **serverless computing**, and **headless CMS** has revolutionized backend development, making it faster and more efficient. On the frontend, **React**, **Vue**, and **Svelte** dominate, with **Next.js** leading the charge for static site generation and server-side rendering. In addition, **Web3** technologies, **progressive web apps (PWAs)**, and **AI-driven development** are shaping the future, offering innovative ways to create more dynamic, secure, and engaging web experiences.`}
                 
             />
          </div>
 
-            <div className='flex justify-center items-center'>
+            <div className='flex justify-center items-center border-2'>
               <Image width={''} height={'max-h-96'} path={'https://img.freepik.com/premium-photo/it-manager-ai-researcher-department-abstract-design_1297153-16299.jpg?w=826'} />
             </div>
 
@@ -84,8 +79,19 @@ const page = () => {
              </div>
             </div>
 
-            <div className=''>
-              <HeadingAndText heading1={'What is Web '} heading2={'Development?'} Size={'text-4xl font-extrabold flex '} desc={''} />
+         
+          </div>
+
+        
+       <div className=' md:w-[40%]'>
+       <Advertisement classname={' '} visibilityOfBlog={'hidden'} />
+       </div>
+
+        </div>
+
+        <div className=' flex gap-2'>
+        <div className=' '>
+              <HeadingAndText heading1={'What is Web Dev ?'} Size={'text-4xl font-extrabold flex '} desc={''} />
              
             
             <div className='cursor-pointer' >
@@ -98,11 +104,20 @@ const page = () => {
               
                
             </div>
-          </div>
-
+        <div className=' '>
+              <HeadingAndText heading1={'What is Web Dev ?'} Size={'text-4xl font-extrabold flex '} desc={''} />
+             
+            
+            <div className='cursor-pointer' >
+            <Link href={`/blogs/1`}>
+          
+            <Image  path={'https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'} height={'max-h-92'} />
+                    </Link>
+            </div>
         
-          <Advertisement classname={'md:w-[30%]'} visibilityOfBlog={'hidden'} />
-
+              
+               
+            </div>
         </div>
 
         <div className='gap-2 border-green-700 mt-10 '>
@@ -111,7 +126,7 @@ const page = () => {
             {
               DevTools.map((val,index)=>{
                 return <Link href={`/blogs/${val.id}`} key={val.id}>
-                  <Image height={'min-h-20'} width={''} path={val.path} />
+                  <Image height={'min-h-20'} width={''}  path={val.path} />
                 </Link> 
               })
             }

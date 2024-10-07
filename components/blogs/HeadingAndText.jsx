@@ -4,7 +4,7 @@ const HeadingAndText = ({ heading1, desc, Size,classname,heading2,color }) => {
   const middleIndex = Math.floor(title.length/2);
   const title1 = title.slice(0,middleIndex).join(' ')
   const title2 = title.slice(middleIndex).join(' ')
-  
+
       return (
         <>
           <div className={`   gap-2`}>

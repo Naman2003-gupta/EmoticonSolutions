@@ -11,7 +11,8 @@ const BlogData = [
       "heading": "Introduction to Next.js",
       "author": "Jane Doe",
       "date": "2024-09-15",
-      "data": "Next.js is a popular framework for building React applications with features such as server-side rendering, static site generation, and more.",
+      "data": "Next.js has emerged as one of the most popular frameworks for building React applications, offering a robust set of features that cater to modern web development needs. Designed to enhance the capabilities of React, Next.js provides a seamless development experience with its emphasis on performance, scalability, and user experience.\n\nOne of the standout features of Next.js is its support for **server-side rendering (SSR)**, which allows web pages to be generated on the server and sent to the client fully rendered. This results in faster initial load times and improved SEO, as search engines can easily crawl the fully rendered HTML. In addition to SSR, Next.js supports **static site generation (SSG)**, enabling developers to pre-render pages at build time. This approach is ideal for content-heavy sites where performance and loading speed are paramount.\n\nAnother noteworthy feature of Next.js is **incremental static regeneration (ISR)**, which allows developers to update static content without needing a full rebuild of the application. This flexibility enables efficient updates and ensures that users always see the latest content.\n\nNext.js also simplifies routing with its file-based routing system, allowing developers to create routes simply by adding files in the `pages` directory. This intuitive approach reduces the complexity of routing management and accelerates development.\n\nAdditionally, Next.js provides built-in support for **API routes**, allowing developers to create serverless functions that can handle requests directly within their applications. This feature is particularly useful for building full-stack applications without needing a separate backend.\n\nThe framework also includes **image optimization**, automatically resizing and serving images in the most efficient formats, further enhancing performance.\n\nWith a thriving community and a wealth of plugins and integrations, Next.js continues to evolve, making it an excellent choice for developers looking to build high-performance, scalable web applications. Whether you're creating a small portfolio site or a complex web application, Next.js offers the tools and features necessary to deliver a seamless and engaging user experience. As web development trends continue to shift towards performance and efficiency, Next.js stands out as a go-to framework for developers worldwide.",
+
       "path": "https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
     },
     {
@@ -42,7 +43,7 @@ const BlogData = [
 
 
     const {id}  = useParams();
-    console.log("id............",id)
+  
        
     const BlogPost = BlogData.find(val => val.id === parseInt(id));
 
@@ -52,8 +53,8 @@ const BlogData = [
    
   return (
     <>
-<div className='flex w-4/5 mx-auto p-8 mt-8 md:flex-row flex-col '>
-<div className='w-[70%] mx-auto  '>
+<div className='flex w-4/5 mx-auto md:p-8 mt-8 md:flex-row flex-col pb-8'>
+<div className='md:w-[70%] mx-auto  '>
     <div className=''>
     <div className=''>
     <HeadingAndText heading2={BlogPost.heading} Size={'font-extrabold text-3xl'}/>
@@ -63,12 +64,13 @@ const BlogData = [
 
     
     </div>
-    <div className=' mt-4'>
+    <div className=' mt-4  border-2'>
       <Image path={BlogPost.path}></Image>
     </div>
 
-    <div className=' mt-10 p-4'>
-    <HeadingAndText desc={BlogPost.data} Size={'text-lg '}/>
+    <div className=' mt-10 p-4 border-2 '>
+    <HeadingAndText desc={BlogPost.data} heading2={BlogPost.heading} Size={'text-xl font-bold'}/>
+   
       
     </div>
 
@@ -77,7 +79,7 @@ const BlogData = [
     
     </div>
 
-<div className=' md:w-[30%]  w-full hidden md:block'>
+<div className=' md:w-[30%]  w-full hidden md:block '>
 
   <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={' md:flex-col '} color={'black'}/>
 </div>
@@ -86,7 +88,7 @@ const BlogData = [
 <div>
 
   
-<div className='border-2 md:hidden'>
+<div className='border-2 md:hidden mt-4'>
   <Image path={'https://th.bing.com/th/id/R.a004067273fbb4bbcf72f13cf13e1b55?rik=3ufPx6Er4Il0aQ&riu=http%3a%2f%2fwww.blogflickr.com%2fwp-content%2fuploads%2f2018%2f02%2fAdvertisement-Media.jpg&ehk=EucyrHZJ7aAY5eMF0Gz0jkM77R3XJbWb9Ks1XmwRGuw%3d&risl=&pid=ImgRaw&r=0'}/>
 </div>
 
