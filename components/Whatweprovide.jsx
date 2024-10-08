@@ -12,11 +12,12 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
     <div className="flex flex-col lg:flex-row items-center">
       
       <motion.div
-        className="lg:w-1/2 px-6 lg:px-16 py-8 lg:py-0"
-        initial={{ opacity: 0, x: -100 }}
+        className="lg:w-1/2 px-6 lg:px-16 lg:py-0"
+        initial={{ opacity: 0, x: -200 }}
         whileInView={{ opacity: 1, x: 0 }}
-        transition={{ duration: 1 }}
-        viewport={{ once: true }}
+        // transition={{ duration: 1 }}
+        transition={{ duration: 0.5, ease: "easeOut" }}
+        // viewport={{ once: true }}
       >
         <h1 className="text-[5vw]  opacity-15 font-bold text-[#1992b2]">
           {mtitle}

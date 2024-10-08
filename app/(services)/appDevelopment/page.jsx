@@ -154,7 +154,7 @@ Development Company"
           buttonText="Amplify Your Business Socially "
           facts="71% of consumers who have had a good social media service experience with a brand recommend it to others"
           description="Make your brand heard & shared with social media strategy/campaign crafted after in-depth study of your business goals."
-          imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190538/Quality-First-Approach.png"
+          imageUrl="https://img.freepik.com/free-vector/application-development-concept-illustration_1284-55776.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid"
         />
         </div>
       <div className="mt-20">
@@ -164,7 +164,7 @@ Development Company"
           buttonText="Increase Your Brand Awareness & Loyalty"
           facts="47% of buyers consume nearly 5 pieces of content before talking to a sales rep"
           description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
-          imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190528/Easy-Communication.png"
+          imageUrl="https://img.freepik.com/free-vector/smartwatches-mobile-apps-development-abstract-concept-illustration_335657-3857.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid"
         />;
         </div>
         <div className="bg-gray-500 p-2">

@@ -112,13 +112,13 @@ const Header = () => {
       )}
 
       {/* Twitter Link */}
-      <div className="fixed bottom-0 right-0 mb-4 mr-4 z-10 flex space-x-4">
+      <div className="fixed bottom-0 right-1 z-10 flex gap-[2vw]">
         <a
           title="Follow me on Instagram"
           href="https://www.instagram.com/yourprofile"
           target="_blank"
           rel="noopener noreferrer"
-          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+          className="w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
           <FaInstagram className="text-5xl text-gray-800 ml-5" /> 
         </a>
@@ -127,7 +127,7 @@ const Header = () => {
           href="https://www.linkedin.com/in/yourprofile"
           target="_blank"
           rel="noopener noreferrer"
-          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+          className="w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
           <FaLinkedin className="text-5xl text-gray-800 ml-5" /> 
         </a>

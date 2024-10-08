@@ -3,24 +3,24 @@ import React from "react";
 
 const data = [
   [
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-1.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-2.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: '/images/2.jpeg', text: "A sleek, user-friendly dev studio website showcasing our expertise, services, and projects, designed to attract and engage clients effectively." },
+    { src: "/images/3.jpeg", text: "Developing a dynamic .NET digital marketing website focused on showcasing services, optimizing client engagement, and driving business growth." },
+    { src: "/images/4.jpeg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
   ],
   [
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-3.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-4.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-5.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: "/images/5.jpeg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: "/images/6.jpeg", text: "Developing a dynamic .NET digital marketing website focused on showcasing services, optimizing client engagement, and driving business growth." },
+    { src: "/images/7.jpeg", text: "A sleek, user-friendly dev studio website showcasing our expertise, services, and projects, designed to attract and engage clients effectively." },
   ],
   [
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-6.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-7.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-8.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: "/images/8.jpeg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: "/images/9.jpeg", text: "Developing a dynamic .NET digital marketing website focused on showcasing services, optimizing client engagement, and driving business growth." },
+    { src: "/images/10.jpeg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
   ],
   [
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-9.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-10.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
-    { src: "https://flowbite.s3.amazonaws.com/docs/gallery/masonry/image-11.jpg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
+    { src: "/images/11.jpeg", text: "A sleek, user-friendly dev studio website showcasing our expertise, services, and projects, designed to attract and engage clients effectively." },
+    { src: "/images/12.jpeg", text: "Developing a dynamic .NET digital marketing website focused on showcasing services, optimizing client engagement, and driving business growth." },
+    { src: "/images/13.jpeg", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s" },
   ],
 ];
 
@@ -32,7 +32,9 @@ const EventCard = () => {
           {data.map((column, colIndex) => (
             <div key={colIndex} className="grid gap-4">
               {column.map((item, imgIndex) => (
+                
                 <div key={imgIndex} className="relative group">
+                 
                   <img
                     className="h-auto max-w-full rounded-lg"
                     src={item.src}

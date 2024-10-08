@@ -103,7 +103,8 @@ const App = () => {
       />
 
       <div>
-        <DProcess steps={steps} />
+        <DProcess steps={steps} 
+        title2="Our Process"/>
       </div>
       
      
