@@ -36,13 +36,13 @@ const Topbar = () => (
  
   </div>
   <div className=''>
-  <span className='text-sm'>+91 8264470355 , </span>
+  <span className='text-sm'>+91 977972776 , </span>
   </div>
   </div>
 
  
   <div className='pl-5  md:pl-1'>
-  <span className="text-sm ">Kt@email.com</span>
+  <span className="text-sm ">Kreativantech@gmail.com</span>
   </div>
 
 </div>
