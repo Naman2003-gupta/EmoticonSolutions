@@ -10,7 +10,7 @@ const ExpansionTile = ({ title, children }) => {
   };
 
   return (
-    <div className="relative">
+    <div className="absolute z-100">
       <button
         onClick={toggleOpen}
         className="w-full text-left    focus:outline-none flex justify-between items-center"

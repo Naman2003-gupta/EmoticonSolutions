@@ -43,7 +43,7 @@ const Header = () => {
               <ul className="hidden md:flex items-center justify-between px-4 mx-auto font-semibold font-heading space-x-12">
                 <li><a className="hover:text-gray-200  zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
-                <li><a className="hover:text-gray-200 zoom-large text-blacktext" ><DropDown /></a></li>
+                <li><a className="hover:text-gray-200 zoom-large text-blacktext" href="/webDevelopment"><DropDown/></a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
               </ul>
 
@@ -74,34 +74,34 @@ const Header = () => {
             </svg>
           </button>
         </div>
-        <ul className="flex flex-col p-4 space-y-4 font-semibold">
+        <ul className="flex flex-col p-4 gap-4 font-semibold">
           <li><a className="hover:text-gray-700" href="/">Home</a></li>
           <li><a className="hover:text-gray-700" href="/aboutUs">About Us</a></li>
-          <li>
+          <li><a className="hover:text-gray-700" href="/webDevelopment">Web Development</a></li>
+          <li><a className="hover:text-gray-700" href="/appDevelopment">App Development</a></li>
+          <li><a className="hover:text-gray-700" href="/digitalMarketing">Digital Marketing</a></li>
+          <li><a className="hover:text-gray-700" href="/uiux">Graphics Marketing</a></li>
+          {/* <li>
             <ExpansionTile title="Services">
-              <a href="#" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
+              <a href="/webDevelopment" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
                 <FaCode className="mr-2" />
                 Web Development
               </a>
-              <a href="#" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
+              <a href="appDevelopment" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
                 <FaMobileAlt className="mr-2" />
                 App Development
               </a>
-              <a href="#" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
+              <a href="uiux" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
                 <FaPaintBrush className="mr-2" />
                 Graphics
               </a>
-              <a href="#" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
+              <a href="digitalMarketing" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
                 <FaSearch className="mr-2" />
-                SEO
-              </a>
-              <a href="#" className="flex items-center px-4 py-3 text-sm text-gray-600 capitalize transition-colors duration-200 transform hover:bg-gray-100">
-                <FaPenFancy className="mr-2" />
-                Content Writing
+                Digital Marketing
               </a>
             </ExpansionTile>
-          </li>
-          <li><a className="hover:text-gray-700" href="#">Blogs</a></li>
+          </li> */}
+          <li><a className="hover:text-gray-700" href="/blogs">Blogs</a></li>
           <li><a className="hover:text-gray-700" href="#" onClick={open}>Contact Us</a></li>
         </ul>
       </div>
