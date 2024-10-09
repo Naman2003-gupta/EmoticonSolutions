@@ -119,7 +119,7 @@ const Header = () => {
           href="https://www.instagram.com/yourprofile"
           target="_blank"
           rel="noopener noreferrer"
-          className="border w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+          className=" w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
           <FaInstagram className="text-5xl text-gray-800 ml-5 " /> 
         </a>
