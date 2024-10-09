@@ -1,6 +1,8 @@
 import React from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
+import DProcessmv from "@/components/Dprocessmv";
+
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
 import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
@@ -73,15 +75,15 @@ const App = () => {
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
   const cardData = [
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p2.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p1.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p3.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
   ];
@@ -100,13 +102,18 @@ Development Company"
         stats={stats}
       />
 
-      <div>
+      <div className="hidden md:block">
         <DProcess steps={steps}
         title={"Elevate User Experience with Mobile App Development Services"}
         description={"We offer mobile app development services for the modern era that exceeds market norms and industry standards."}
         />
       </div>
-      {/* <Project /> */}
+      <div className="block lg:hidden">
+        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <DProcessmv
+        />
+      </div>
+      
       <div className="flex justify-center  items-center py-10 ">
     <Project
       cardData={cardData}
