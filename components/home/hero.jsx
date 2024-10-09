@@ -86,17 +86,17 @@ const Hero = () => {
           <div className="bg-[#ffab00] p-2 rounded-full">
             <FaCheck className="w-4 h-4 text-white" />
           </div>
-          <p className="text-lg font-semibold">InnoHub Marketing Agency</p>
+          <p className="text-lg font-semibold">Web Development Agency</p>
         </div>
 
   
         <h1 className="text-3xl md:text-6xl font-bold">
-          We are available for <span className="text-[#ffab00]">Marketing</span>
+          We are available for <span className="text-[#ffab00]">Develop</span>
         </h1>
 
   
         <p className="mt-4 text-[3vw] md:text-[1.5vw] leading-relaxed">
-          This is a paragraph that spans multiple lines. It will be responsive and adapt to various screen sizes. The text size will adjust to ensure readability across devices.
+        At our web development agency, we specialize in creating custom websites and apps that are fast, responsive, and visually stunning. We focus on delivering seamless user experiences and scalable solutions tailored to your business needs.
         </p>
 
         <div className="w-full md:w-1/2">

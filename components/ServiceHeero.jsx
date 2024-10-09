@@ -11,7 +11,7 @@ const ServiceHeero = ({
   stats
 }) => {
   return (
-    <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center bg-white">
+    <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center">
       <div
         className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
       >
@@ -69,3 +69,7 @@ const ServiceHeero = ({
 };
 
 export default ServiceHeero;
+
+
+
+

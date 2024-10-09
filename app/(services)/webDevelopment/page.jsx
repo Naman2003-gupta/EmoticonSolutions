@@ -1,6 +1,8 @@
 import React from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
+import DProcessmv from "@/components/Dprocessmv";
+
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
 import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
@@ -32,59 +34,59 @@ const App = () => {
     {
       stepNumber: 1,
       icon: <FaBullhorn size={24} />,
-      title: 'Social Media Management',
-      description: 'We manage your brand\'s social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
+      title: 'Ideation',
+      description: 'At Apptunix, our web application development journey starts with creative idea generation, brainstorming sessions, and thorough validation to ensure the of the concepts',
     },
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
-      title: 'Search Engine Optimization (SEO)',
-      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your site\'s ranking on search engines and driving organic traffic.',
+      title: 'Conduction Competitive Analysis',
+      description: 'In the next stage, our web app developer team formulates a well-structured strategy, collecting relevant information and market insights through a comprehensive competitive analysis.',
     },
     {
       stepNumber: 3,
       icon: <FaPenNib size={24} />,
-      title: 'Content Creation',
-      description: 'Our team crafts compelling content, including blog posts, videos, and infographics that resonate with your audience and build your brand authority.',
+      title: 'Intuitive UI/UX Design',
+      description: 'Then we focus on creating a visually appealing and user-centric interface with intuitive navigation, ensuring it effectively conveys your brands message in the most appealing manner.',
     },
     {
       stepNumber: 4,
       icon: <FaEnvelope size={24} />,
-      title: 'Email Marketing',
-      description: 'We develop personalized email marketing campaigns that nurture leads, promote your services, and maintain communication with your customers.',
+      title: 'Development Phase',
+      description: 'As a reputable web app development company, we further dedicate ourselves to crafting responsive and custom web apps that precisely align with our clients specific requirements.',
     },
     {
       stepNumber: 5,
       icon: <FaChartLine size={24} />,
-      title: 'Data Analytics & Reporting',
-      description: 'Our data-driven approach helps track performance metrics, providing insights into what works best and fine-tuning your digital marketing strategy accordingly.',
+      title: 'Robust Testing',
+      description: 'Our skilled team of testers conducts rigorous testing at various stages to ensure the final web application is error-free and free of glitches, guaranteeing a seamless user experience.',
     },
     {
       stepNumber: 6,
       icon: <FaUsers size={24} />,
-      title: 'Targeted Advertising',
-      description: 'We create paid advertising campaigns that target specific demographics and audiences, ensuring maximum ROI for your marketing spend.',
+      title: 'Deployment',
+      description: 'After meticulous testing in iterative stages, our developers finally launch the web app, ensuring a smooth and efficient deployment process.',
     },
     {
       stepNumber: 7,
       icon: <FaLifeRing size={24} />,
-      title: 'Ongoing Support and Optimization',
-      description: 'We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business.',
+      title: 'Support and Maintenance',
+      description: 'Lastly, Apptunix provides ongoing support and maintenance to ensure that your web application remains optimized, secure, and up-to-date, offering a seamless user experience over time.',
     },
   ];
 
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
   const cardData = [
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p3.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p2.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p1.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
   ];
@@ -105,8 +107,14 @@ specific needs."
         stats={stats}
       />
 
-      <div>
-        <DProcess steps={steps} />
+      <div className="hidden md:block">
+        <DProcess steps={steps} 
+        title2="Our Proven Web App Development Process"/>
+      </div>
+      <div className="block lg:hidden">
+        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <DProcessmv
+        />
       </div>
       
      

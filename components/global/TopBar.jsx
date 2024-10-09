@@ -9,7 +9,7 @@ import {
 } from "react-icons/fa";
 
 const Topbar = () => (
-  <div className="w-full bg-[#1e5369] gap-2 md:px-4  text-white flex py-2  ">
+  <div className="w-full bg-[#1e5369] gap-2 md:px-4  text-white flex py-2 px-2 ">
        <div className=' w-1/2   flex flex-col md:flex-row '>
  
       <div className='flex  items-center '>

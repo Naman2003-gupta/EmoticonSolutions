@@ -3,13 +3,12 @@ import Button from '../buttons/button';
 import ReactCurvedText from 'react-curved-text';
 import JouneyCard from "./JouneyCard";
 
+
+
 const cardData = [
-    { year: '2013', title: 'Code Brew', status: 'Launched' },
-    { year: '2015', title: 'SkyLine', status: 'Started' },
-    { year: '2018', title: 'MoonBase', status: 'Deployed' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
+    { year: '2022', title: 'Code Brew', status: 'Launched', iconSrc:"/images/rocket.png" },
+    { year: '2023', title: 'SkyLine', status: 'Started', iconSrc:"/images/rocket.png" },
+    { year: '2024', title: 'MoonBase', status: 'Deployed', iconSrc:"/images/rocket.png" },
 ];
 
 function Temp() {
