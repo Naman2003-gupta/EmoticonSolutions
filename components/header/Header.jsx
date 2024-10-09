@@ -13,7 +13,8 @@ const Header = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const open = () => {
-    setIsModalOpen(true);
+    // setIsModalOpen(true);
+    console.log("hello world")
 
   }
 

@@ -74,14 +74,14 @@ Web development continues to evolve rapidly, with new tools and technologies tra
               <div className="mt-10 w-4/5 mx-auto">
                 <HeadingAndText heading1={'Devops ?'} Size={'text-4xl font-bold'} heading2={''} color1={'text-heading'} desc={'**DevOps** is a practice that merges software development and IT operations to enhance collaboration, automate processes, and accelerate software delivery. It focuses on continuous integration and delivery (CI/CD) to improve efficiency and quality.'} />
                 <Link href={{ pathname: `/blogs/5`, query: { imagePath: 'https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060' } }}>
-        <a>
+        
           <Image
             src="https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060"
             width={800}
             height={400}
             alt="DevOps Methodology"
           />
-        </a>
+       
       </Link>
               </div>
               <div className="mt-10 w-4/5 mx-auto">
