@@ -60,20 +60,25 @@ const ContactFormModal = ({ isModalOpen, setIsModalOpen }) => {
   }
 
   if (isModalOpen)
+    console.log("visibilty of Modal",isModalOpen)
     return (
-      <div className="z-50  fixed w-[100vw] h-[100vh] bg-transparent flex items-center justify-center p-4 md:p-0">
+      <>
+
+     
+      <div className="z-50 absolute  w-[100vw] h-[100vh] bg-transparent flex items-center justify-center p-4 md:p-0">
         <div
-          className={`${styles.ContactForm} absolute mx-auto rounded-lg inset-0 bg-gradient-to-r from-[#1993B3] to-[#8CC9D9] shadow-2xl md:w-[75%] w-full  transform -skew-y-3 sm:skew-y-0 sm:-rotate-3 md:scale-75 scale-[0.70]`}
+          className={`${styles.ContactForm} absolute mx-auto rounded-lg inset-0 bg-gradient-to-r from-[#1993B3] to-[#8CC9D9] shadow-2xl md:w-[75%] w-full  transform -skew-y-3 sm:skew-y-0 sm:-rotate-3 md:scale-75 scale-[0.70] text-red-700`}
         ></div>
         
 
-        <div className="md:p-8 md:shadow-2xl sm:bg-transparent md:bg-[#FFFFFF] flex items-center  justify-center md:border h-[100%] md:w-[75%]  rounded-xl overflow-hidden scale-100 md:scale-75 w-full">
+        <div className="md:p-8 md:shadow-2xl sm:bg-transparent md:bg-[#FFFFFF] flex items-center  justify-center md:border h-[100%] md:w-[75%]  rounded-xl overflow-hidden scale-100 md:scale-75 w-full border-2">
         <button onClick={closeModal} className="hidden md:flex absolute top-4 right-4 text-gray-600 hover:text-gray-900">
               <AiOutlineClose size={24} />
             </button>
  <ContactForm/>
         </div>
       </div>
+      </>
     );
 };
 

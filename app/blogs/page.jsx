@@ -24,6 +24,10 @@ const page = () => {
       id: 4,
       path: 'https://img.freepik.com/free-vector/hand-drawn-flat-design-sql-illustration_23-2149245997.jpg?t=st=1726479250~exp=1726482850~hmac=df40ac554d1faa269a582558ac1a44d68a204e6ce522a2cd4c0c770b54fb834c&w=826',
     },
+    {
+      id:5,
+      path:''
+    }
   ];
 
   const handleChange = () => {
@@ -31,7 +35,7 @@ const page = () => {
   };
 
   return (
-    <div className='w-[90%] mx-auto pb-14 mt-20 border-2 border-black'>
+    <div className='w-[90%] mx-auto pb-14 mt-20 '>
       <div className='flex justify-center pb-4'>
         <HeadingAndText heading1={'Blogs'} Size={'text-5xl font-extrabold '} />
       </div>
@@ -53,7 +57,7 @@ Web development continues to evolve rapidly, with new tools and technologies tra
             </div>
 
             <div className='flex justify-center items-center'>
-              <Image width={''} height={'max-h-96'} path={'https://img.freepik.com/premium-photo/it-manager-ai-researcher-department-abstract-design_1297153-16299.jpg?w=826'} />
+              <Image width={''} height={'max-h-96'} path={'https://images.pexels.com/photos/6212801/pexels-photo-6212801.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'} />
             </div>
 
             <div className='mt-10'>
@@ -69,9 +73,16 @@ Web development continues to evolve rapidly, with new tools and technologies tra
 
               <div className="mt-10 w-4/5 mx-auto">
                 <HeadingAndText heading1={'Devops ?'} Size={'text-4xl font-bold'} heading2={''} color1={'text-heading'} desc={'**DevOps** is a practice that merges software development and IT operations to enhance collaboration, automate processes, and accelerate software delivery. It focuses on continuous integration and delivery (CI/CD) to improve efficiency and quality.'} />
-                <Link href={`/blogs/${1}`}>
-                  <Image width={'w-full mt-4'} height={'max-h-72'} path={'https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060'} />
-                </Link>
+                <Link href={{ pathname: `/blogs/5`, query: { imagePath: 'https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060' } }}>
+        <a>
+          <Image
+            src="https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060"
+            width={800}
+            height={400}
+            alt="DevOps Methodology"
+          />
+        </a>
+      </Link>
               </div>
               <div className="mt-10 w-4/5 mx-auto">
                 <HeadingAndText heading1={'Web Hosting ?'} Size={'text-4xl font-bold'} heading2={''} color1={'text-heading'} desc={'**Web hosting** is a service that allows individuals and organizations to make their websites accessible on the internet. It involves storing website files on servers, which provide the necessary resources for site functionality, including storage, bandwidth, and security. Web hosting services can range from shared hosting for small websites to dedicated servers for larger enterprises.'} />

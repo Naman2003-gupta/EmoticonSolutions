@@ -39,7 +39,16 @@ const BlogData = [
       "date": "2024-09-18",
       "data": "State management is a crucial part of building scalable React applications. This article explores advanced techniques for managing state in React, including context API, Redux, and Zustand.",
       "path": "https://img.freepik.com/free-vector/hand-drawn-flat-design-sql-illustration_23-2149245997.jpg?t=st=1726479250~exp=1726482850~hmac=df40ac554d1faa269a582558ac1a44d68a204e6ce522a2cd4c0c770b54fb834c&w=826"
+    },
+    {
+      "id": 5,
+      "heading": "Streamlined DevOps for Efficient Software Delivery",
+      "author": "Gaurav Kandhalia",
+      "date": "2024-10-09",
+      "data": "This comprehensive guide explores how DevOps practices revolutionize the software delivery process by fostering collaboration between development and operations teams. It covers key aspects of DevOps, including continuous integration (CI), continuous deployment (CD), infrastructure as code (IaC), automated testing, and monitoring. The article also highlights popular tools like Jenkins, Docker, Kubernetes, and Terraform, which are essential for automating and streamlining workflows. By adopting these practices, organizations can achieve faster releases, improved system reliability, and a more efficient development lifecycle.",
+      "path": "https://img.freepik.com/free-vector/devops-concept-illustration_114360-8188.jpg"
     }
+    
   ]
 
 
