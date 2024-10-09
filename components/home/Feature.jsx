@@ -15,7 +15,7 @@ const Feature = () => {
         },
         {
             title: 'Flexibility',
-            description: 'We adapt to meet our clients\' needs.',
+            description: 'We adapt to meet our clients needs.',
             image: 'https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
         },
         {

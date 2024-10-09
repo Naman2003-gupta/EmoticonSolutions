@@ -1,7 +1,7 @@
 "use client";
 
 import React, { Suspense, lazy } from 'react';
-import CustomLoader from '../components/preLoader'; // Import custom loader
+import CustomLoader from '../components/preLoader';
 
 const Features = lazy(() => import('../components/home/Features'));
 const About = lazy(() => import('../components/home/About'));
@@ -22,7 +22,7 @@ const Page = () => {
     features: [
       { title: 'Quality', description: 'We aim to deliver high-quality products.' },
       { title: 'Reliability', description: 'We are always dependable and consistent.' },
-      { title: 'Flexibility', description: 'We adapt to meet our clients\' needs.' },
+      { title: 'Flexibility', description: 'We adapt to meet our clients needs.' },
       { title: 'Competence', description: 'Our team consists of highly skilled professionals.' }
     ],
   };

@@ -35,13 +35,13 @@ const App = () => {
       stepNumber: 1,
       icon: <FaBullhorn size={24} />,
       title: 'Social Media Management',
-      description: 'We manage your brand\'s social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
+      description: 'We manage your brands social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
     },
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
       title: 'Search Engine Optimization (SEO)',
-      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your site\'s ranking on search engines and driving organic traffic.',
+      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your sites ranking on search engines and driving organic traffic.',
     },
     {
       stepNumber: 3,
