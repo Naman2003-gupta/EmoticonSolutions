@@ -1,6 +1,7 @@
 "use client";
 
 import React, { Suspense, lazy } from 'react';
+import CustomLoader from '../components/preLoader';
 
 const Features = lazy(() => import('../components/home/Features'));
 const About = lazy(() => import('../components/home/About'));
@@ -21,7 +22,7 @@ const Page = () => {
     features: [
       { title: 'Quality', description: 'We aim to deliver high-quality products.' },
       { title: 'Reliability', description: 'We are always dependable and consistent.' },
-      { title: 'Flexibility', description: 'We adapt to meet our clients\' needs.' },
+      { title: 'Flexibility', description: 'We adapt to meet our clients needs.' },
       { title: 'Competence', description: 'Our team consists of highly skilled professionals.' }
     ],
   };
@@ -32,26 +33,26 @@ const Page = () => {
 
   return (
     <div className="px-6 z-10">
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<CustomLoader />}>
         <Hero />
       </Suspense>
-      
-      <Suspense fallback={<div>Loading...</div>}>
+
+      <Suspense fallback={<CustomLoader />}>
         <Features />
       </Suspense>
-      
+
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
-          <Feature /> 
+        <Suspense fallback={<CustomLoader />}>
+          <Feature />
         </Suspense>
       </div>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<CustomLoader />}>
         <About />
       </Suspense>
-      
+
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<CustomLoader />}>
           <ParallaxSection
             heading="Welcome to Our Company"
             description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
@@ -63,29 +64,28 @@ const Page = () => {
         </Suspense>
       </div>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<CustomLoader />}>
         <Testimonials />
       </Suspense>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<CustomLoader />}>
         <WhyChooseUs sectionData={sectionData} />
       </Suspense>
-      
 
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<CustomLoader />}>
           <Blog />
         </Suspense>
       </div>
 
       <div className='flex justify-center bg-white p-1'>
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<CustomLoader />}>
           <ContactForm />
         </Suspense>
       </div>
 
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<CustomLoader />}>
           <ParallaxSection
             heading="Thank You for Reaching Out!"
             description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
