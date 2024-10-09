@@ -2,6 +2,7 @@
 import React from 'react'
 import { motion } from 'framer-motion';
 
+
 function Image({path,width,height,shadow}) {
   return (
     <>

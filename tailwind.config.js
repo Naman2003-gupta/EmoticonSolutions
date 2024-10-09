@@ -38,6 +38,7 @@ module.exports = {
         "custom2": '0px 5px 15px rgba(255, 171, 0, 0.35)',
       },
     },
+   
   },
   plugins: [],
 };

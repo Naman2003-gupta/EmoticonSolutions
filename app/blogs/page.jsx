@@ -31,7 +31,7 @@ const page = () => {
   };
 
   return (
-    <div className='w-[90%] mx-auto pb-14 mt-20'>
+    <div className='w-[90%] mx-auto pb-14 mt-20 border-2 border-black'>
       <div className='flex justify-center pb-4'>
         <HeadingAndText heading1={'Blogs'} Size={'text-5xl font-extrabold '} />
       </div>
