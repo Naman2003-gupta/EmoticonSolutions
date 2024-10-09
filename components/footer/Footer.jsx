@@ -19,7 +19,7 @@ const Footer = () => {
               />
             </div>
             <p className="mt-4 text-sm text-gray-600 text-center lg:text-left">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, accusantium.
+              Web Development Agency
             </p>
             <div className="flex mt-8 space-x-6 text-gray-600 justify-center lg:justify-start">
               <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
