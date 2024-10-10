@@ -67,7 +67,7 @@ const Hero = () => {
 
   // Handle button click to navigate to /about
   const handleClick = () => {
-    router.push('/about');
+    router.push('/aboutUs');
   };
 
   return (

@@ -2,6 +2,7 @@
 
 import React, { Suspense, lazy } from 'react';
 import CustomLoader from '../components/preLoader';
+import { useRouter } from 'next/navigation';
 
 const Features = lazy(() => import('../components/home/Features'));
 const About = lazy(() => import('../components/home/About'));
@@ -14,6 +15,9 @@ const Blog = lazy(() => import('../components/home/Blog'));
 const Feature = lazy(() => import('../components/home/Feature'));
 
 const Page = () => {
+
+  const router = useRouter();
+
   const sectionData = {
     title: 'Why Choose Us',
     description:
@@ -27,8 +31,8 @@ const Page = () => {
     ],
   };
 
-  const handleButtonClick = () => {
-    console.log('Button clicked!');
+  const handleClick = () => {
+    router.push('/aboutUs');
   };
 
   return (
@@ -59,7 +63,7 @@ const Page = () => {
             description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
             buttonText="Learn More"
             buttonSize="py-2 px-6"
-            buttonOnClick={handleButtonClick}
+            buttonOnClick={handleClick}
             backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
           />
           </div>

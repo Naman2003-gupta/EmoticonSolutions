@@ -18,7 +18,7 @@ const Topbar = () => (
 <span className='mt-[2px]'>
 <FaMapMarkerAlt className="text-blue-500 " />
 </span>
-<span className=" text-wrap "> Sector 13, Plot no:14 Chandigarh IT Park</span>
+<span className=" text-wrap "> Sector 13 , Plot no:14 Chandigarh IT Park</span>
 
 
 </div>
