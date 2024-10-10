@@ -140,7 +140,7 @@ specific needs."
           facts="You have just 10 seconds before an average consumer forms an opinion about your brand."
           description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
-        />;
+        />
         </div>
         
       <div className="mt-20">
@@ -151,7 +151,7 @@ specific needs."
           facts="The top 5 results in Google get almost 70% of all clicks"
           description="We help you drive high quality traffic from relevant back-links, which is though time-consuming process yet promises great results."
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/2447845@2x.jpg"
-        />;
+        />
         </div>
       <div className="mt-20">
         <Whatweprovide
@@ -161,7 +161,7 @@ specific needs."
           facts="Targeting wrong audience is held responsible for failure of 54% businesses"
           description="Connect with the right audience at the right time through different marketing services on the right platform."
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png"
-        />;
+        />
         </div>
       < Seosem />
       <div className="mt-20">
@@ -182,7 +182,7 @@ specific needs."
           facts="47% of buyers consume nearly 5 pieces of content before talking to a sales rep"
           description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
           imageUrl="https://www.code-brew.com/wp-content/uploads/2019/10/layer-0-copy@2x.png"
-        />;
+        />
         </div>
         <div className="flex justify-center  items-center py-10 ">
     <Project
