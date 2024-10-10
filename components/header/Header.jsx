@@ -119,7 +119,7 @@ const Header = () => {
         <div className=' w-full'>
         <a
           title="Follow me on Instagram"
-          href="https://www.instagram.com/yourprofile"
+         href="https://www.instagram.com/solutionsemoticon/profilecard/?igsh=dXFiZ21tcnVmcHp6"
           target="_blank"
           rel="noopener noreferrer"
           className=" w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
@@ -130,7 +130,7 @@ const Header = () => {
      <div className=' w-full'>
      <a
           title="Follow me on LinkedIn"
-          href="https://www.linkedin.com/in/yourprofile"
+          href="https://in.linkedin.com/in/emoticon-solutions-4573b71b9"
           target="_blank"
           rel="noopener noreferrer"
           className=" w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
