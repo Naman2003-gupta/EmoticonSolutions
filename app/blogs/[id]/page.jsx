@@ -1,11 +1,16 @@
 "use client"
+// import { useParams ,useSearchParams} from 'next/navigation';
+
 import { useParams } from 'next/navigation';
+
 import dynamic from 'next/dynamic';
 
 const Image = dynamic(() => import('../../../components/Image'));
 const HeadingAndText = dynamic(() => import('@/components/blogs/HeadingAndText'));
 const Advertisement = dynamic(() => import('@/components/blogs/Advertisement'));
 function BlogsPost() {
+ 
+
  const BlogData =  [
   {
     "id": 1,
@@ -60,10 +65,10 @@ function BlogsPost() {
 ]
   
 
-
-    const {id}  = useParams();
+const {id}  = useParams();
   
-       
+
+
     const BlogPost = BlogData.find(val => val.id === parseInt(id));
     console.log("blogposData",BlogPost)
 

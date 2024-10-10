@@ -66,11 +66,11 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}
 
 </div>
               
-         <div className={`${visibilityOfBlog} pb-4  mt-4`}>
+         <div className={`${visibilityOfBlog} pb-4  mt-4 border-2`}>
                     {
                         recentBlogs.map((val,index)=>{
                             return (<>
-                            <div key={index}>
+                            <div key={index} className='border-2 border-black'>
                                 <div className='text-center '>
                                     <p className='text-xl font-semibold'>{val.title}</p>
                                 </div>
