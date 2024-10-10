@@ -5,12 +5,12 @@ import Image from 'next/image';
 import ExpansionTile from './ExpansionTile';
 import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-icons/fa';
 import DropDown from './Dropdown';
-import ContactForm from '../contactForm/ContactFormModal';
+import ContactFormModal from '../contactForm/ContactFormModal';
 import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 import Topbar from '../global/TopBar';
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  // const [isModalOpen, setIsModalOpen] = useState(false);
 
   const open = () => {
     setIsModalOpen(true);
@@ -28,10 +28,16 @@ const Header = () => {
     setIsDrawerOpen(!isDrawerOpen);
   };
 
+  const [isModalOpen,setIsModalOpen] = useState(false)
+  const handleClick = ()=>{
+    setIsModalOpen(true)
+  } 
+
   return (
     <div className=''>
       <Topbar/>
-   
+      <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
+
       <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
@@ -105,7 +111,7 @@ const Header = () => {
             </ExpansionTile>
           </li> */}
           <li><a className="hover:text-gray-700" href="/blogs">Blogs</a></li>
-          <li><a className="hover:text-gray-700" href="#" onClick={open}>Contact Us</a></li>
+          <li><a className="hover:text-gray-700 " href="#" onClick={handleClick}>Contact Us</a></li>
         </ul>
       </div>
 
