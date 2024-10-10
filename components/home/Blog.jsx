@@ -28,7 +28,7 @@ const Blog = () => {
     ];
 
     return (
-        <div className="container mx-auto px-4 sm:px-6 py-10">
+        <div className="container mx-auto px-4 sm:px-6 py-10 h-full">
             <h2 className="text-3xl font-bold text-center mb-8">FEATURED BLOG</h2>
             <motion.div
                 className="flex flex-col md:flex-row gap-6"
@@ -71,7 +71,7 @@ const Blog = () => {
                     ))}
                 </div>
 
-                <div className="flex flex-col w-full md:w-1/2">
+                <div className="flex flex-col w-full md:w-1/2 justify-center p-4">
                     <motion.div
                         className="bg-gray-100 text-black px-4 py-6 rounded-lg shadow-lg overflow-hidden flex flex-col transition-transform transform hover:bg-[#ffab00] hover:text-white hover:shadow-xl"
                         initial={{ opacity: 0, y: 20 }}
