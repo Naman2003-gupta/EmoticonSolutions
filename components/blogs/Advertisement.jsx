@@ -8,7 +8,7 @@ import {  FaInstagram } from 'react-icons/fa';
 import Button from '../../components/buttons/button'
 
 
-function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,moreBlogs}) {
+function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,moreBlogs=[]}) {
 
     const ad = [
         {

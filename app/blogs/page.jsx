@@ -98,11 +98,11 @@ Web development continues to evolve rapidly, with new tools and technologies tra
           </div>
         </div>
 
-        <div className='flex gap-5 justify-center flex-col sm:flex-row border-2 border-black'>
+        <div className='flex gap-5 justify-center flex-col sm:flex-row '>
           {/* <div className=''>
             <HeadingAndText heading1={'What is Web Dev ?'} Size={'text-2xl md:text-4xl font-extrabold flex '} desc={''} />
 
-            <div className='cursor-pointer border-2 border-black'>
+            <div className='cursor-pointer '>
               <Link href={`/blogs/3`}>
                 <Image path={'https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'} height={'max-h-60'} />
               </Link>
@@ -130,12 +130,12 @@ Web development continues to evolve rapidly, with new tools and technologies tra
           
     
         </div>
-        <div className='gap-2 border-green-700 mt-10 border-2'>
+        <div className='gap-2 border-green-700 mt-10 '>
           <HeadingAndText heading1={'Essential Tools for Modern Web Development'} Size={'text-[4vw] font-extrabold leading-none '} />
-          <div className='flex md:flex-row flex-col justify-center gap-5 mt-6 border-2 border-black'>
+          <div className='flex md:flex-row flex-col justify-center gap-5 mt-6 '>
           {DevTools.map((val, index) => {
               return (
-                <div className='cursor-pointer border-2'>
+                <div className='cursor-pointer '>
                    <Link href={`/blogs/${val.id}`} key={val.id}>
                   <Image height={'max-h-96'} width={''} path={val.path} />
                 </Link>

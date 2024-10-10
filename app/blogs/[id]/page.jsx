@@ -88,7 +88,7 @@ const {id}  = useParams();
 
  const moreBlogs = BlogData.filter(blog=> nextBlogs.includes(blog.id))
 
-  console.log(moreBlogs)
+  console.log(ypeof(moreBlogs))
 
     if(!BlogPost){
         return (<>No Blog Availiable</>)
