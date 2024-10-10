@@ -71,11 +71,11 @@ const Hero = () => {
   };
 
   return (
-    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full overflow-hidden">
+    <div className="h-full flex flex-col-reverse md:flex-row items-center justify-between w-full overflow-hidden">
    
       <motion.div
         ref={leftRef}
-        className="w-full md:w-1/2 p-4 flex flex-col gap-3 h-auto md:gap-7"
+        className="w-full h-[45%] md:h-full md:w-1/2  flex flex-col gap-3 md:gap-7 px-5 py-4"
         initial={{ x: -200, opacity: 0 }}
         animate={leftControls}
         transition={{ duration: 0.5, ease: "easeOut" }}
@@ -91,7 +91,7 @@ const Hero = () => {
 
   
         <h1 className="text-3xl md:text-6xl font-bold">
-          We are available for <span className="text-[#ffab00]">Develop</span>
+          We are available for <span className="text-[#ffab00]">Developement</span>
         </h1>
 
   
@@ -112,7 +112,7 @@ const Hero = () => {
 
       <motion.div
         ref={rightRef}
-        className="w-full md:w-1/2 p-4 flex justify-center items-center"
+        className="w-full h-[55%] md:w-1/2 md:h-full flex justify-center items-center overflow-hidden"
         initial={{ x: 200, opacity: 0 }}
         animate={rightControls}
         transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
@@ -120,7 +120,7 @@ const Hero = () => {
         <img
           src="/home/hero.png"
           alt="Right Side Image"
-          className="max-w-full h-fit object-cover"
+          className="max-w-full object-cover"
           style={{
             animation: 'float 3s ease-in-out infinite',
           }}
