@@ -4,6 +4,7 @@
 import { useParams } from 'next/navigation';
 
 import dynamic from 'next/dynamic';
+import next from 'next';
 
 const Image = dynamic(() => import('../../../components/Image'));
 const HeadingAndText = dynamic(() => import('@/components/blogs/HeadingAndText'));
@@ -60,17 +61,34 @@ function BlogsPost() {
     "author": "Gaurav Kandhalia",
     "date": "2024-10-09",
     "content": "This comprehensive guide explores how DevOps practices revolutionize the software delivery process by fostering collaboration between development and operations teams. It covers key aspects of DevOps, including continuous integration (CI), continuous deployment (CD), infrastructure as code (IaC), automated testing, and monitoring. The article also highlights popular tools like Jenkins, Docker, Kubernetes, and Terraform, which are essential for automating and streamlining workflows. By adopting these practices, organizations can achieve faster releases, improved system reliability, and a more efficient development lifecycle.",
-    "image": "https://img.freepik.com/free-vector/devops-concept-illustration_114360-8188.jpg"
+    "image": "https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060"
   }
 ]
   
 
 const {id}  = useParams();
+
   
 
 
     const BlogPost = BlogData.find(val => val.id === parseInt(id));
-    console.log("blogposData",BlogPost)
+    
+  let nextBlogs=[];
+  const currentId = parseInt(id)
+
+    for(let i=1;i<4 ;i++){
+            
+          if(BlogData.length>currentId){
+                       nextBlogs.push(currentId+i)
+          }
+    }
+
+
+
+
+ const moreBlogs = BlogData.filter(blog=> nextBlogs.includes(blog.id))
+
+  console.log(ypeof(moreBlogs))
 
     if(!BlogPost){
         return (<>No Blog Availiable</>)
@@ -112,12 +130,12 @@ const {id}  = useParams();
 
   {/* Advertisement */}
   <div className='md:w-[40%] w-full hidden md:block'>
-    <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={'md:flex-col '} color={'black'} />
+    <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={'md:flex-col '} moreBlogs={moreBlogs} color={'black'} />
   </div>
 
   <div>
     {/* Mobile Image (If different) */}
-    <div className='border-2 md:hidden mt-4'>
+    <div className=' md:hidden mt-4'>
       <Image path={"https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"} />
     </div>
   </div>

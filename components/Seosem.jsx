@@ -25,7 +25,7 @@ const SeoSemSection = () => {
           </div>
         </div>
 
-        <ul className="space-y-4 text-gray-600 max-w-xl">
+        <ul className="space-y-4 text-gray-800 max-w-xl">
           <li className="flex items-start space-x-2">
             <span className="text-white">•</span>
             <p>

@@ -13,7 +13,7 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
     setIsModalOpen(true)
   } 
   return (
-    <div className="flex flex-col lg:flex-row items-center">
+    <div className="flex flex-col lg:flex-row items-center overflow-hidden">
       <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
 
 <motion.div
@@ -29,7 +29,7 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
         
           <img
            
-            className="h-auto shadow-lg mb-4"
+            className="h-auto shadow-lg mb-4 "
             src={imageUrl}
             alt={imageUrl}
           />

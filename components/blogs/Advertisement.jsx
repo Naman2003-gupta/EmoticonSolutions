@@ -1,13 +1,14 @@
 
-
+import Link from 'next/link'
 import React from 'react'
 import Image from '../../components/Image'
 import HeadingAndText from '../../components/blogs/HeadingAndText'
 import Stylebar from '../../components/blogs/Stylebar'
 import {  FaInstagram } from 'react-icons/fa';
 import Button from '../../components/buttons/button'
-import { m } from 'framer-motion';
-function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}) {
+
+
+function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,moreBlogs=[]}) {
 
     const ad = [
         {
@@ -29,20 +30,7 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}
            
         }
     ]
-    const recentBlogs  = [
-        {
-            path:'https://img.freepik.com/premium-photo/3d-flat-icon-public-relations-specialist-with-microphone-notes-whimsical-background-busine_980716-400106.jpg?w=740',
-            title:'blog'
-        },
-        {
-            path:'https://img.freepik.com/premium-photo/3d-flat-icon-public-relations-specialist-with-microphone-notes-whimsical-background-busine_980716-400106.jpg?w=740',
-            title:'blog'
-        },
-        {
-            path:'https://img.freepik.com/premium-photo/3d-flat-icon-public-relations-specialist-with-microphone-notes-whimsical-background-busine_980716-400106.jpg?w=740',
-            title:'blog'
-        },
-    ]
+
   return (
 
           <div className={`${classname}   `}>
@@ -66,17 +54,19 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color}
 
 </div>
               
-         <div className={`${visibilityOfBlog} pb-4  mt-4 border-2`}>
+         <div className={`${visibilityOfBlog} pb-4  mt-4 `}>
                     {
-                        recentBlogs.map((val,index)=>{
+                        moreBlogs.map((val,index)=>{
                             return (<>
-                            <div key={index} className='border-2 border-black'>
+                            <div key={index} className=''>
                                 <div className='text-center '>
-                                    <p className='text-xl font-semibold'>{val.title}</p>
+                                    <p className='text-sm font-semibold'>{val.title}</p>
                                 </div>
                           <div className='flex justify-center  w-4/6 mx-auto md:w-[35%]'>
-                       <div>
-                       <Image path={val.path} width={'  '}/>
+                       <div className='cursor-pointer'>
+                     <Link href={`/blogs/${val.id}`}>
+                     <Image path={val.image} width={'  '}/>
+                     </Link>
                        </div>
                           </div>
                             </div>
