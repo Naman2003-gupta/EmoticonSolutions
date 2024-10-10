@@ -1,5 +1,8 @@
+"use client"
 import React from "react";
 import Button from './buttons/button';
+import ContactFormModal from "./contactForm/ContactFormModal";
+import { useState } from "react"
 
 const ServiceHeero = ({
   title,
@@ -10,8 +13,13 @@ const ServiceHeero = ({
   logos,
   stats
 }) => {
+  const [isModalOpen,setIsModalOpen] = useState(false)
+  const handleClick = ()=>{
+    setIsModalOpen(true)
+  }
   return (
     <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center">
+      <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
       <div
         className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
       >
@@ -34,7 +42,7 @@ const ServiceHeero = ({
             <Button
               size="px-8 py-3 text-lg"
               name={buttonText}
-              onClick={onButtonClick}
+              onClick={handleClick}
               className="bg-blue-600 text-white hover:bg-blue-700"
             />
           </div>

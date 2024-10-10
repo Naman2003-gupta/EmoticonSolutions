@@ -13,8 +13,8 @@ const Header = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const open = () => {
-    // setIsModalOpen(true);
-    console.log("hello world")
+    setIsModalOpen(true);
+    
 
   }
 
@@ -31,9 +31,7 @@ const Header = () => {
   return (
     <div className=''>
       <Topbar/>
-   <div className='border-2 border-black py-2'>
-   <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
-   </div>
+   
       <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">

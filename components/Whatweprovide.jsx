@@ -2,15 +2,20 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Button from './buttons/button';
+import ContactFormModal from "./contactForm/ContactFormModal";
+import { useState } from "react"
 const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, imageUrl, onButtonClick,
 }) => {
-    
+  const [isModalOpen,setIsModalOpen] = useState(false)
+  const handleClick = ()=>{
+    setIsModalOpen(true)
+  }
   return (
     <div>
             
 
     <div className="flex flex-col lg:flex-row items-center">
-      
+    <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
       <motion.div
         className="lg:w-1/2 px-6 lg:px-16 lg:py-0"
         initial={{ opacity: 0, x: -200 }}
@@ -46,7 +51,7 @@ const WebDesignExperience = ({ mtitle,title, facts, description, buttonText, ima
             <Button
               size="px-8 py-3 text-lg"
               name={buttonText}
-              onClick={onButtonClick}
+              onClick={handleClick}
               className="bg-blue-600 text-white hover:bg-blue-700"
             />
           </div>

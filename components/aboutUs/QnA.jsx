@@ -1,10 +1,12 @@
 import { React, useState } from 'react'
 import Button from '@/components/buttons/button';
+import ContactFormModal from '../contactForm/ContactFormModal';
 
 
 function QnA() {
+  const [isModalOpen,setIsModalOpen] = useState(false)
   const handleClick = () => {
-    router.push('/about');
+   setIsModalOpen(true)
   };
 
   const questions = [
@@ -43,6 +45,7 @@ function QnA() {
   return (
     <div>
       <div className="divider px-4 sm:px-[10vw] py-8">
+        <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
         <div className="bg-white p-4 sm:p-6 rounded-lg shadow-md flex flex-col sm:flex-row items-center justify-evenly">
           <div className="w-full sm:w-1/3 px-4 sm:px-[2vw] mb-6 sm:mb-0">
             <h2 className="text-xl sm:text-[2.5vw] lg:text-[3vw] font-bold mb-4 leading-tight sm:leading-[3.5vw]">

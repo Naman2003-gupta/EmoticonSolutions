@@ -32,7 +32,7 @@ const Page = () => {
   };
 
   return (
-    <div className="px-6 z-10">
+    <div className="px-6 z-10 ">
       <Suspense fallback={<CustomLoader />}>
         <Hero />
       </Suspense>
