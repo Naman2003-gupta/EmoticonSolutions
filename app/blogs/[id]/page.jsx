@@ -4,6 +4,7 @@
 import { useParams } from 'next/navigation';
 
 import dynamic from 'next/dynamic';
+import next from 'next';
 
 const Image = dynamic(() => import('../../../components/Image'));
 const HeadingAndText = dynamic(() => import('@/components/blogs/HeadingAndText'));
@@ -66,11 +67,28 @@ function BlogsPost() {
   
 
 const {id}  = useParams();
+
   
 
 
     const BlogPost = BlogData.find(val => val.id === parseInt(id));
-    console.log("blogposData",BlogPost)
+    
+  let nextBlogs=[];
+  const currentId = parseInt(id)
+
+    for(let i=1;i<4 ;i++){
+            
+          if(BlogData.length>currentId){
+                       nextBlogs.push(currentId+i)
+          }
+    }
+
+
+
+
+ const moreBlogs = BlogData.filter(blog=> nextBlogs.includes(blog.id))
+
+  console.log(moreBlogs)
 
     if(!BlogPost){
         return (<>No Blog Availiable</>)
@@ -112,12 +130,12 @@ const {id}  = useParams();
 
   {/* Advertisement */}
   <div className='md:w-[40%] w-full hidden md:block'>
-    <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={'md:flex-col '} color={'black'} />
+    <Advertisement classname={'w-full'} indices={2} visibilityOfAd={'hidden md:block '} visibilityOfBlog={'md:flex-col '} moreBlogs={moreBlogs} color={'black'} />
   </div>
 
   <div>
     {/* Mobile Image (If different) */}
-    <div className='border-2 md:hidden mt-4'>
+    <div className=' md:hidden mt-4'>
       <Image path={"https://images.pexels.com/photos/270632/pexels-photo-270632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"} />
     </div>
   </div>

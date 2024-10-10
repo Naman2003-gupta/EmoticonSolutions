@@ -10,7 +10,7 @@ import {
 
 const Topbar = () => (
   <div className="w-full bg-[#1e5369] gap-2   text-white  py-1   ">
-<div className='w-[90%]  flex mx-auto'>
+<div className='sm:w-[90%]  flex mx-auto'>
 
 
 <div className="w-1/2  justify-center">
@@ -24,10 +24,10 @@ const Topbar = () => (
 </div>
 </div>
 
-<div className='w-1/2  justify-center text-[0.7rem] sm:text-sm'>
-<div className='flex  justify-end gap-2'>
-  <span><FaPhoneAlt className="text-blue-500  mt-[2px] " /></span>
-  <span className=''>+91 977972776 ,  Kreativantech@gmail.com</span>
+<div className='w-1/2  flex justify-end text-[0.7rem] sm:text-sm'>
+<div className='flex  gap-2 justify-end w-4/5 '>
+<span><FaPhoneAlt className="text-blue-500  mt-[2px] " /></span>
+<span className=''>+91 977972776 ,  Kreativantech@gmail.com</span>
 
 
 
