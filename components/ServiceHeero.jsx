@@ -21,7 +21,7 @@ const ServiceHeero = ({
     <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center">
       <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
       <div
-        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
+        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-28"
       >
         <div className="mt-8 lg:mt-0 lg:w-1/2 flex justify-center lg:justify-start">
           <div className="relative">
@@ -54,7 +54,7 @@ const ServiceHeero = ({
                   key={index}
                   src={logo.src}
                   alt={logo.alt}
-                  className="h-10"
+                  className="h-14"
                 />
               ))}
             </div>
