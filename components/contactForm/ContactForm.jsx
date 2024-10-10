@@ -55,8 +55,8 @@ const ContactForm = () => {
         }
       };
   return (
-    <div className="flex">
-    <div className="relative z-10 py-3 w-full md:w-auto sm:bg-transparent  ">
+    <div className="flex ">
+    <div className="relative z-10 py-3 w-full md:w-auto sm:bg-transparent  border-2">
                 <div className="">
                   <div className=" relative px-6 py-10 bg-white  rounded-3xl border-gray-200 sm:p-20">
                     <div className="">
