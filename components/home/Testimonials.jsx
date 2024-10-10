@@ -111,13 +111,15 @@ const Testimonials = () => {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-[16vw] h-[16vw] md:w-36 md:h-36 rounded-full pb-[0.4vw]"
+                  className="w-[16vw] h-[16vw] md:w-36 md:h-36 rounded-full"
                 />
-                <h3 className="text-[2.6vw] md:text-[2vw] lg:text-[1.8vw] font-bold pb-[1vw]">{item.name}</h3>
-                <p className="text-[2vw] md:text-[1.7vw] lg:text-[1.5vw] italic pb-[0.3vw]">
+                <div className="py-[2vw] md:py-[0.5vw] flex flex-col gap-[2vw] md:gap-[0.6vw]">
+                <h3 className=" text-[2.6vw] md:text-[2vw] lg:text-[1.8vw] font-bold pb-[1vw] leading-[3vw] text-center">{item.name}</h3>
+                <p className=" text-center text-[2vw] md:text-[1.7vw] lg:text-[1.5vw] italic pb-[0.3vw] leading-[2.5vw]">
                   {item.role}
                 </p>
                 <p className="text-[0.6rem] leading-[2.8vw] text-center sm:text-[1.5vw] sm:leading-none md:text-[2vw] md:leading-none">{item.feedback}</p>
+                </div>
               </>
             ) : (
               <>

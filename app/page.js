@@ -53,6 +53,7 @@ const Page = () => {
 
       <div className="py-8">
         <Suspense fallback={<CustomLoader />}>
+        <div className='w-full flex items-center justify-center'>
           <ParallaxSection
             heading="Welcome to Our Company"
             description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
@@ -61,6 +62,7 @@ const Page = () => {
             buttonOnClick={handleButtonClick}
             backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
           />
+          </div>
         </Suspense>
       </div>
 
@@ -84,16 +86,19 @@ const Page = () => {
         </Suspense>
       </div>
 
+
       <div className="py-8">
         <Suspense fallback={<CustomLoader />}>
+        <div className='w-full flex items-center justify-center'>
           <ParallaxSection
-            heading="Thank You for Reaching Out!"
-            description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
-            buttonText="Email Us"
-            buttonSize="py-2 px-6"
-            buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
-            backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+           heading="Thank You for Reaching Out!"
+           description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
+           buttonText="Email Us"
+           buttonSize="py-2 px-6"
+           buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
+           backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
           />
+          </div>
         </Suspense>
       </div>
     </div>

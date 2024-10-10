@@ -41,7 +41,7 @@ const Page = () => {
 
 
       {/* Section-2 -->  Our Team */}
-      <div className="">
+      <div className="mt-8 md:mt-0">
         <OurTeam />
       </div>
 
@@ -57,6 +57,7 @@ const Page = () => {
 
       {/* Section-7 --> ParallelxSection*/}
       <div className="w-full px-10">
+      <div className='w-full flex items-center justify-center'>
         <ParallaxSection 
         heading="Welcome to Our Company"
         description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
@@ -65,6 +66,7 @@ const Page = () => {
         buttonOnClick={handleButtonClick}
         backgroundImage="https://images.pexels.com/photos/5685821/pexels-photo-5685821.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
         />
+        </div>
       </div>
 
       {/* Section-6 --> Freq ask que*/}
