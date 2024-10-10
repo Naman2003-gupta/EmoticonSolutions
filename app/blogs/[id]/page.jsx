@@ -61,7 +61,7 @@ function BlogsPost() {
     "author": "Gaurav Kandhalia",
     "date": "2024-10-09",
     "content": "This comprehensive guide explores how DevOps practices revolutionize the software delivery process by fostering collaboration between development and operations teams. It covers key aspects of DevOps, including continuous integration (CI), continuous deployment (CD), infrastructure as code (IaC), automated testing, and monitoring. The article also highlights popular tools like Jenkins, Docker, Kubernetes, and Terraform, which are essential for automating and streamlining workflows. By adopting these practices, organizations can achieve faster releases, improved system reliability, and a more efficient development lifecycle.",
-    "image": "https://img.freepik.com/free-vector/devops-concept-illustration_114360-8188.jpg"
+    "image": "https://img.freepik.com/premium-photo/devops-methodology-development-operations-agil-programming-technology-concept_29488-10287.jpg?w=1060"
   }
 ]
   
