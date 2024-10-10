@@ -6,9 +6,9 @@ import JouneyCard from "./JouneyCard";
 
 
 const cardData = [
-    { year: '2022', title: 'Code Brew', status: 'Launched', iconSrc:"/images/rocket.png" },
-    { year: '2023', title: 'SkyLine', status: 'Started', iconSrc:"/images/rocket.png" },
-    { year: '2024', title: 'MoonBase', status: 'Deployed', iconSrc:"/images/rocket.png" },
+    { year: '2022', title: 'Emoticon Solutions', status: 'Launched', iconSrc:"/images/rocket.png" },
+    { year: '2023', title: 'Emoticon Solutions', status: 'Started', iconSrc:"/images/rocket.png" },
+    { year: '2024', title: 'Emoticon Solutions', status: 'Going on', iconSrc:"/images/rocket.png" },
 ];
 
 function Temp() {
@@ -45,7 +45,7 @@ function Temp() {
                     <div className="w-2/3">
                         <Button size="px-[2vw] py-[0.5vw]" name="Contact us" />
                         <h2 className="text-[2.1vw] font-bold mt-[0.4vw]">
-                            Explore <span className="bg-[#FFAB00] px-[0.4vw]">10 Years</span> Of
+                            Explore <span className="bg-[#FFAB00] px-[0.4vw]">3 Years</span> Of
                         </h2>
                         <h2 className="text-[2.1vw] font-bold mt-[0.4vw]">
                             Ideation. Innovation. Transformation
@@ -90,7 +90,7 @@ function Temp() {
                                 </div>
                             </div>
                             <div className="absolute w-[8vw] h-[8vw] rounded-full bg-black flex items-center justify-center text-[5vw] text-center font-bold">
-                                7
+                                3
                             </div>
                         </div>
                     </div>
