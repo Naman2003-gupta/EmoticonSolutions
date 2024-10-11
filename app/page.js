@@ -1,7 +1,7 @@
 "use client";
 
 import React, { Suspense, lazy } from 'react';
-import CustomLoader from '../components/preLoader';
+import CustomLoader from '../components/PreLoader';
 import { useRouter } from 'next/navigation';
 
 const Features = lazy(() => import('../components/home/Features'));
@@ -13,6 +13,34 @@ const WhyChooseUs = lazy(() => import('../components/aboutUs/WhyChooseUs'));
 const ContactForm = lazy(() => import('../components/contactForm/ContactForm'));
 const Blog = lazy(() => import('../components/home/Blog'));
 const Feature = lazy(() => import('../components/home/Feature'));
+
+const Spinner = () => {
+  return (
+    <div className="flex justify-center items-center h-24">
+      <div className="spinner w-12 h-12 rounded-full border-4 border-t-4 border-t-[#1992B2] border-[#ffab00] animate-spin"></div>
+      <style jsx>{`
+        .spinner {
+          border-radius: 50%;
+          animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+          0% {
+            transform: rotate(0deg);
+            border-color: #1992B2 transparent #1992B2 transparent;
+          }
+          50% {
+            border-color: #ffab00 transparent #ffab00 transparent;
+          }
+          100% {
+            transform: rotate(360deg);
+            border-color: #1992B2 transparent #1992B2 transparent;
+          }
+        }
+      `}</style>
+    </div>
+  );
+};
 
 const Page = () => {
 
