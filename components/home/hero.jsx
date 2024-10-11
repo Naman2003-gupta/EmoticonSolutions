@@ -67,15 +67,15 @@ const Hero = () => {
 
   // Handle button click to navigate to /about
   const handleClick = () => {
-    router.push('/about');
+    router.push('/aboutUs');
   };
 
   return (
-    <div className="h-auto flex flex-col-reverse md:flex-row items-center justify-between w-full overflow-hidden">
+    <div className="h-full flex flex-col-reverse md:flex-row items-center justify-between w-full overflow-hidden">
    
       <motion.div
         ref={leftRef}
-        className="w-full md:w-1/2 p-4 flex flex-col gap-3 h-auto md:gap-7"
+        className="w-full h-[45%] md:h-full md:w-1/2  flex flex-col gap-3 md:gap-7 px-5 py-4"
         initial={{ x: -200, opacity: 0 }}
         animate={leftControls}
         transition={{ duration: 0.5, ease: "easeOut" }}
@@ -86,17 +86,17 @@ const Hero = () => {
           <div className="bg-[#ffab00] p-2 rounded-full">
             <FaCheck className="w-4 h-4 text-white" />
           </div>
-          <p className="text-lg font-semibold">InnoHub Marketing Agency</p>
+          <p className="text-lg font-semibold">Web Development Agency</p>
         </div>
 
   
         <h1 className="text-3xl md:text-6xl font-bold">
-          We are available for <span className="text-[#ffab00]">Marketing</span>
+          We are available for <span className="text-[#ffab00]">Developement</span>
         </h1>
 
   
         <p className="mt-4 text-[3vw] md:text-[1.5vw] leading-relaxed">
-          This is a paragraph that spans multiple lines. It will be responsive and adapt to various screen sizes. The text size will adjust to ensure readability across devices.
+        At our web development agency, we specialize in creating custom websites and apps that are fast, responsive, and visually stunning. We focus on delivering seamless user experiences and scalable solutions tailored to your business needs.
         </p>
 
         <div className="w-full md:w-1/2">
@@ -112,7 +112,7 @@ const Hero = () => {
 
       <motion.div
         ref={rightRef}
-        className="w-full md:w-1/2 p-4 flex justify-center items-center"
+        className="w-full h-[55%] md:w-1/2 md:h-full flex justify-center items-center overflow-hidden"
         initial={{ x: 200, opacity: 0 }}
         animate={rightControls}
         transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
@@ -120,7 +120,7 @@ const Hero = () => {
         <img
           src="/home/hero.png"
           alt="Right Side Image"
-          className="max-w-full h-fit object-cover"
+          className="max-w-full object-cover"
           style={{
             animation: 'float 3s ease-in-out infinite',
           }}

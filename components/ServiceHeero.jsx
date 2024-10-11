@@ -1,5 +1,8 @@
+"use client"
 import React from "react";
 import Button from './buttons/button';
+import ContactFormModal from "./contactForm/ContactFormModal";
+import { useState } from "react"
 
 const ServiceHeero = ({
   title,
@@ -10,54 +13,77 @@ const ServiceHeero = ({
   logos,
   stats
 }) => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+
+
+  const handleClick = () => {
+    setIsModalOpen(true)
+  }
   return (
-    <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center bg-white">
+    <div className="text-gray-800 h-full flex pt-[4vw] flex-col items-center justify-center">
+      <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
       <div
-        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-16"
+        className=" flex flex-col lg:flex-row items-center h-full justify-between py-[2vw] px-[3vw]"
       >
-        <div className="mt-8 lg:mt-0 lg:w-1/2 flex justify-center lg:justify-start">
+        {/*Image section  */}
+        <div className="w-1/2 h-[70vw] md:h-[25vw] flex justify-center ">
           <div className="relative">
             <img
-              src={gifUrl} 
+              src={gifUrl}
               alt="GIF"
-              className="rounded-lg shadow-lg max-w-full"
+              className="rounded-lg shadow-lg h-full w-full object-cover"
+              loading="lazy"
             />
           </div>
         </div>
 
+        {/* Text Section */}
         <div className="text-left lg:w-1/2 lg:pl-8">
-          <h1 className="text-3xl lg:text-4xl font-bold">{title}</h1>
-          <p className="text-md lg:text-lg mt-4 text-gray-500">
+          <h1 className="text-[7vw] md:text-[3vw] font-bold text-center lg:text-left ">{title}</h1>
+          <p className="text-md lg:text-lg mt-4 text-gray-500 text-center lg:text-start">
             {description}
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex justify-center lg:justify-start">
             <Button
               size="px-8 py-3 text-lg"
               name={buttonText}
-              onClick={onButtonClick}
+              onClick={handleClick}
               className="bg-blue-600 text-white hover:bg-blue-700"
             />
           </div>
-          <div className="container mx-auto text-left lg:pt-8">
-            <p className="text-lg font-semibold mb-4 text-center lg:text-left">We Are Trusted By</p>
-            <div className="flex flex-wrap justify-center lg:justify-start space-x-6 lg:space-x-10 mt-4">
+
+          <div className="container text-center mt-[8vw] md:mt-0 lg:text-start md:pt-8">
+            {/* <p className="text-lg font-semibold mb-4  lg:text-left">We Are Trusted By</p> */}
+            <span className='text-3xl font-semibold '>We are trusted</span>
+            <div className="flex flex-wrap justify-center lg:justify-start space-x-0 gap-[3vw]">
               {logos.map((logo, index) => (
-                <img
+                <div
                   key={index}
-                  src={logo.src}
-                  alt={logo.alt}
-                  className="h-10"
-                />
+                  className="h-[25vw] w-[25vw] md:w-[8vw] md:h-[8vw]"
+                >
+                  <img
+                    src={logo.src}
+                    alt={logo.alt}
+                    className="h-full w-full object-cover"
+                    style={{
+                      aspectRatio: '3/2',
+                      mixBlendMode: 'color-burn',
+                    }}
+                    loading="lazy"
+                  />
+                </div>
               ))}
             </div>
           </div>
         </div>
+
       </div>
 
       <div className="container mx-auto p-8 text-center">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
           {stats.map((stat, index) => (
-            <div key={index}>
+            <div key={index} className="py-[2vw] rounded-3xl shadow-lg hover:scale-110 hover:cursor-pointer hover:duration-700">
               <h2 className="text-3xl font-bold">{stat.value}</h2>
               <p>{stat.label}</p>
             </div>
@@ -69,3 +95,7 @@ const ServiceHeero = ({
 };
 
 export default ServiceHeero;
+
+
+
+

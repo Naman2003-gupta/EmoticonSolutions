@@ -1,10 +1,12 @@
-import { FaFacebookF, FaInstagram, FaTwitter, FaGithub, FaDribbble } from 'react-icons/fa';
+import {FaInstagram, } from 'react-icons/fa';
+import { FaLinkedin } from "react-icons/fa6";
+import { FaSquareUpwork } from "react-icons/fa6";
 import logo from '../../public/home/emoticon-logo.png';
 import Image from 'next/image';
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-[#b4d6f3] via-[#1993B3] to-[#1993B3]">
+    <footer className="bg-gradient-to-r from-[#b4d6f3] via-[#1993B3] to-[#1993B3]  px-4">
       <div className="max-w-screen-xl px-4 py-16 mx-auto sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="flex flex-col items-center lg:items-start">
@@ -19,28 +21,20 @@ const Footer = () => {
               />
             </div>
             <p className="mt-4 text-sm text-gray-600 text-center lg:text-left">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, accusantium.
+              Web Development Agency
             </p>
             <div className="flex mt-8 space-x-6 text-gray-600 justify-center lg:justify-start">
-              <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
-                <span className="sr-only"> Facebook </span>
-                <FaFacebookF className="w-6 h-6" />
+              <a className="hover:opacity-75" href="https://www.upwork.com/agencies/1313646839979933696/" target="_blank" rel="noreferrer">
+                <span className="sr-only"> Upwork </span>
+                <FaSquareUpwork  className="w-6 h-6" />
               </a>
-              <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
-                <span className="sr-only"> Instagram </span>
-                <FaInstagram className="w-6 h-6" />
-              </a>
-              <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
-                <span className="sr-only"> Twitter </span>
-                <FaTwitter className="w-6 h-6" />
-              </a>
-              <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
-                <span className="sr-only"> GitHub </span>
-                <FaGithub className="w-6 h-6" />
-              </a>
-              <a className="hover:opacity-75" href="#" target="_blank" rel="noreferrer">
-                <span className="sr-only"> Dribbble </span>
-                <FaDribbble className="w-6 h-6" />
+              <a className="hover:opacity-75" href="https://www.instagram.com/solutionsemoticon/profilecard/?igsh=dXFiZ21tcnVmcHp6" target="_blank" rel="noreferrer">
+  <span className="sr-only">Instagram</span>
+  <FaInstagram className="w-6 h-6" />
+</a>
+              <a className="hover:opacity-75" href="https://in.linkedin.com/in/emoticon-solutions-4573b71b9" target="_blank" rel="noreferrer">
+                <span className="sr-only"> Linkedin </span>
+                <FaLinkedin className="w-6 h-6" />
               </a>
             </div>
           </div>
@@ -67,7 +61,7 @@ const Footer = () => {
               <p className="font-medium">Helpful Links</p>
               <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
                 <a className="hover:opacity-75" href="#">Contact</a>
-                <a className="hover:opacity-75" href="#">FAQs</a>
+                <a className="hover:opacity-75" href="/aboutUs">FAQs</a>
                 <a className="hover:opacity-75" href="#">Live Chat</a>
               </nav>
             </div>
@@ -83,7 +77,7 @@ const Footer = () => {
           </div>
         </div>
         <p className="mt-8 text-xs text-gray-800 text-center">
-          © 2022 Company Name
+          © 2022 Emoticon Solutions
         </p>
       </div>
     </footer>

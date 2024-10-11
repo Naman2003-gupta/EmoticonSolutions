@@ -1,6 +1,8 @@
 import React from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
+import DProcessmv from "@/components/Dprocessmv";
+
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
 import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
@@ -33,38 +35,38 @@ const App = () => {
     {
       stepNumber: 1,
       icon: <FaBullhorn size={24} />,
-      title: 'Social Media Management',
-      description: 'We manage your brand\'s social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
+      title: 'Consulting Services',
+      description: 'Our team provides expert consulting services, guiding you through every step of the design process. Whether its mobile app UI design or web design we assist you with the best expertise.',
     },
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
-      title: 'Search Engine Optimization (SEO)',
-      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your site\'s ranking on search engines and driving organic traffic.',
+      title: 'Prototyping',
+      description: 'We create prototypes to ensure usability, where we meticulously optimize page layouts, strategically arranging elements for an intuitive and responsive digital experience.',
     },
     {
       stepNumber: 3,
       icon: <FaPenNib size={24} />,
-      title: 'Content Creation',
-      description: 'Our team crafts compelling content, including blog posts, videos, and infographics that resonate with your audience and build your brand authority.',
+      title: 'Web Design',
+      description: 'With our responsive web design services, we transform your online presence, ensuring that your web UI UX design is visually stunning, highly functional, and user-friendly.',
     },
     {
       stepNumber: 4,
       icon: <FaEnvelope size={24} />,
-      title: 'Email Marketing',
-      description: 'We develop personalized email marketing campaigns that nurture leads, promote your services, and maintain communication with your customers.',
+      title: 'Mobile App Design',
+      description: 'Our expertise extends to mobile UI UX design for both iOS and Android platforms, ensuring that your applications deliver exceptional usability to retain users.',
     },
     {
       stepNumber: 5,
       icon: <FaChartLine size={24} />,
-      title: 'Data Analytics & Reporting',
-      description: 'Our data-driven approach helps track performance metrics, providing insights into what works best and fine-tuning your digital marketing strategy accordingly.',
+      title: 'Wireframing',
+      description: 'Wireframing is a crucial element of UI UX design and development services, mapping out the structure and content of your applications, and providing a clear blueprint for development.',
     },
     {
       stepNumber: 6,
       icon: <FaUsers size={24} />,
-      title: 'Targeted Advertising',
-      description: 'We create paid advertising campaigns that target specific demographics and audiences, ensuring maximum ROI for your marketing spend.',
+      title: 'UI Design Services',
+      description: 'Apptunix specializes in UI design, making sure that the user interfaces of your applications are designed for an efficient and enjoyable user experience.',
     },
     {
       stepNumber: 7,
@@ -77,15 +79,15 @@ const App = () => {
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
   const cardData = [
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p3.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p2.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p1.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
   ];
@@ -95,18 +97,26 @@ const App = () => {
     <div>
       <ServiceHeero
 
-        title="Digital Marketing"
-        description="As a leading AR VR app development company, we offer tailored AR/VR services that leverage cutting-edge technology to elevate your digital product value proposition."
+        title="UI/UX Design &
+Development Services"
+        description="As a leading UI UX design service company, we specialize in
+crafting visually engaging and user-friendly interfaces that
+leave a lasting impression."
         buttonText="Schedule a Free Consultation"
         gifUrl="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjZiZ2htbml5aGwxdXkzOG9jZWR0dTRyZXE0cmVyZ2QydWYwbWZ0OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4tnhW4SZOPqmIf9Avt/giphy.webp"
         logos={logos}
         stats={stats}
       />
 
-      <div>
-        <DProcess steps={steps} />
+      <div className="hidden md:block">
+        <DProcess steps={steps}
+        title2="UI/UX Design Process" />
       </div>
-      
+      <div className="block lg:hidden">
+        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <DProcessmv
+        />
+      </div>
      
       <div>
         <Techweuse />

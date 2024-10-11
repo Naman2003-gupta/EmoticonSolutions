@@ -1,6 +1,8 @@
 "use client";
 
 import React, { Suspense, lazy } from 'react';
+import CustomLoader from '../components/preLoader';
+import { useRouter } from 'next/navigation';
 
 const Features = lazy(() => import('../components/home/Features'));
 const About = lazy(() => import('../components/home/About'));
@@ -41,6 +43,9 @@ const Spinner = () => {
 };
 
 const Page = () => {
+
+  const router = useRouter();
+
   const sectionData = {
     title: 'Why Choose Us',
     description:
@@ -49,79 +54,83 @@ const Page = () => {
     features: [
       { title: 'Quality', description: 'We aim to deliver high-quality products.' },
       { title: 'Reliability', description: 'We are always dependable and consistent.' },
-      { title: 'Flexibility', description: 'We adapt to meet our clients\' needs.' },
+      { title: 'Flexibility', description: 'We adapt to meet our clients needs.' },
       { title: 'Competence', description: 'Our team consists of highly skilled professionals.' }
     ],
   };
 
-  const handleButtonClick = () => {
-    console.log('Button clicked!');
+  const handleClick = () => {
+    router.push('/aboutUs');
   };
 
   return (
-    <div className="px-6 z-10">
-      <Suspense fallback={<Spinner />}>
+    <div className="px-6 z-10 ">
+      <Suspense fallback={<CustomLoader />}>
         <Hero />
       </Suspense>
-      
-      <Suspense fallback={<Spinner />}>
+
+      <Suspense fallback={<CustomLoader />}>
         <Features />
       </Suspense>
-      
+
       <div className="py-8">
-        <Suspense fallback={<Spinner />}>
-          <Feature /> 
+        <Suspense fallback={<CustomLoader />}>
+          <Feature />
         </Suspense>
       </div>
 
-      <Suspense fallback={<Spinner />}>
+      <Suspense fallback={<CustomLoader />}>
         <About />
       </Suspense>
-      
+
       <div className="py-8">
-        <Suspense fallback={<Spinner />}>
+        <Suspense fallback={<CustomLoader />}>
+        <div className='w-full flex items-center justify-center'>
           <ParallaxSection
             heading="Welcome to Our Company"
             description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
             buttonText="Learn More"
             buttonSize="py-2 px-6"
-            buttonOnClick={handleButtonClick}
+            buttonOnClick={handleClick}
             backgroundImage="https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg"
           />
+          </div>
         </Suspense>
       </div>
 
-      <Suspense fallback={<Spinner />}>
+      <Suspense fallback={<CustomLoader />}>
         <Testimonials />
       </Suspense>
 
-      <Suspense fallback={<Spinner />}>
+      <Suspense fallback={<CustomLoader />}>
         <WhyChooseUs sectionData={sectionData} />
       </Suspense>
-      
 
       <div className="py-8">
-        <Suspense fallback={<Spinner />}>
+        <Suspense fallback={<CustomLoader />}>
           <Blog />
         </Suspense>
       </div>
 
       <div className='flex justify-center bg-white p-1'>
-        <Suspense fallback={<Spinner />}>
+        <Suspense fallback={<CustomLoader />}>
           <ContactForm />
         </Suspense>
       </div>
 
+
       <div className="py-8">
-        <Suspense fallback={<Spinner />}>
+        <Suspense fallback={<CustomLoader />}>
+        <div className='w-full flex items-center justify-center'>
           <ParallaxSection
-            heading="Thank You for Reaching Out!"
-            description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
-            buttonText="Email Us"
-            buttonSize="py-2 px-6"
-            buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
-            backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+           heading="Thank You for Reaching Out!"
+           description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
+           buttonText="Email Us"
+           buttonSize="py-2 px-6"
+           buttonOnClick={() => window.location.href = 'mailto:emoticonsolutions@gmail.com'}
+           backgroundImage="https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
           />
+          </div>
         </Suspense>
       </div>
     </div>

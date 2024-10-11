@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* General scrollbar styling for other browsers */
+html, body {
+  scrollbar-width: none; /* For Firefox */
+  -ms-overflow-style: none;  /* For Internet Explorer and Edge */
+}
+
+/* Hide scrollbar for the entire page but still allow scrolling */
+html, body {
+  overflow: -moz-scrollbars-none; /* Firefox specific */
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+}
+
 a {
   display: inline-block;
   text-decoration: none;

@@ -1,6 +1,8 @@
 import React from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
+import DProcessmv from "@/components/Dprocessmv";
+
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
 import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
@@ -33,13 +35,13 @@ const App = () => {
       stepNumber: 1,
       icon: <FaBullhorn size={24} />,
       title: 'Social Media Management',
-      description: 'We manage your brand\'s social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
+      description: 'We manage your brands social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
     },
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
       title: 'Search Engine Optimization (SEO)',
-      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your site\'s ranking on search engines and driving organic traffic.',
+      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your sites ranking on search engines and driving organic traffic.',
     },
     {
       stepNumber: 3,
@@ -76,15 +78,15 @@ const App = () => {
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
   const cardData = [
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p2.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p1.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p3.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
   ];
@@ -102,10 +104,15 @@ const App = () => {
         stats={stats}
       />
 
-      <div>
-        <DProcess steps={steps} />
+      <div className="hidden md:block">
+        <DProcess steps={steps} 
+        title2="Our Digital Marketing Process"/>
       </div>
-      
+      <div className="block lg:hidden">
+        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <DProcessmv
+        />
+      </div>
      
       <div>
         <Techweuse />

@@ -3,14 +3,14 @@ import Button from '../buttons/button';
 import ReactCurvedText from 'react-curved-text';
 import JouneyCard from "./JouneyCard";
 
+
+
 const cardData = [
-    { year: '2013', title: 'Code Brew', status: 'Launched' },
-    { year: '2015', title: 'SkyLine', status: 'Started' },
-    { year: '2018', title: 'MoonBase', status: 'Deployed' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
-    { year: '2021', title: 'AstroTech', status: 'In Progress' },
+    { year: '2022', title: 'Emoticon Solutions', status: 'Successfully Launched', iconSrc: "/images/rocket.png" },
+    { year: '2023', title: 'Emoticon Solutions', status: 'Innovating New Horizons', iconSrc: "/images/rocket.png" },
+    { year: '2024', title: 'Emoticon Solutions', status: 'Thriving and Expanding', iconSrc: "/images/rocket.png" },
 ];
+
 
 function Temp() {
     const [angle, setAngle] = useState(0);
@@ -40,29 +40,28 @@ function Temp() {
 
     return (
         <div className="text-white w-full h-full bg-black px-[10vw] flex items-center justify-center py-[5vw]">
-            <div className="w-full h-full py-[2vw] flex flex-col gap-[2vw]">
+            <div className="w-full h-full py-[1vw] flex flex-col gap-[2vw]">
 
-                <div className="h-1/3 flex">
-                    <div className="w-2/3">
-                        <Button size="px-[2vw] py-[0.5vw]" name="Contact us" />
-                        <h2 className="text-[2.1vw] font-bold mt-[0.4vw]">
-                            Explore <span className="bg-[#FFAB00] px-[0.4vw]">10 Years</span> Of
+                <div className="w-full h-1/3 md:flex-row flex flex-col gap-[7vw] md:gap-0">
+                    <div className=" w-full md:w-2/3 flex flex-col items-center justify-center md:justify-start md:items-start">
+                        <h2 className="text-[7vw] md:text-[2.1vw] font-bold mt-[2vw] md:mt-[1.2vw]">
+                            Explore <span className="bg-[#FFAB00] rounded-lg px-[1vw] md:px-[0.4vw]">3 Years</span> Of
                         </h2>
-                        <h2 className="text-[2.1vw] font-bold mt-[0.4vw]">
+                        <h2 className="text-[4vw] md:text-[2.1vw] font-bold mt-[0.4vw]">
                             Ideation. Innovation. Transformation
                         </h2>
-                        <p className="text-[1.1vw] mt-[1vw]">
+                        <p className=" text-[3vw] md:text-[1.1vw] mt-[1vw] text-center">
                             Things have evolved quickly over the last decade, but there is one
                             thing that stayed
                         </p>
-                        <p className="text-[1.1vw]">
+                        <p className="text-[3vw] md:text-[1.1vw] text-center">
                             the same- our aim to deliver transformative digital experiences.
                         </p>
                     </div>
 
                     {/* Text Circular Animation */}
-                    <div className="w-1/3 h-full items-center justify-center">
-                        <div className="relative flex items-center justify-center w-full h-full">
+                    <div className="w-full md:w-1/3 h-full items-center justify-center overflow-hidden">
+                        <div className="w-full relative flex items-center justify-center h-[40vw] md:h-full scale-[250%] md:scale-100">
                             <div className={`w-[16vw] h-[16vw] border-[0.25vw] rounded-full border-dashed border-gray-500 flex items-center justify-center`}
                                 style={{ transform: `rotate(${angle}deg)` }}>
                                 <div style={{ width: '14vw', height: '14vw', position: 'relative' }} className="bg-[#FFAB00] rounded-full">
@@ -82,16 +81,16 @@ function Temp() {
                                                 a 35,35 0 1,1 -70,0"
                                             />
                                         </defs>
-                                        <text fill="#ffffff" fontSize="0.8em">
+                                        <text fill="#ffffff" fontSize="0.75em">
                                             <textPath href="#circlePath" startOffset="0%">
-                                                {`react-curved-text${"\u00A0".repeat(4)}react-curved-text`}
+                                                {`Emoticon Solutions${"\u00A0".repeat(2)}Emoticon Solutions`}
                                             </textPath>
                                         </text>
                                     </svg>
                                 </div>
                             </div>
                             <div className="absolute w-[8vw] h-[8vw] rounded-full bg-black flex items-center justify-center text-[5vw] text-center font-bold">
-                                7
+                                3
                             </div>
                         </div>
                     </div>

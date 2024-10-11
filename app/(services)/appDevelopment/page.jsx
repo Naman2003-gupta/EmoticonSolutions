@@ -1,6 +1,8 @@
 import React from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
+import DProcessmv from "@/components/Dprocessmv";
+
 import { FaBullhorn, FaSearch, FaPenNib, FaEnvelope, FaChartLine, FaUsers, FaLifeRing } from 'react-icons/fa';
 import Project from "@/components/Project";
 import Whatweprovide from "@/components/Whatweprovide";
@@ -30,24 +32,24 @@ const App = () => {
       stepNumber: 1,
       icon: <FaBullhorn size={24} />,
       title: 'Cutting-Edge Digital Solutions',
-      description: 'We manage your brand\'s social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
+      description: 'We manage your brands social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
     },
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
       title: 'C-Suite Consultation',
-      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your site\'s ranking on search engines and driving organic traffic.',
+      description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your sites ranking on search engines and driving organic traffic.',
     },
     {
       stepNumber: 3,
       icon: <FaPenNib size={24} />,
-      title: 'Next-Gen Designs For User Delight',
+      title: 'Next-Gen Designs For Users',
       description: 'Our team crafts compelling content, including blog posts, videos, and infographics that resonate with your audience and build your brand authority.',
     },
     {
       stepNumber: 4,
       icon: <FaEnvelope size={24} />,
-      title: 'Dedicated Mobile App Developers',
+      title: 'Mobile App Developers',
       description: 'We develop personalized email marketing campaigns that nurture leads, promote your services, and maintain communication with your customers.',
     },
     {
@@ -73,15 +75,15 @@ const App = () => {
   const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
   const cardData = [
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p2.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p1.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
     {
-      image: "https://www.code-brew.com/wp-content/uploads/2019/10/Double-click-to-edit.png",
+      image: "/images/p3.jpeg",
       text: "We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business."
     },
   ];
@@ -100,13 +102,18 @@ Development Company"
         stats={stats}
       />
 
-      <div>
+      <div className="hidden md:block">
         <DProcess steps={steps}
         title={"Elevate User Experience with Mobile App Development Services"}
         description={"We offer mobile app development services for the modern era that exceeds market norms and industry standards."}
         />
       </div>
-      {/* <Project /> */}
+      <div className="block lg:hidden">
+        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <DProcessmv
+        />
+      </div>
+      
       <div className="flex justify-center  items-center py-10 ">
     <Project
       cardData={cardData}
@@ -154,7 +161,7 @@ Development Company"
           buttonText="Amplify Your Business Socially "
           facts="71% of consumers who have had a good social media service experience with a brand recommend it to others"
           description="Make your brand heard & shared with social media strategy/campaign crafted after in-depth study of your business goals."
-          imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190538/Quality-First-Approach.png"
+          imageUrl="https://img.freepik.com/free-vector/application-development-concept-illustration_1284-55776.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid"
         />
         </div>
       <div className="mt-20">
@@ -164,7 +171,7 @@ Development Company"
           buttonText="Increase Your Brand Awareness & Loyalty"
           facts="47% of buyers consume nearly 5 pieces of content before talking to a sales rep"
           description="Keep your customers informed & engaged with content (blogs, vidoes, infographics, whitepapers, creatives, etc.), which is relevant to them & your business."
-          imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190528/Easy-Communication.png"
+          imageUrl="https://img.freepik.com/free-vector/smartwatches-mobile-apps-development-abstract-concept-illustration_335657-3857.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid"
         />;
         </div>
         <div className="bg-gray-500 p-2">

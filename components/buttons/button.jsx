@@ -2,8 +2,12 @@
 
 import React, { useState } from 'react';
 
-const Button = ({ size, name, onClick=()=>{}, type='button' }) => {
+const Button = ({ size, name, onClick=()=>{}, type='button',isVisible }) => {
   const [isHovered, setIsHovered] = useState(false);
+  const [isModalOpen,setIsModalOpen] = useState(false);
+  const openContactForm = ()=>{
+          setIsModalOpen(true);
+  }
 
   return (
     <button

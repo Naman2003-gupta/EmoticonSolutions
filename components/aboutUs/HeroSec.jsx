@@ -71,10 +71,10 @@ function HeroSec() {
                         </h2>
                         <div className="w-[20vw] sm:w-[15vw] h-[0.5vw] sm:h-[0.3vw] bg-gradient-to-r from-[#1F2470] to-[#FFAB00] mb-6 mx-auto lg:mx-0"></div>
                         <p className="text-gray-600 mb-4 text-center lg:text-left text-[4vw] sm:text-[2vw] lg:text-[1.2vw]">
-                            In dictum aliquam turpis lacinia iaculis. Fusce vel malesuada magna. Nulla vel maximus risus. Donec volutpat metus lacinia risus accumsan, ac bibendum libero efficitur.
+                        At Emoticon, we dont just build websites—we craft digital experiences. As a team of passionate web development professionals, we bring creativity, expertise, and technical excellence to every project, ensuring that your brand makes a powerful impact online.
                         </p>
                         <p className="text-gray-600 mb-6 text-center lg:text-left text-[4vw] sm:text-[2vw] lg:text-[1.2vw]">
-                            Praesent rhoncus commodo tortor, id pulvinar nisl blandit at. Nulla facilisi. Quisque turpis ante, vehicula condimentum arcu.
+                        We understand that every business is unique. Thats why we offer custom web development solutions designed to meet your specific goals. 
                         </p>
                         <div className="flex justify-center lg:justify-start space-x-4 sm:space-x-8">
                             {stats.map((stat, index) => (

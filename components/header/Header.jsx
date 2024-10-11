@@ -5,17 +5,20 @@ import Image from 'next/image';
 import ExpansionTile from './ExpansionTile';
 import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-icons/fa';
 import DropDown from './Dropdown';
-import ContactForm from '../contactForm/ContactFormModal';
+import ContactFormModal from '../contactForm/ContactFormModal';
 import { FaInstagram, FaLinkedin } from 'react-icons/fa';
+import Link from 'next/link';
+
 import Topbar from '../global/TopBar';
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  // const [isModalOpen, setIsModalOpen] = useState(false);
 
   const open = () => {
     setIsModalOpen(true);
-
   }
+
+
 
   const close = () => {
     setIsModalOpen(false);
@@ -25,17 +28,25 @@ const Header = () => {
     setIsDrawerOpen(!isDrawerOpen);
   };
 
+  const [isModalOpen,setIsModalOpen] = useState(false)
+  const handleClick = ()=>{
+    setIsModalOpen(true)
+  } 
+
   return (
     <div className=''>
       <Topbar/>
-      <ContactForm isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen} />
+      <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
+
       <div className="flex flex-wrap place-items-center w-full">
         <section className="relative mx-auto w-full">
           <nav className="flex justify-between bg-[#1993B3] bg-opacity-50 text-white w-full py-4 backdrop-blur-md backdrop-brightness-110">
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
               <div className="text-3xl font-bold font-heading" href="#">
                 <div className="xl:h-16 lg:h-15 sm:h-10 h-10 ">
+                  <Link href="/" className="xl:h-16 lg:h-15 sm:h-10 h-10">
                   <Image layout='cover' className="h-full w-full object-cover" src={logo} alt="logo" />
+                  </Link>
                 </div>
               </div>
 
@@ -44,7 +55,7 @@ const Header = () => {
                 <li><a className="hover:text-gray-200  zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
                 <li><a className="hover:text-gray-200 zoom-large text-blacktext" href="/webDevelopment"><DropDown/></a></li>
-                <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
+                <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">Blogs</a></li>
               </ul>
 
               <div className="hidden md:flex space-x-5 items-center">
@@ -102,7 +113,7 @@ const Header = () => {
             </ExpansionTile>
           </li> */}
           <li><a className="hover:text-gray-700" href="/blogs">Blogs</a></li>
-          <li><a className="hover:text-gray-700" href="#" onClick={open}>Contact Us</a></li>
+          <li><a className="hover:text-gray-700 " href="#" onClick={handleClick}>Contact Us</a></li>
         </ul>
       </div>
 
@@ -112,25 +123,29 @@ const Header = () => {
       )}
 
       {/* Twitter Link */}
-      <div className="fixed bottom-0 right-0 mb-4 mr-4 z-10 flex space-x-4">
+      <div className="fixed bottom-0 right-0   z-10 flex   ">
+        <div className=' w-full'>
         <a
           title="Follow me on Instagram"
-          href="https://www.instagram.com/yourprofile"
+         href="https://www.instagram.com/solutionsemoticon/profilecard/?igsh=dXFiZ21tcnVmcHp6"
           target="_blank"
           rel="noopener noreferrer"
-          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+          className=" w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
-          <FaInstagram className="text-5xl text-gray-800 ml-5" /> 
+          <FaInstagram className="text-5xl text-gray-800 ml-5 " /> 
         </a>
-        <a
+        </div>
+     <div className=' w-full'>
+     <a
           title="Follow me on LinkedIn"
-          href="https://www.linkedin.com/in/yourprofile"
+          href="https://in.linkedin.com/in/emoticon-solutions-4573b71b9"
           target="_blank"
           rel="noopener noreferrer"
-          className="block w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
+          className=" w-16 h-16 rounded-full flex items-center justify-center transition-all shadow hover:shadow-lg transform hover:scale-110 hover:rotate-12"
         >
           <FaLinkedin className="text-5xl text-gray-800 ml-5" /> 
         </a>
+     </div>
       </div>
 
 
