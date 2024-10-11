@@ -78,7 +78,7 @@ const ContactFormModal = ({ isModalOpen, setIsModalOpen }) => {
 
   return (
     <>
-      <div className="z-50  fixed w-[100vw] h-[100vh] bg-transparent flex items-center justify-center p-4 md:p-0 border-4 border-black">
+      <div className="z-50 border-4 border-yellow-500 fixed inset-0 bg-transparent flex items-center justify-center p-4 md:p-0 ">
         <div
           className={`${styles.ContactForm} absolute mx-auto rounded-lg inset-0 bg-gradient-to-r from-[#1993B3] to-[#8CC9D9] shadow-2xl md:w-[75%] w-full  transform -skew-y-3 sm:skew-y-0 sm:-rotate-3 md:scale-75 scale-[0.70] text-red-700  border-red-700`}
         ></div>

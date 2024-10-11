@@ -14,8 +14,6 @@ const Header = () => {
 
   const open = () => {
     setIsModalOpen(true);
-    
-
   }
 
 
