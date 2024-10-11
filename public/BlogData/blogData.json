@@ -18,7 +18,7 @@
     "author": "John Smith",
     "date": "2024-09-16",
     "content": "Dynamic routing in Next.js allows you to create pages with dynamic content based on URL parameters. This is achieved using file names with square brackets.",
-    "image": "https://img.freepik.com/free-photo/cloud-computing-storage-data-network_53876-124010.jpg?t=st=1728625815~exp=1728629415~hmac=0e3da6363e6e444f050ac10231032f9daeda55777d08f03c96aba1f1a31d60fe&w=1060"
+    "image": "https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
    "content": "DevOps enhances software delivery by fostering collaboration between development and operations teams. Key practices include:\n\n- Continuous Integration (CI): Automates testing and code merging.\n- Continuous Deployment (CD): Deploys code changes automatically after testing.\n- Infrastructure as Code (IaC): Manages infrastructure through scripts for consistency.\n- Automated Testing: Maintains software quality through immediate feedback.\n- Monitoring: Provides real-time insights into performance.\n\nBenefits\n\n- Faster Releases: Streamlined processes speed up delivery.\n- Improved Quality: Continuous testing reduces defects.\n- Enhanced Collaboration: Breaks down silos.\n- Greater Flexibility: Adapts to changing demands.\n\nConclusion: Adopting DevOps practices is essential for operational excellence and meeting the demand for rapid software delivery.",
 
 
-    "image":"https://img.freepik.com/free-photo/hologram-projector-screen-with-cloud-system-technology_53876-108502.jpg?t=st=1728623294~exp=1728626894~hmac=7adaa3a10d4ccfc0a7963b45626fe3ece5b6f94f3d89a25fe3f1b42c11a3f48d&w=1060"
+    "image":"https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
   },
   {
     "id": 4,
@@ -40,7 +40,7 @@
     "author": "Emily Davis",
     "date": "2024-09-18",
     "content": "State management is a crucial part of building scalable React applications. This article explores advanced techniques for managing state in React, including context API, Redux, and Zustand.",
-    "image": "https://img.freepik.com/free-photo/person-front-computer-working-html_23-2150040416.jpg?t=st=1728623191~exp=1728626791~hmac=2bc8a2d7b0da3e214fb7e54809ddafbce0f007587633eb8ef12860e8d4b02115&w=1060"
+    "image": "https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
   },
   {
     "id": 5,
@@ -50,7 +50,7 @@
     "author": "Gaurav Kandhalia",
     "date": "2024-10-09",
     "content": "This comprehensive guide explores how DevOps practices revolutionize the software delivery process by fostering collaboration between development and operations teams. It covers key aspects of DevOps, including continuous integration (CI), continuous deployment (CD), infrastructure as code (IaC), automated testing, and monitoring. The article also highlights popular tools like Jenkins, Docker, Kubernetes, and Terraform, which are essential for automating and streamlining workflows. By adopting these practices, organizations can achieve faster releases, improved system reliability, and a more efficient development lifecycle.",
-    "image": "https://img.freepik.com/free-photo/digital-cloud-data-storage-digital-concept-cloudscape-digital-online-service-global-network-database-backup-computer-infrastructure-technology-solution_90220-1046.jpg?t=st=1728623224~exp=1728626824~hmac=d2560dc763c2f5c479309a64a91aa91cb219f7e2c439ad77d43400b391a6b8ff&w=1060"
+    "image": "https://images.pexels.com/photos/11035393/pexels-photo-11035393.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
   }
 
 ]
