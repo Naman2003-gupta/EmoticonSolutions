@@ -28,7 +28,13 @@ const EventCard = () => {
   return (
     <>
       <div className="p-5">
+        
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 bg-[#1993B3] p-4 sm:p-7 lg:pr-16 lg:pl-16 shadow-2xl shadow-[#D4F5F5] rounded-3xl ">
+        <div className="col-span-2 md:col-span-4 flex justify-center items-center">
+            <h1 className="p-2 text-[3vw] border-blue-900 hover:border-blue-400 rounded-xl hover:bg-cyan-600 hover:text-white">
+              Our Projects
+            </h1>
+          </div>
           {data.map((column, colIndex) => (
             <div key={colIndex} className="grid gap-4 cursor-pointer ">
               {column.map((item, imgIndex) => (
@@ -42,19 +48,15 @@ const EventCard = () => {
                     alt={`image-${colIndex}-${imgIndex}`}
                     
                   />
-                  {/* Overlay with text on hover */}
+
                   <div className="absolute inset-0  flex justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[#74c7db] bg-opacity-80 rounded-lg ">
-                    <p className="text-black p-1 text-[2vw] md:text-[0.8vw] font-semibold">{item.text}</p>
+                    <p className="text-black p-1 text-[2vw] md:text-[1vw] font-semibold">{item.text}</p>
                   </div>
                 </div>
               ))}
             </div>
           ))}
-          <div className="col-span-2 md:col-span-4 flex justify-center items-center">
-            <button className="p-2  border-blue-900 hover:border-blue-400 rounded-xl hover:bg-cyan-600 hover:text-white">
-              Read More
-            </button>
-          </div>
+          
         </div>
       </div>
     </>
