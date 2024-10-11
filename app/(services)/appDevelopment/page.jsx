@@ -43,13 +43,13 @@ const App = () => {
     {
       stepNumber: 3,
       icon: <FaPenNib size={24} />,
-      title: 'Next-Gen Designs For User Delight',
+      title: 'Next-Gen Designs For Users',
       description: 'Our team crafts compelling content, including blog posts, videos, and infographics that resonate with your audience and build your brand authority.',
     },
     {
       stepNumber: 4,
       icon: <FaEnvelope size={24} />,
-      title: 'Dedicated Mobile App Developers',
+      title: 'Mobile App Developers',
       description: 'We develop personalized email marketing campaigns that nurture leads, promote your services, and maintain communication with your customers.',
     },
     {

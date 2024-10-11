@@ -20,7 +20,7 @@ const Card = ({ image, text }) => (
 
 const ProjectCards = ({ cardData }) => {
   return (
-    <div className="container mx-auto p-8">
+    <div className="container mx-auto p-8 cursor-pointer">
       <h1 className="text-3xl font-bold text-center mb-8">Live Demo</h1>
       <div className="flex flex-wrap gap-4 justify-center">
         {cardData.map((card, index) => (

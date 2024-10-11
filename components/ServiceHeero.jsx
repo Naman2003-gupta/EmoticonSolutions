@@ -18,23 +18,26 @@ const ServiceHeero = ({
     setIsModalOpen(true)
   }
   return (
-    <div className="text-gray-800 min-h-screen flex flex-col items-center justify-center">
+    <div className="text-gray-800 h-full flex pt-[4vw] flex-col items-center justify-center">
       <ContactFormModal isModalOpen={isModalOpen} setIsModalOpen={setIsModalOpen}/>
       <div
-        className="container mx-auto flex flex-col lg:flex-row items-center justify-between p-8 lg:p-28"
+        className=" flex flex-col lg:flex-row items-center h-full justify-between py-[2vw] px-[3vw]"
       >
-        <div className="mt-8 lg:mt-0 lg:w-1/2 flex justify-center lg:justify-start">
+        {/*Image section  */}
+        <div className="w-1/2 h-[70vw] md:h-[25vw] flex justify-center ">
           <div className="relative">
             <img
               src={gifUrl} 
               alt="GIF"
-              className="rounded-lg shadow-lg max-w-full"
+              className="rounded-lg shadow-lg h-full w-full object-cover"
+              loading="lazy"
             />
           </div>
         </div>
 
+{/* Text Section */}
         <div className="text-left lg:w-1/2 lg:pl-8">
-          <h1 className="text-3xl lg:text-4xl font-bold">{title}</h1>
+          <h1 className="text-[7vw] md:text-[3vw] font-bold text-center md:text-left">{title}</h1>
           <p className="text-md lg:text-lg mt-4 text-gray-500">
             {description}
           </p>
@@ -48,18 +51,20 @@ const ServiceHeero = ({
           </div>
           <div className="container mx-auto text-left lg:pt-8">
             <p className="text-lg font-semibold mb-4 text-center lg:text-left">We Are Trusted By</p>
-            <div className="flex flex-wrap justify-center lg:justify-start space-x-6 lg:space-x-10 mt-4">
+            <div className="flex flex-wrap justify-center lg:justify-center space-x-6 lg:space-x-10 mt-4">
               {logos.map((logo, index) => (
                 <img
                   key={index}
                   src={logo.src}
                   alt={logo.alt}
-                  className="h-14"
+                  className="h-14 object-cover"
+                  loading="lazy"
                 />
               ))}
             </div>
           </div>
         </div>
+
       </div>
 
       <div className="container mx-auto p-8 text-center">
