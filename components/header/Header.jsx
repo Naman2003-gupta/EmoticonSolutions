@@ -7,6 +7,8 @@ import { FaCode, FaMobileAlt, FaPaintBrush, FaSearch, FaPenFancy } from 'react-i
 import DropDown from './Dropdown';
 import ContactFormModal from '../contactForm/ContactFormModal';
 import { FaInstagram, FaLinkedin } from 'react-icons/fa';
+import Link from 'next/link';
+
 import Topbar from '../global/TopBar';
 const Header = () => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
@@ -42,7 +44,9 @@ const Header = () => {
             <div className="px-5 xl:px-12  flex w-full justify-between items-center">
               <div className="text-3xl font-bold font-heading" href="#">
                 <div className="xl:h-16 lg:h-15 sm:h-10 h-10 ">
+                  <Link href="/" className="xl:h-16 lg:h-15 sm:h-10 h-10">
                   <Image layout='cover' className="h-full w-full object-cover" src={logo} alt="logo" />
+                  </Link>
                 </div>
               </div>
 
