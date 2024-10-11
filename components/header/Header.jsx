@@ -51,7 +51,7 @@ const Header = () => {
                 <li><a className="hover:text-gray-200  zoom-large from-center" href="/">Home</a></li>
                 <li><a className="hover:text-gray-200 zoom-large from-center" href="/aboutUs">About Us</a></li>
                 <li><a className="hover:text-gray-200 zoom-large text-blacktext" href="/webDevelopment"><DropDown/></a></li>
-                <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">blogs</a></li>
+                <li><a className="hover:text-gray-200 zoom-large from-center" href="/blogs">Blogs</a></li>
               </ul>
 
               <div className="hidden md:flex space-x-5 items-center">
