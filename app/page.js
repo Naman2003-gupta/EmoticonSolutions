@@ -12,6 +12,34 @@ const ContactForm = lazy(() => import('../components/contactForm/ContactForm'));
 const Blog = lazy(() => import('../components/home/Blog'));
 const Feature = lazy(() => import('../components/home/Feature'));
 
+const Spinner = () => {
+  return (
+    <div className="flex justify-center items-center h-24">
+      <div className="spinner w-12 h-12 rounded-full border-4 border-t-4 border-t-[#1992B2] border-[#ffab00] animate-spin"></div>
+      <style jsx>{`
+        .spinner {
+          border-radius: 50%;
+          animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+          0% {
+            transform: rotate(0deg);
+            border-color: #1992B2 transparent #1992B2 transparent;
+          }
+          50% {
+            border-color: #ffab00 transparent #ffab00 transparent;
+          }
+          100% {
+            transform: rotate(360deg);
+            border-color: #1992B2 transparent #1992B2 transparent;
+          }
+        }
+      `}</style>
+    </div>
+  );
+};
+
 const Page = () => {
   const sectionData = {
     title: 'Why Choose Us',
@@ -32,26 +60,26 @@ const Page = () => {
 
   return (
     <div className="px-6 z-10">
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Spinner />}>
         <Hero />
       </Suspense>
       
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Spinner />}>
         <Features />
       </Suspense>
       
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<Spinner />}>
           <Feature /> 
         </Suspense>
       </div>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Spinner />}>
         <About />
       </Suspense>
       
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<Spinner />}>
           <ParallaxSection
             heading="Welcome to Our Company"
             description="We deliver innovative solutions to transform your business with cutting-edge technology and creative strategies."
@@ -63,29 +91,29 @@ const Page = () => {
         </Suspense>
       </div>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Spinner />}>
         <Testimonials />
       </Suspense>
 
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Spinner />}>
         <WhyChooseUs sectionData={sectionData} />
       </Suspense>
       
 
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<Spinner />}>
           <Blog />
         </Suspense>
       </div>
 
       <div className='flex justify-center bg-white p-1'>
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<Spinner />}>
           <ContactForm />
         </Suspense>
       </div>
 
       <div className="py-8">
-        <Suspense fallback={<div>Loading...</div>}>
+        <Suspense fallback={<Spinner />}>
           <ParallaxSection
             heading="Thank You for Reaching Out!"
             description="We appreciate your interest and will get back to you as soon as possible. Your message is important to us."
