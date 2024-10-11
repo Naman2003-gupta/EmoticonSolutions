@@ -40,7 +40,7 @@ const App = () => {
     {
       stepNumber: 2,
       icon: <FaSearch size={24} />,
-      title: 'Conduction Competitive Analysis',
+      title: 'Competitive Analysis',
       description: 'In the next stage, our web app developer team formulates a well-structured strategy, collecting relevant information and market insights through a comprehensive competitive analysis.',
     },
     {
