@@ -56,9 +56,9 @@ const ContactForm = () => {
       };
   return (
     <div className="flex ">
-    <div className="relative z-10 py-3 w-full md:w-auto sm:bg-transparent  border-2">
+    <div className="relative z-10 py-3 w-full md:w-auto sm:bg-transparent">
                 <div className="">
-                  <div className=" relative px-6 py-10 bg-white  rounded-3xl border-gray-200 sm:p-20">
+                  <div className=" relative px-6 py-10 bg-white  rounded-3xl border-gray-300 border-2 md:border-none sm:p-20">
                     <div className="">
                   {/* <button onClick={closeModal} className="flex md:hidden absolute top-4 right-4 text-gray-600 hover:text-gray-900">
                   <AiOutlineClose size={24} />

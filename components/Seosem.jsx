@@ -6,21 +6,24 @@ const SeoSemSection = () => {
       <div className="flex flex-col items-center space-y-6 md:space-y-8">
         <div className="flex items-center space-x-4 md:space-x-6">
           <div className="flex flex-col items-center space-y-2">
-            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/777168@2x.png" alt="SEO Icon" className="w-12 h-12" />
+            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/777168@2x.png" alt="SEO Icon" className="w-12 h-12 object-cover"
+            loading="lazy"/>
             <h3 className="text-2xl font-semibold">SEO</h3>
           </div>
           
           <span className="text-3xl font-bold">+</span>
 
           <div className="flex flex-col items-center space-y-2">
-            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/target@2x.png" alt="SEM Icon" className="w-12 h-12" />
+            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/target@2x.png" alt="SEM Icon" className="w-12 h-12 object-cover"
+            loading="lazy" />
             <h3 className="text-2xl font-semibold">SEM</h3>
           </div>
 
           <span className="text-3xl font-bold">=</span>
 
           <div className="flex flex-col items-center space-y-2">
-            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/digital-marketing@2x.png" className="w-12 h-12" />
+            <img src="https://www.code-brew.com/wp-content/uploads/2019/11/digital-marketing@2x.png" className="w-12 h-12 object-cover" 
+            loading="lazy"/>
             <h3 className="text-xl font-semibold text-center">Complete <br /> Marketing Suite</h3>
           </div>
         </div>

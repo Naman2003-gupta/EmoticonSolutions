@@ -78,15 +78,15 @@ const ContactFormModal = ({ isModalOpen, setIsModalOpen }) => {
 
   return (
     <>
-      <div className="z-50 border-4 border-yellow-500 fixed inset-0 bg-transparent flex items-center justify-center p-4 md:p-0 ">
+      <div className="z-50 fixed inset-0 bg-transparent flex items-center justify-center px-[3vw] py-[12vw] md:px-0 md:py-0 md:p-0 ">
         <div
-          className={`${styles.ContactForm} absolute mx-auto rounded-lg inset-0 bg-gradient-to-r from-[#1993B3] to-[#8CC9D9] shadow-2xl md:w-[75%] w-full  transform -skew-y-3 sm:skew-y-0 sm:-rotate-3 md:scale-75 scale-[0.70] text-red-700  border-red-700`}
+          className={`${styles.ContactForm} absolute mx-auto inset-0 md:bg-gradient-to-r md:from-[#1993B3] md:to-[#8CC9D9] md:shadow-2xl md:w-[75%] w-full  md:transform md:-skew-y-3 md:-rotate-2 md:scale-75 text-red-700 rounded-3xl`}
         ></div>
 
         {/* Modal content */}
         <div
           ref={modalRef} // Add ref to modal content
-          className="md:p-8 md:shadow-2xl sm:bg-transparent md:bg-[#FFFFFF] flex items-center justify-center md:border h-[100%] md:w-[75%] rounded-xl overflow-hidden scale-100 md:scale-75 w-full "
+          className="md:p-8 md:shadow-2xl bg-transparent md:bg-[#FFFFFF] flex items-center justify-center md:border  md:h-[100%] md:w-[75%] rounded-3xl overflow-hidden scale-x-[95%] scale-y-[75%] md:scale-75"
         >
           <button
             onClick={() => setIsModalOpen(false)}
@@ -96,6 +96,7 @@ const ContactFormModal = ({ isModalOpen, setIsModalOpen }) => {
           </button>
           <ContactForm />
         </div>
+
       </div>
     </>
   );
