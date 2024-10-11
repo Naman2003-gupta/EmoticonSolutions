@@ -23,6 +23,7 @@ const Features = () => {
   const { ref, inView } = useInView({ triggerOnce: true });
 
   const open = () => {
+    console.log("------------------------------------------open clicked-------------------------------")
     setIsModalOpen(true);
   }
 
@@ -115,7 +116,7 @@ const Features = () => {
   };
 
   return (
-    <div className="flex flex-col-reverse md:flex-row overflow-hidden p-[1vw] pb-[4vw]">
+    <div className="flex static z-0 flex-col-reverse md:flex-row overflow-hidden p-[1vw] pb-[4vw]">
       <motion.div
         className="flex flex-col md:w-3/5 w-full gap-4"
         initial={{ opacity: 0, x: -100 }}
