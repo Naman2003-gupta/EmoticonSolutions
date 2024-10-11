@@ -16,8 +16,8 @@ const Preloader = () => {
         }
 
         .dot {
-          width: 20px;
-          height: 20px;
+          width: 40px;
+          height: 40px;
           border-radius: 50%;
           margin: 0 10px;
           animation: bounce 0.6s infinite ease-in-out;
