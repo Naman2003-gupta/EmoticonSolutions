@@ -1,7 +1,7 @@
 "use client";
 
 import React, { Suspense, lazy } from 'react';
-import CustomLoader from '../components/preLoader';
+import CustomLoader from '../components/PreLoader';
 import { useRouter } from 'next/navigation';
 
 const Features = lazy(() => import('../components/home/Features'));
