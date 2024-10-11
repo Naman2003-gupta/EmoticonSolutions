@@ -12,19 +12,19 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
     const ad = [
         {
-            path:'https://img.freepik.com/free-vector/seo-concept-retro-symbol-isolated_98292-4572.jpg?t=st=1726477485~exp=1726481085~hmac=8a1251949e2544f4f0fd546979ff02698b1fa5461592a49c01982410ccfa485a&w=826',
+            path:'https://img.freepik.com/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010125.jpg?t=st=1728622621~exp=1728626221~hmac=b00d52eb2be41e098eeea077c992732a846286cb991feb86943baf419560b73f&w=1060',
             heading1:'Web Dev',
             Size:'text-4xl font-extrabold justify-center',
              
         },
         {
-            path:'https://img.freepik.com/premium-psd/virus-bug-website-creative-development-3d_66255-2002.jpg?w=826',
+            path:'https://img.freepik.com/free-photo/social-media-marketing-concept-marketing-with-applications_23-2150063134.jpg?t=st=1728622668~exp=1728626268~hmac=bb8656a6756e41295ff821532b8d4124d7df4900ed3f7a16c34513b2157f9115&w=1060',
             heading1:'Digital Marketing',
             Size:'text-4xl font-extrabold justify-center',
            
         },
         {
-            path:'https://img.freepik.com/premium-photo/3d-flat-icon-public-relations-specialist-with-microphone-notes-whimsical-background-busine_980716-400106.jpg?w=740',
+            path:'https://img.freepik.com/free-photo/beautiful-landscape-contained-photo-frame_23-2149443178.jpg?t=st=1728622538~exp=1728626138~hmac=5ae38639a32773c21dae10c8fa4df81166c378a2c45d30350b6bff076b24c727&w=1060',
             heading1:'Follow The Journey',
             Size:'text-4xl font-extrabold justify-center',
            
@@ -35,16 +35,16 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
           <div className={`${classname}   `}>
             <Stylebar title={'Advertisement'} />
-            <div className={`flex flex-col gap-6  md:w-4/5 mx-auto shadow-custom2 md:shadow-custom1 mt-4 `}>
-<div className={`   ${visibilityOfAd} `}>
+            <div className={`flex flex-col gap-6  md:w-4/5  shadow-custom2 md:shadow-custom1 mt-4 px-2 pb-2  mx-auto`}>
+<div className={`   ${visibilityOfAd}  `}>
     
 {
                 ad.map((val,index)=>{
                     return (<>
-                   <div key={index} className={`${indices === index && index === 2 ? 'hidden' : ''}`}>
+                   <div key={index} className={`${indices === index && index === 2 ? 'hidden' : ''} `}>
                    <HeadingAndText heading1={val.heading1} Size={val.Size} color={color}  />
              
-             <Image path={val.path}  />
+             <Image path={val.path}  width={'max-h-48 mx-auto'} />
                    </div>
                     </>)
                 })
@@ -54,18 +54,24 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
 </div>
               
-         <div className={`${visibilityOfBlog} pb-4  mt-4 `}>
+         <div className={`${visibilityOfBlog} pb-4  mt-4  text-center`}>
+          <span className='text-lg font-bold'>Next Blogs</span>
+          {
+            !moreBlogs.length ? (
+              <h3>No more Blogs Availiable</h3>
+            ):  ''
+          }
                     {
                         moreBlogs.map((val,index)=>{
                             return (<>
-                            <div key={index} className=''>
+                            <div key={index} className='mt-2'>
                                 <div className='text-center '>
                                     <p className='text-sm font-semibold'>{val.title}</p>
                                 </div>
-                          <div className='flex justify-center  w-4/6 mx-auto md:w-[35%]'>
-                       <div className='cursor-pointer'>
+                          <div className='flex justify-center mt-4  mx-auto '>
+                       <div className='cursor-pointer w'>
                      <Link href={`/blogs/${val.id}`}>
-                     <Image path={val.image} width={'  '}/>
+                     <Image path={val.image} width={'  '} height={'max-h-48'}/>
                      </Link>
                        </div>
                           </div>
@@ -80,10 +86,10 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
             <div className='mt-20'>
               <Stylebar title={'Follow The Journey'} />
-              <div className='flex justify-center items-center gap-2 text-blue-500 mt-10 lg:w-3/4 mx-auto rounded py-2 px-1'>
-                <span className='text-5xl'> <FaInstagram /></span>
-                <div className='flex pb-2 justify-center items-center'>
-                  <Button name={'Follow on Instagram'} size={'py-2 leading-tight px-2 font-semibold'} />
+              <div className='flex justify-center items-center gap-2 text-white mt-10 lg:w-3/4 mx-auto rounded py-2 px-1'>
+                <span className='text-4xl rounded-lg bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045]'> <FaInstagram /></span>
+                <div className='flex pb-2 justify-center items-center '>
+                  <Button name={'Follow on Instagram'} size={'py-2 leading-tight px-2 font-semibold '} />
                 </div>
               </div>
             </div>
