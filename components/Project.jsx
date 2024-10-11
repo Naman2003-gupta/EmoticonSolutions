@@ -11,7 +11,7 @@ const Card = ({ image, text }) => (
       <div className="absolute w-full h-full bg-cover bg-center border-4 border-[#DDEFF4] backface-hidden" style={{ backgroundImage: `url(${image})` }}>
       </div>
 
-      <div className="absolute w-full h-full px-10 bg-[#DDEFF4] text-gray-700 flex items-center justify-center backface-hidden rotate-y-180">
+      <div className="absolute w-full h-full px-10 bg-[#DDEFF4] text-gray-700 flex items-center justify-center backface-hidden rotate-y-180 md: rotate-y-180">
         <p className="text-xl">{text}</p>
       </div>
     </motion.div>
