@@ -13,7 +13,10 @@ const ServiceHeero = ({
   logos,
   stats
 }) => {
-  const [isModalOpen,setIsModalOpen] = useState(false)
+  const [isModalOpen,setIsModalOpen] = useState(false);
+
+
+
   const handleClick = ()=>{
     setIsModalOpen(true)
   }
@@ -41,7 +44,7 @@ const ServiceHeero = ({
           <p className="text-md lg:text-lg mt-4 text-gray-500">
             {description}
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex justify-center md:justify-start">
             <Button
               size="px-8 py-3 text-lg"
               name={buttonText}
@@ -49,15 +52,17 @@ const ServiceHeero = ({
               className="bg-blue-600 text-white hover:bg-blue-700"
             />
           </div>
-          <div className="container mx-auto text-left lg:pt-8">
-            <p className="text-lg font-semibold mb-4 text-center lg:text-left">We Are Trusted By</p>
-            <div className="flex flex-wrap justify-center lg:justify-center space-x-6 lg:space-x-10 mt-4">
+          
+          <div className="container text-center md:text-start mx-auto lg:pt-8">
+            {/* <p className="text-lg font-semibold mb-4  lg:text-left">We Are Trusted By</p> */}
+            <span className='text-3xl font-semibold '>We are trusted</span>
+            <div className="flex flex-wrap justify-center md:justify-start space-x-6 lg:space-x-10 mt-4">
               {logos.map((logo, index) => (
                 <img
                   key={index}
                   src={logo.src}
                   alt={logo.alt}
-                  className="h-14 object-cover"
+                  className="h-20 object-cover"
                   loading="lazy"
                 />
               ))}
