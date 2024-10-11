@@ -8,6 +8,7 @@ import {  FaInstagram } from 'react-icons/fa';
 import Button from '../../components/buttons/button'
 
 
+
 function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,moreBlogs=[]}) {
 
     const ad = [
@@ -86,10 +87,12 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
             <div className='mt-20'>
               <Stylebar title={'Follow The Journey'} />
-              <div className='flex justify-center items-center gap-2 text-white mt-10 lg:w-3/4 mx-auto rounded py-2 px-1'>
-                <span className='text-4xl rounded-lg bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045]'> <FaInstagram /></span>
-                <div className='flex pb-2 justify-center items-center '>
-                  <Button name={'Follow on Instagram'} size={'py-2 leading-tight px-2 font-semibold '} />
+              <div className='flex justify-center gap-2 text-white mt-10 lg:w-3/4 mx-auto rounded  px-1 '>
+                <span className='text-4xl flex justify-center items-center  rounded-lg bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045]'> <FaInstagram /></span>
+                <div className='flex  justify-center items-center '>
+                 <Link href="https://www.instagram.com/solutionsemoticon/profilecard/?igsh=dXFiZ21tcnVmcHp6">
+                 <Button name={'Follow on Instagram'} size={' py-2 leading-tight px-2 font-semibold '} />
+                 </Link>
                 </div>
               </div>
             </div>
