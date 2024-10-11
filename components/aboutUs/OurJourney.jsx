@@ -6,10 +6,11 @@ import JouneyCard from "./JouneyCard";
 
 
 const cardData = [
-    { year: '2022', title: 'Emoticon Solutions', status: 'Launched', iconSrc:"/images/rocket.png" },
-    { year: '2023', title: 'Emoticon Solutions', status: 'Started', iconSrc:"/images/rocket.png" },
-    { year: '2024', title: 'Emoticon Solutions', status: 'Going on', iconSrc:"/images/rocket.png" },
+    { year: '2022', title: 'Emoticon Solutions', status: 'Successfully Launched', iconSrc: "/images/rocket.png" },
+    { year: '2023', title: 'Emoticon Solutions', status: 'Innovating New Horizons', iconSrc: "/images/rocket.png" },
+    { year: '2024', title: 'Emoticon Solutions', status: 'Thriving and Expanding', iconSrc: "/images/rocket.png" },
 ];
+
 
 function Temp() {
     const [angle, setAngle] = useState(0);
@@ -80,9 +81,9 @@ function Temp() {
                                                 a 35,35 0 1,1 -70,0"
                                             />
                                         </defs>
-                                        <text fill="#ffffff" fontSize="0.8em">
+                                        <text fill="#ffffff" fontSize="0.75em">
                                             <textPath href="#circlePath" startOffset="0%">
-                                                {`react-curved-text${"\u00A0".repeat(4)}react-curved-text`}
+                                                {`Emoticon Solutions${"\u00A0".repeat(2)}Emoticon Solutions`}
                                             </textPath>
                                         </text>
                                     </svg>

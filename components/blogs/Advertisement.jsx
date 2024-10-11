@@ -13,19 +13,19 @@ function Advertisement({classname,visibilityOfBlog,visibilityOfAd,indices,color,
 
     const ad = [
         {
-            path:'https://img.freepik.com/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010125.jpg?t=st=1728622621~exp=1728626221~hmac=b00d52eb2be41e098eeea077c992732a846286cb991feb86943baf419560b73f&w=1060',
+            path:'https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
             heading1:'Web Dev',
             Size:'text-4xl font-extrabold justify-center',
              
         },
         {
-            path:'https://img.freepik.com/free-photo/social-media-marketing-concept-marketing-with-applications_23-2150063134.jpg?t=st=1728622668~exp=1728626268~hmac=bb8656a6756e41295ff821532b8d4124d7df4900ed3f7a16c34513b2157f9115&w=1060',
+            path:'https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
             heading1:'Digital Marketing',
             Size:'text-4xl font-extrabold justify-center',
            
         },
         {
-            path:'https://img.freepik.com/free-photo/beautiful-landscape-contained-photo-frame_23-2149443178.jpg?t=st=1728622538~exp=1728626138~hmac=5ae38639a32773c21dae10c8fa4df81166c378a2c45d30350b6bff076b24c727&w=1060',
+            path:'https://images.pexels.com/photos/1595385/pexels-photo-1595385.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
             heading1:'Follow The Journey',
             Size:'text-4xl font-extrabold justify-center',
            
