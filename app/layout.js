@@ -2,7 +2,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/header/Header";
 import Footer from "@/components/footer/Footer";
-import ClientLoader from "@/components/ClientLoader"; // Import the client-side loader
+import ClientLoader from "@/components/ClientLoader";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -23,9 +23,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      {/* <Head>
+        <link rel="icon" href="/svg/favicon.ico" sizes="any"/> 
+      </Head> */}
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <ClientLoader>{children}</ClientLoader>
       </body>
     </html>

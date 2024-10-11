@@ -103,12 +103,12 @@ const page = () => {
 
         </div>
         <div className='gap-2 border-green-700 mt-10 '>
-          <HeadingAndText heading1={'Essential Tools for Modern Web Development'} Size={'text-[4vw] font-extrabold leading-none '} />
-          <div className='flex md:flex-row flex-col justify-center flex-wrap mt-6 gap-5'>
+          <HeadingAndText heading1={'Essential Tools for Modern Web Development'} Size={'text-[4vw] font-extrabold leading-none '}/>
+          <div className='flex md:flex-row flex-col items-center justify-center flex-wrap mt-6 gap-5'>
             {BlogData.map((val, index) => {
 
               return (
-                <div className='cursor-pointer  w-[30%]'>{
+                <div className='cursor-pointer  w-full md:w-[30%]'>{
                   console.log("val.id", val.id)
                 }
                   <Link href={`/blogs/${val.id}`} key={val.id}>
