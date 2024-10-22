@@ -48,7 +48,7 @@ const DigitalMarketingProcess = ({ steps, title, description, title2 }) => {
             </div>
 
 
-            <div className={`w-5/12 ${index % 2 !== 0 ? 'pl-10 flex justify-start  text-left' : ' text-left'}`}>
+            <div className={`w-5/12 ${index % 2 !== 0 ? 'pl-[5vw] flex justify-start  text-left' : ' text-left'}`}>
               {index % 2 !== 0 ? (
                 <div className="max-w-xs p-2">
                   <div className='flex gap-2'>
