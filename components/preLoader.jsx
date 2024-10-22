@@ -11,7 +11,7 @@ const Preloader = () => {
             transform: translateY(0);
           }
           50% {
-            transform: translateY(-20px);
+            transform: translateY(-40px);
           }
         }
 
@@ -35,10 +35,10 @@ const Preloader = () => {
 
         .dot3 {
           background-color: #1992B2;
-          animation-delay: 0.4s;
+          animation-delay: 0s;
         }
       `}</style>
-      <div className="flex space-x-2">
+      <div className="flex space-x-3">
         <div className="dot dot1"></div>
         <div className="dot dot2"></div>
         <div className="dot dot3"></div>
