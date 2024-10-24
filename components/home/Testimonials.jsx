@@ -43,7 +43,7 @@ const testimonials = [
       "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500",
   },
 ];
-import React, {  useMemo,useState } from "react";
+import React, { useMemo, useState, useEffect } from "react";
 
 const Testimonials = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -91,13 +91,22 @@ const Testimonials = () => {
     });
   }, [activeIndex]);
 
+  // Auto-play functionality
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveIndex((prevIndex) => (prevIndex + 1) % testimonials.length);
+    }, 3000); // Change the interval time as needed
+
+    return () => clearInterval(interval); // Clean up the interval on unmount
+  }, []);
+
   return (
     <div className="w-full flex flex-col items-center justify-center pt-16 pb-10">
       <ul className="relative flex justify-center w-[60vw] h-[40vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300">
         {testimonials.map((item, index) => (
           <li
             key={item.id}
-            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[31vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300"
+            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[31vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300 cursor-pointer"
             style={{
               background: `linear-gradient(45deg, ${
                 item.id % 2 === 0 ? "#fdbb2d" : "#22c1c3"
@@ -114,11 +123,11 @@ const Testimonials = () => {
                   className="w-[16vw] h-[16vw] md:w-36 md:h-36 rounded-full"
                 />
                 <div className="py-[2vw] md:py-[0.5vw] flex flex-col gap-[2vw] md:gap-[0.6vw]">
-                <h3 className=" text-[2.6vw] md:text-[2vw] lg:text-[1.8vw] font-bold pb-[1vw] leading-[3vw] text-center">{item.name}</h3>
-                <p className=" text-center text-[2vw] md:text-[1.7vw] lg:text-[1.5vw] italic pb-[0.3vw] leading-[2.5vw]">
-                  {item.role}
-                </p>
-                <p className="text-[0.6rem] leading-[2.8vw] text-center sm:text-[1.5vw] sm:leading-none md:text-[2vw] md:leading-none">{item.feedback}</p>
+                  <h3 className=" text-[2.6vw] md:text-[2vw] lg:text-[1.8vw] font-bold pb-[1vw] leading-[3vw] text-center">{item.name}</h3>
+                  <p className=" text-center text-[2vw] md:text-[1.7vw] lg:text-[1.5vw] italic pb-[0.3vw] leading-[2.5vw]">
+                    {item.role}
+                  </p>
+                  <p className="text-[0.6rem] leading-[2.8vw] text-center sm:text-[1.5vw] sm:leading-none md:text-[2vw] md:leading-none">{item.feedback}</p>
                 </div>
               </>
             ) : (

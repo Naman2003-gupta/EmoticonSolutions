@@ -108,7 +108,7 @@ const page = () => {
             {BlogData.map((val, index) => {
               return (
                 <div key={index} className='cursor-pointer  w-full md:w-[30%]'>{
-                  console.log("val.id", val.id)
+                  console.log("val.id",val.id)
                 }
                   <Link href={`/blogs/${val.id}`}>
                     <Image height={'max-h-96'} width={'w-full'} path={val.image} />
