@@ -37,7 +37,7 @@ function WhyChooseUs({sectionData}) {
       >
         <div className="w-12 sm:w-1/12">
           <img
-            src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2022/12/Group-390796.svg"
+            src="/home/Tick.jpeg"
             className="h-auto w-full object-cover rounded-full"
             alt="Feature Icon"
           />
