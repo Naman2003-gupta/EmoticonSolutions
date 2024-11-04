@@ -80,12 +80,12 @@ const ServiceHeero = ({
 
       </div>
 
-      <div className="container mx-auto p-8 text-center">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
+      <div className="container px-4 flex items-center justify-center mb-[1vh]">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 max-w-4xl text-center px-[1vw]">
           {stats.map((stat, index) => (
-            <div key={index} className="py-[2vw] rounded-3xl shadow-lg hover:scale-110 hover:cursor-pointer hover:duration-700">
-              <h2 className="text-3xl font-bold">{stat.value}</h2>
-              <p>{stat.label}</p>
+            <div key={index} className="p-[2vw] rounded-3xl shadow-lg hover:scale-110 hover:cursor-pointer hover:duration-700">
+              <h2 className="text-[5vh] md:text-[2vw] font-bold text-center">{stat.value}</h2>
+              <p className="text-[3vh] md:text-[1vw]">{stat.label}</p>
             </div>
           ))}
         </div>

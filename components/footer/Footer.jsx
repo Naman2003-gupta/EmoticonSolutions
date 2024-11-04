@@ -1,4 +1,4 @@
-import {FaInstagram, } from 'react-icons/fa';
+import { FaInstagram, } from 'react-icons/fa';
 import { FaLinkedin } from "react-icons/fa6";
 import { FaSquareUpwork } from "react-icons/fa6";
 import logo from '../../public/home/emoticon-logo.png';
@@ -9,39 +9,50 @@ const Footer = () => {
     <footer className="bg-gradient-to-r from-[#b4d6f3] via-[#1993B3] to-[#1993B3]  px-4">
       <div className="max-w-screen-xl px-4 py-16 mx-auto sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-          <div className="flex flex-col items-center lg:items-start">
-            <div className=" w-full max-w-xs lg:max-w-sm  flex items-center justify-center  py-2">
-              <Image 
-                src={logo} 
-                layout="cover" 
-                width={500} // or the actual width of your image
-                height={300} // or the actual height of your image
-                className="object-contain" 
-                alt="logo" 
+          <div className="flex flex-col items-center justify-center lg:items-center">
+            <div className=" w-full flex items-center justify-center ">
+              <Image
+                src={logo}
+                layout="cover"
+                width={200}
+                height={100}
+                className="object-contain cursor-pointer"
+                alt="logo"
               />
             </div>
-            <p className="mt-4 text-sm text-gray-600 text-center lg:text-left">
+            <a href="https://designrush.com" target="_blank" rel="noopener noreferrer">
+              <div className="w-full max-w-xs lg:max-w-sm flex items-center justify-center py-2 2xl:py-6">
+                <Image
+                  src="/images/DesignRush.png"
+                  width={100}
+                  height={50}
+                  className="object-contain"
+                  alt="logo"
+                />
+              </div>
+            </a>
+            <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[1.5vh] md:text-[1.5vw] lg:text-[1.1vw] text-gray-600 text-center">
               Web Development Agency
             </p>
-            <div className="flex mt-8 space-x-6 text-gray-600 justify-center lg:justify-start">
+            <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-6 text-gray-600 justify-center lg:justify-center">
               <a className="hover:opacity-75" href="https://www.upwork.com/agencies/1313646839979933696/" target="_blank" rel="noreferrer">
                 <span className="sr-only"> Upwork </span>
-                <FaSquareUpwork  className="w-6 h-6" />
+                <FaSquareUpwork className="w-6 h-6" />
               </a>
               <a className="hover:opacity-75" href="https://www.instagram.com/solutionsemoticon/profilecard/?igsh=dXFiZ21tcnVmcHp6" target="_blank" rel="noreferrer">
-  <span className="sr-only">Instagram</span>
-  <FaInstagram className="w-6 h-6" />
-</a>
+                <span className="sr-only">Instagram</span>
+                <FaInstagram className="w-6 h-6" />
+              </a>
               <a className="hover:opacity-75" href="https://in.linkedin.com/in/emoticon-solutions-4573b71b9" target="_blank" rel="noreferrer">
                 <span className="sr-only"> Linkedin </span>
                 <FaLinkedin className="w-6 h-6" />
               </a>
             </div>
           </div>
-          <div className="grid grid-cols-1 gap-8 lg:col-span-2 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-8 lg:col-span-2 sm:grid-cols-2 lg:grid-cols-4 mt-[3vw]">
             <div>
-              <p className="font-medium">Company</p>
-              <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
+              <p className="font-medium text-[1.5vh] md:text-[1.3vw]">Company</p>
+              <nav className="flex flex-col mt-4 space-y-2 text-[1.2vh] md:text-[1vw] text-gray-500">
                 <a className="hover:opacity-75" href="/aboutUs">About</a>
                 <a className="hover:opacity-75" href="/blogs">blog</a>
                 <a className="hover:opacity-75" href="#">History</a>
@@ -49,8 +60,8 @@ const Footer = () => {
               </nav>
             </div>
             <div>
-              <p className="font-medium">Services</p>
-              <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
+              <p className="font-medium text-[1.5vh] md:text-[1.3vw]">Services</p>
+              <nav className="flex flex-col mt-4 space-y-2 text-[1.2vh] md:text-[1vw] text-gray-500">
                 <a className="hover:opacity-75" href="/webDevelopment">Web Development</a>
                 <a className="hover:opacity-75" href="/appDevelopment">App Development</a>
                 <a className="hover:opacity-75" href="/uiux">Graphic Design</a>
@@ -58,16 +69,16 @@ const Footer = () => {
               </nav>
             </div>
             <div>
-              <p className="font-medium">Helpful Links</p>
-              <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
+              <p className="font-medium text-[1.5vh] md:text-[1.3vw]">Helpful Links</p>
+              <nav className="flex flex-col mt-4 space-y-2 text-[1.2vh] md:text-[1vw] text-gray-500">
                 <a className="hover:opacity-75" href="#">Contact</a>
                 <a className="hover:opacity-75" href="/aboutUs">FAQs</a>
                 <a className="hover:opacity-75" href="#">Live Chat</a>
               </nav>
             </div>
             <div>
-              <p className="font-medium">Legal</p>
-              <nav className="flex flex-col mt-4 space-y-2 text-sm text-gray-500">
+              <p className="font-medium text-[1.5vh] md:text-[1.3vw]">Legal</p>
+              <nav className="flex flex-col mt-4 space-y-2 text-[1.2vh] md:text-[1vw] text-gray-500">
                 <a className="hover:opacity-75" href="/privacypolicy">Privacy Policy</a>
                 <a className="hover:opacity-75" href="/termsandconditions">Terms & Conditions</a>
                 <a className="hover:opacity-75" href="/returnspolicy">Returns Policy</a>
@@ -76,8 +87,8 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <p className="mt-8 text-xs text-gray-800 text-center">
-          © 2022 Emoticon Solutions
+        <p className="mt-8 text-[1.3vw] text-gray-800 text-center">
+          © 2022-2024 Emoticon Solutions
         </p>
       </div>
     </footer>

@@ -1,4 +1,5 @@
-import React from "react";
+"use client"
+import React,{ useEffect,useState } from "react";
 import ServiceHeero from "@/components/ServiceHeero";
 import DProcess from "@/components/dprocess";
 import DProcessmv from "@/components/Dprocessmv";
@@ -15,6 +16,29 @@ import CardsEvent from "@/components/CardsEvent";
 
 
 const App = () => {
+
+  function useCountUp(start, end, duration) {
+    const [count, setCount] = useState(start);
+
+    useEffect(() => {
+        let startTime;
+        const step = timestamp => {
+            if (!startTime) startTime = timestamp;
+            const progress = timestamp - startTime;
+            const progressPercentage = Math.min(progress / duration, 1);
+            const currentCount = Math.floor(progressPercentage * (end - start) + start);
+            setCount(currentCount);
+
+            if (progressPercentage < 1) {
+                requestAnimationFrame(step);
+            }
+        };
+
+        requestAnimationFrame(step);
+    }, [start, end, duration]);
+
+    return count;
+}
   const logos = [
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "Visutate" },
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "Zome" },
@@ -23,11 +47,21 @@ const App = () => {
   ];
 
   const stats = [
-    { value: "11+", label: "Years of Experience" },
-    { value: "25+", label: "Countries Served" },
-    { value: "250+", label: "Tech Enthusiasts" },
-    { value: "1000+", label: "Products Delivered" },
+    // { value: "11+", label: "Years of Experience" },
+    // { value: "25+", label: "Countries Served" },
+    // { value: "250+", label: "Tech Enthusiasts" },
+    // { value: "1000+", label: "Products Delivered" },
   ];
+
+  const count1 = useCountUp(250, 11, 2000);
+  const count2 = useCountUp(250, 25, 2000);
+  const count3 = useCountUp(0, 250, 2000);
+  const count4 = useCountUp(250, 300, 2000);
+
+  stats.push({value:count1,label:"Years of Experience"})
+  stats.push({value:count2,label:"Countries Served"})
+  stats.push({value:count3,label:"Tech Enthusiasts"})
+  stats.push({value:count4,label:"Products Delivered"}) 
 
 
   const steps = [
@@ -75,7 +109,7 @@ const App = () => {
     },
   ];
 
-  const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
+  const gifUrl = "https://media1.tenor.com/m/YPPkSW-NQY4AAAAd/equitable-marketing-equitable-marketing-llc.gif";
   const cardData = [
     {
       image: "/images/p2.png",
@@ -108,6 +142,7 @@ const App = () => {
         <DProcess steps={steps} 
         title2="Our Digital Marketing Process"/>
       </div>
+
       <div className="block lg:hidden">
         <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
         <DProcessmv

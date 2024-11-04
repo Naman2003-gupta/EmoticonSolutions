@@ -3,7 +3,7 @@ import Button from './buttons/button';
 
 const UIUXBanner = ({ buttonText, onButtonClick }) => {
   return (
-    <div className='px-20'>
+    <div className='px-[8vw] md:px-[5vw]'>
     <div className="bg-[#0E0E2C] text-white flex flex-col md:flex-row  items-center justify-between p-6 rounded-lg">
       <div className="max-w-lg">
         <h1 className="text-4xl font-bold mb-4">

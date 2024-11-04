@@ -17,11 +17,10 @@ const DropDown = () => {
     timeoutId = setTimeout(()=>{
     setIsOpen(false);
    },500)
-  
   };
 
   return (
-    <div className="flex justify-center">
+    <div className="flex justify-center z-50">
       <div 
         className="relative inline-block"
         onMouseEnter={handleMouseEnter}

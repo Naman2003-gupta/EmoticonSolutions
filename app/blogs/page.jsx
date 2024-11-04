@@ -110,7 +110,10 @@ const page = () => {
         </div>
 
         <div className='flex justify-center mt-10'>
-          <Button title={'Explore more...'} />
+          {/* <Button 
+          name='Explore more...' 
+          size="py-2 px-4 text-lg"
+          /> */}
         </div>
       </div>
     </div>

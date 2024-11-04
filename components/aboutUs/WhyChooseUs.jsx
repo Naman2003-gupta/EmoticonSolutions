@@ -35,9 +35,9 @@ function WhyChooseUs({sectionData}) {
         className={`w-full rounded-3xl py-4 px-6 flex gap-4 bg-gray-200 text-black hover:bg-[#FFAB00] hover:text-white transition duration-300 transform ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
         style={{ transition: 'opacity 0.6s ease-out, transform 0.6s ease-out' }}
       >
-        <div className="w-12 sm:w-1/12">
+        <div className="w-12 sm:w-1/12 sm:pt-[1vw] lg:pt-[0.6vw]">
           <img
-            src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2022/12/Group-390796.svg"
+            src="/images/tick.png"
             className="h-auto w-full object-cover rounded-full"
             alt="Feature Icon"
           />
