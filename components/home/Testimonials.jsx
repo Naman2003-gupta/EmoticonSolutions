@@ -101,13 +101,22 @@ const Testimonials = () => {
     });
   }, [activeIndex]);
 
+  // Auto-play functionality
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveIndex((prevIndex) => (prevIndex + 1) % testimonials.length);
+    }, 3000); // Change the interval time as needed
+
+    return () => clearInterval(interval); // Clean up the interval on unmount
+  }, []);
+
   return (
     <div className="w-full flex flex-col items-center justify-center pt-16 pb-10">
       <ul className="relative flex justify-center w-[60vw] h-[40vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300 cursor-pointer">
         {testimonials.map((item, index) => (
           <li
             key={item.id}
-            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[31vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300"
+            className="absolute flex flex-col items-center justify-center rounded-lg shadow-md w-[31vw] md:w-[45%] lg:w-[40%] h-full p-6 text-white text-xl transition-transform duration-300 cursor-pointer"
             style={{
               background: `linear-gradient(45deg, ${
                 item.id % 2 === 0 ? "#fdbb2d" : "#22c1c3"

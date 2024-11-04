@@ -47,28 +47,27 @@ const Animation = () => {
 
   return (
     <div>
-        {/* <h1 className="text-4xl font-bold text-center mb-8">Technologies We Use</h1> */}
-        <h1 className="text-4xl font-bold text-center mb-8">Who We Work For</h1>
-    <div className="overflow-hidden w-screen">
+        <h1 className="text-4xl font-bold text-center mb-8">Technologies We Use</h1>
+          <div className="overflow-hidden w-screen">
       <motion.div
         className="flex"
         variants={slideVariantsLeft}
         animate="animate"
       >
         <div className="flex gap-3  w-[15%] h-14 sm:h-32 md:h-40 lg:h-48 xl:h-56">
-        <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="Carousal 1" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Gardein.png" alt="Carousal 2" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/cgi.png" alt="Carousel 3" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/KOTN.png" alt="carousel 4" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Michaels.png" alt="carousel 5" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_3.svg" alt="Carousal 6" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/oakfort.png" alt="Carousal 7" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_4.svg" alt="Carousal 8" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="Carousal 9" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/animl.svg" alt="Carousal 10" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Telus.png" alt="Carousal 11" />
-          <img className="flex-shrink-0 w-full h-full" src="images/DanDPak.png" alt="Carousal 12" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/KOTN.png" alt="Carousal 13" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/figma.png" alt="1" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/react.png" alt="2" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Python.png" alt="3" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/node-js.png" alt="4" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/next.png" alt="5" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mysql.png" alt="6" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mui.png" alt="7" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mongodb.png" alt="8" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/js.png" alt="9" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/html.png" alt="10" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Firebase.png" alt="11" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/express.png" alt="12" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/css.png" alt="13" />
 
 
 
@@ -81,18 +80,18 @@ const Animation = () => {
         animate="animate"
       >
         <div className="flex gap-3  w-[15%] h-14 sm:h-32 md:h-40 lg:h-48 xl:h-56">
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="carouse l " />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/animl.svg" alt="carousel 2" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/cgi.png" alt="carousel 3" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/KOTN.png" alt="carousel 4" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Michaels.png" alt="carousel 5" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Gardein.png" alt="carousel 6" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/oakfort.png" alt="carousel 7" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/DanDPak.png" alt="carousel 8" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/cure.svg" alt="carousel 9" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_3.svg" alt="carousel 10" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Telus.png" alt="carousel 11" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_4.svg" alt="carousel 12" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/reat.png" alt="carouse l " />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/figma.png" alt="carousel 2" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/js.png" alt="carousel 3" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mysql.png" alt="carousel 4" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/next.png" alt="carousel 5" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Python.png" alt="carousel 6" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/node-js.png" alt="carousel 7" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mui.png" alt="carousel 8" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/express.png" alt="carousel 9" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/html.png" alt="carousel 10" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/css.png" alt="carousel 11" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Firebase.png" alt="carousel 12" />
 
         </div>
       </motion.div>
@@ -103,19 +102,19 @@ const Animation = () => {
         animate="animate"
       >
         <div className="flex gap-3 w-[15%] h-14 sm:h-32 md:h-40 lg:h-48 xl:h-56">
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="carousel 1" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="carousel 2" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/animl.svg" alt="carousel 3" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/Telus.png" alt="carousel 4" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/cure.svg" alt="carousel 5" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/expoeats.svg" alt="carousel 6" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_3.svg" alt="carousel 7" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_4.svg" alt="carousel 8" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/cgi.png" alt="carousel 9" />
-          <img className="flex-shrink-0 w-full h-full" src="images/DanDPak.png" alt="carousel 10" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_4.svg" alt="carousel 11" />
-          <img className="flex-shrink-0 w-full h-full" src="/images/KOTN.png" alt="carousel 12" />
-          <img className="flex-shrink-0 w-full h-full" src="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/www.apptunix.com/wp-content/uploads/2023/09/3rd_9.svg" alt="carousel 13" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/html.png" alt="carousel 1" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/css.png" alt="carousel 2" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/express.png" alt="carousel 3" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/figma.png" alt="carousel 4" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Firebase.png" alt="carousel 5" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/js.png" alt="carousel 6" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mongodb.png" alt="carousel 7" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mui.png" alt="carousel 8" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/mysql.png" alt="carousel 9" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/next.png" alt="carousel 10" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/node-js.png" alt="carousel 11" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/Python.png" alt="carousel 12" />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/react.png" alt="carousel 13" />
           
           
         </div>

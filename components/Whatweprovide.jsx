@@ -48,7 +48,7 @@ const WebDesignExperience = ({
           </p>
         </div>
 
-        <ul className="mt-6 space-y-4 text-gray-700">
+        <ul className="mt-6 text-gray-700">
           <li className="flex items-start">
             <span className="mr-2 text-xl">◉</span>
             <span>{description}</span>
