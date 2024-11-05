@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-[#b4d6f3] via-[#1993B3] to-[#1993B3]  px-4">
+    <footer className="bg-gradient-to-r from-[#cce4f8] via-[#79a3ae] to-[#14a9ce]  px-4">
       <div className="max-w-screen-xl px-4 py-16 mx-auto sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="flex flex-col items-center justify-center lg:items-center">
@@ -14,26 +14,62 @@ const Footer = () => {
               <Image
                 src={logo}
                 layout="cover"
-                width={200}
-                height={100}
+                width={300}
+                height={150}
                 className="object-contain cursor-pointer"
                 alt="logo"
               />
             </div>
-            <a href="https://designrush.com" target="_blank" rel="noopener noreferrer">
-              <div className="w-full max-w-xs lg:max-w-sm flex items-center justify-center py-2 2xl:py-6">
-                <Image
-                  src="/images/DesignRush.png"
-                  width={100}
-                  height={50}
-                  className="object-contain"
-                  alt="logo"
-                />
-              </div>
-            </a>
-            <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[1.5vh] md:text-[1.5vw] lg:text-[1.1vw] text-gray-600 text-center">
-              Web Development Agency
-            </p>
+
+            {/* our partners section */}
+            <h2 className='text-[#323131] font-medium text-[3vh] md:text-[2vw] lg:text-[2.5vw]'>Our Partners</h2>
+
+            <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-2 text-gray-600 justify-center lg:justify-center">
+              <a href="https://www.goodfirms.co/" target="_blank" rel="noopener noreferrer">
+                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                  <img
+                    src="/images/goodfirm.png"
+                    className="w-full h-full object-cover"
+                    alt="Goodfirms logo"
+                  />
+                </div>
+              </a>
+              <a href="https://designrush.com" target="_blank" rel="noopener noreferrer">
+                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                  <img
+                    src="/images/DesignRush.png"
+                    className=" h-full object-cover"
+                    alt="DesignRush logo"
+                  />
+                </div>
+              </a>
+              <a href="https://clutch.co/" target="_blank" rel="noopener noreferrer">
+                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                  <img
+                    src="/images/clutchlogo.png"
+                    className=" h-full object-cover"
+                    alt="Clutch logo"
+                  />
+                </div>
+              </a>
+              <a href="https://reputedfirms.com/" target="_blank" rel="noopener noreferrer">
+                <div className="w-[70px] h-[70px] flex items-center justify-center overflow-hidden">
+                  <img
+                    src="/images/reputedfirm.png"
+                    className="h-[80%] object-cover"
+                    alt="ReputedFirms logo"
+                  />
+                </div>
+              </a>
+            </div>
+
+            <div>
+              <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[2vh] md:text-[2vw] lg:text-[1.3vw] text-gray-600 text-center">
+                Web Development Agency
+              </p>
+            </div>
+
+            {/* grid */}
             <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-6 text-gray-600 justify-center lg:justify-center">
               <a className="hover:opacity-75" href="https://www.upwork.com/agencies/1313646839979933696/" target="_blank" rel="noreferrer">
                 <span className="sr-only"> Upwork </span>
