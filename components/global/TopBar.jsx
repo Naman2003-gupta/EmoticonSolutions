@@ -27,7 +27,18 @@ const Topbar = () => (
 <div className='w-1/2  flex justify-end text-[0.7rem] sm:text-sm'>
 <div className='flex  gap-2 justify-end w-4/5 '>
 <span><FaPhoneAlt className="text-blue-500  mt-[2px] " /></span>
-<span className=''>+91 977972776 ,  Kreativantech@gmail.com</span>
+<span className=''>
+  <a href="tel:+01832914782" style={{ textDecoration: 'none', color: 'inherit', marginRight: '1px' }}>
+    0183-2914782
+  </a>
+  ,
+  <span style={{ marginLeft: '1px' }}>
+    <a href="mailto:solutionsemoticon@gmail.com" style={{ textDecoration: 'none', color: 'inherit' }}>
+      solutionsemoticon@gmail.com
+    </a>
+  </span>
+</span>
+
 
 
 

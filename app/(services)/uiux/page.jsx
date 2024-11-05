@@ -111,7 +111,7 @@ const App = () => {
     },
   ];
 
-  const gifUrl = "https://media.giphy.com/media/3o7aD5tv1ogNBtDhDi/giphy.gif";
+  const gifUrl = "/images/uiux.gif";
   const cardData = [
     {
       image: "/images/p3.png",
@@ -138,7 +138,7 @@ Development Services"
 crafting visually engaging and user-friendly interfaces that
 leave a lasting impression."
         buttonText="Schedule a Free Consultation"
-        gifUrl="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjZiZ2htbml5aGwxdXkzOG9jZWR0dTRyZXE0cmVyZ2QydWYwbWZ0OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4tnhW4SZOPqmIf9Avt/giphy.webp"
+        gifUrl="/images/uiux.gif"
         logos={logos}
         stats={stats}
       />

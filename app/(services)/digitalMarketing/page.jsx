@@ -109,7 +109,7 @@ const App = () => {
     },
   ];
 
-  const gifUrl = "https://media1.tenor.com/m/YPPkSW-NQY4AAAAd/equitable-marketing-equitable-marketing-llc.gif";
+  const gifUrl = "/images/digital.gif";
   const cardData = [
     {
       image: "/images/p2.png",

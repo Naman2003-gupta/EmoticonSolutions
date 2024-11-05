@@ -86,7 +86,7 @@ const Hero = () => {
           <div className="bg-[#ffab00] p-2 rounded-full">
             <FaCheck className="w-4 h-4 text-white" />
           </div>
-          <p className="text-lg font-semibold">Web Development Agency</p>
+          <p className="text-lg font-semibold">Mobile App Development Agency</p>
         </div>
 
   
@@ -96,7 +96,7 @@ const Hero = () => {
 
   
         <p className="mt-4 text-[3vw] md:text-[1.5vw] leading-relaxed">
-        At our web development agency, we specialize in creating custom websites and apps that are fast, responsive, and visually stunning. We focus on delivering seamless user experiences and scalable solutions tailored to your business needs.
+        At our Mobile App development agency, we specialize in creating custom websites and apps that are fast, responsive, and visually stunning. We focus on delivering seamless user experiences and scalable solutions tailored to your business needs.
         </p>
 
         <div className="w-full md:w-1/2">

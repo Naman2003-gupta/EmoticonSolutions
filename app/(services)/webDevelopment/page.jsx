@@ -137,7 +137,7 @@ web application development services that cater to your
 specific needs."
         buttonText="Get Your Custom Web Project !"
 
-        gifUrl="https://media.tenor.com/BNdrdkM3wJkAAAAM/webmaster-website.gif"
+        gifUrl="/images/webdevelopment.gif"
         logos={logos}
         stats={stats}
       />

@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-[#cce4f8] via-[#79a3ae] to-[#14a9ce]  px-4">
+    <footer className="bg-gradient-to-r from-[#cce4f8] via-[#8cd4e6] to-[#14a9ce]  px-4">
       <div className="max-w-screen-xl px-4 py-16 mx-auto sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div className="flex flex-col items-center justify-center lg:items-center">
@@ -65,7 +65,7 @@ const Footer = () => {
 
             <div>
               <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[2vh] md:text-[2vw] lg:text-[1.3vw] text-gray-600 text-center">
-                Web Development Agency
+                Mobile App Development Agency
               </p>
             </div>
 
