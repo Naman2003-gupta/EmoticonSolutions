@@ -80,7 +80,7 @@ const Animation = () => {
         animate="animate"
       >
         <div className="flex gap-3  w-[15%] h-14 sm:h-32 md:h-40 lg:h-48 xl:h-56">
-          <img className="flex-shrink-0 w-full h-full" src="/techimg/reat.png" alt="carouse l " />
+          <img className="flex-shrink-0 w-full h-full" src="/techimg/react.png" alt="carouse l " />
           <img className="flex-shrink-0 w-full h-full" src="/techimg/figma.png" alt="carousel 2" />
           <img className="flex-shrink-0 w-full h-full" src="/techimg/js.png" alt="carousel 3" />
           <img className="flex-shrink-0 w-full h-full" src="/techimg/mysql.png" alt="carousel 4" />

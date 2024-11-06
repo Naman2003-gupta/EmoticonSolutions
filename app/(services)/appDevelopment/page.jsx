@@ -163,7 +163,7 @@ Development Company"
           buttonText="Boost Your Customer Experience"
           facts="You have just 10 seconds before an average consumer forms an opinion about your brand."
           description="We employ built-in security safeguards to protect the clients' information and never disclose their original ideas."
-          imageUrl="https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190524/discoverey.png"
+          imageUrl="/images/dataprotection.jpg"
         />;
         </div>
         

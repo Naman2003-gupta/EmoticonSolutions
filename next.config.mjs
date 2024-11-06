@@ -1,9 +1,7 @@
 // next.config.mjs
-const nextConfig = {
+export default {
   output: 'export',
   images: {
     unoptimized: true,
   },
 };
-
-export default nextConfig;
