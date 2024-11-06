@@ -111,7 +111,12 @@ const Testimonials = () => {
   }, []);
 
   return (
-    <div className="w-full flex flex-col items-center justify-center pt-16 pb-10">
+    <div className="w-full flex flex-col items-center justify-center pt-[3vw] pb-10">
+    <div  className="pb-[2vw]">
+      <h2 className="font-medium text-[3vh] md:text-[4vw]">
+      Words from Our <span className="text-[#ffab00]">Clients</span>
+      </h2>
+    </div>
       <ul className="relative flex justify-center w-[60vw] h-[40vh] md:h-[50vh] lg:h-[70vh] list-none perspective-300 cursor-pointer">
         {testimonials.map((item, index) => (
           <li

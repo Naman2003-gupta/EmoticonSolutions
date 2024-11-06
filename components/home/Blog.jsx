@@ -29,7 +29,12 @@ const Blog = () => {
 
     return (
         <div className="container mx-auto px-4 sm:px-6 py-10 h-full">
-            <h2 className="text-3xl font-bold text-center mb-8">FEATURED BLOG</h2>
+            <h2 className="text-3xl font-bold text-center mb-8"></h2>
+            <div className="text-center pb-[2vw]">
+                <h2 className="font-medium text-[3vh] md:text-[4vw] text-black">
+                Featured <span className="text-[#ffab00]">Blog</span>
+                </h2>
+            </div>
             <motion.div
                 className="flex flex-col md:flex-row gap-6"
                 initial="hidden"

@@ -24,7 +24,7 @@ const About = () => {
       const clientHeight = window.innerHeight; 
       const scrollTop = window.scrollY;
 
-      const offset = 1310; 
+      const offset = 1350; 
       const scrollPercent = ((scrollTop - offset) / (scrollHeight - clientHeight - offset)) * 400;
       const boundedScrollPercent = Math.max(0, Math.min(100, scrollPercent));
       const numCards = cardData.length;
@@ -52,7 +52,12 @@ const About = () => {
   }, [controls]);
 
   return (
-    <div className="text-white mt-20 relative">
+    <div className="text-white mt-[3vw] relative">
+        <div  className="pb-[2vw] text-center">
+      <h2 className="font-medium text-[3vh] md:text-[4vw] text-black">
+       What We <span className="text-[#ffab00]">Offer</span>
+      </h2>
+    </div>
       <div className="relative max-w-4xl mx-auto z-10">
         {/* For md and above */}
         <div className="hidden md:flex relative flex-col items-center">

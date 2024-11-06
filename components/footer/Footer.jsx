@@ -14,7 +14,7 @@ const Footer = () => {
               <Image
                 src={logo}
                 layout="cover"
-                width={300}
+                width={200}
                 height={150}
                 className="object-contain cursor-pointer"
                 alt="logo"
@@ -22,11 +22,11 @@ const Footer = () => {
             </div>
 
             {/* our partners section */}
-            <h2 className='text-[#323131] font-medium text-[3vh] md:text-[2vw] lg:text-[2.5vw]'>Our Partners</h2>
+            <h2 className='text-[#323131] font-medium text-[3vh] md:text-[2vw] lg:text-[1.8vw]'>Our Partners</h2>
 
             <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-2 text-gray-600 justify-center lg:justify-center">
               <a href="https://www.goodfirms.co/" target="_blank" rel="noopener noreferrer">
-                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                <div className="w-[40px] h-[45px] flex items-center justify-center overflow-hidden">
                   <img
                     src="/images/goodfirm.png"
                     className="w-full h-full object-cover"
@@ -35,7 +35,7 @@ const Footer = () => {
                 </div>
               </a>
               <a href="https://designrush.com" target="_blank" rel="noopener noreferrer">
-                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                <div className="w-[40px] h-[45px] flex items-center justify-center overflow-hidden">
                   <img
                     src="/images/DesignRush.png"
                     className=" h-full object-cover"
@@ -44,7 +44,7 @@ const Footer = () => {
                 </div>
               </a>
               <a href="https://clutch.co/" target="_blank" rel="noopener noreferrer">
-                <div className="w-[60px] h-[65px] flex items-center justify-center overflow-hidden">
+                <div className="w-[40px] h-[45px] flex items-center justify-center overflow-hidden">
                   <img
                     src="/images/clutchlogo.png"
                     className=" h-full object-cover"
@@ -53,7 +53,7 @@ const Footer = () => {
                 </div>
               </a>
               <a href="https://reputedfirms.com/" target="_blank" rel="noopener noreferrer">
-                <div className="w-[70px] h-[70px] flex items-center justify-center overflow-hidden">
+                <div className="w-[40px] h-[40px] flex items-center justify-center overflow-hidden">
                   <img
                     src="/images/reputedfirm.png"
                     className="h-[80%] object-cover"
@@ -62,12 +62,12 @@ const Footer = () => {
                 </div>
               </a>
             </div>
-
+{/* 
             <div>
               <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[2vh] md:text-[2vw] lg:text-[1.3vw] text-gray-600 text-center">
                 Mobile App Development Agency
               </p>
-            </div>
+            </div> */}
 
             {/* grid */}
             <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-6 text-gray-600 justify-center lg:justify-center">
@@ -85,7 +85,7 @@ const Footer = () => {
               </a>
             </div>
           </div>
-          <div className="grid grid-cols-1 gap-8 lg:col-span-2 sm:grid-cols-2 lg:grid-cols-4 mt-[3vw]">
+          <div className="grid grid-cols-2 gap-10 lg:col-span-2 sm:grid-cols-2 lg:grid-cols-4 mt-[1.5vw] text-center md:text-start">
             <div>
               <p className="font-medium text-[1.5vh] md:text-[1.3vw]">Company</p>
               <nav className="flex flex-col mt-4 space-y-2 text-[1.2vh] md:text-[1vw] text-gray-500">
@@ -123,7 +123,7 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <p className="mt-8 text-[1.3vw] text-gray-800 text-center">
+        <p className="mt-8 text-[2vh] md:text-[1.3vw] text-gray-800 text-center">
           © 2022-2024 Emoticon Solutions
         </p>
       </div>

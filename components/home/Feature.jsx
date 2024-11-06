@@ -6,28 +6,32 @@ const Feature = () => {
         {
             title: 'Quality',
             description: 'We aim to deliver high-quality products.',
-            image: 'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190533/On-Time-Delivery.png',
+            image: '/images/quality.jpg',
         },
         {
             title: 'Reliability',
             description: 'We are always dependable and consistent.',
-            image: 'https://cdn-hjokj.nitrocdn.com/xKvPrJeRKcMfBVHKpjbxbYMvqmxtHXge/assets/images/optimized/rev-0a84b58/d3l9a8mvoa6cl8.cloudfront.net/wp-content/uploads/2023/09/08190520/Agile-Development.png',
+            image: '/images/reliability.jpg',
         },
         {
             title: 'Flexibility',
             description: 'We adapt to meet our clients needs.',
-            image: 'https://images.pexels.com/photos/3862599/pexels-photo-3862599.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+            image: '/images/flexibility.jpg',
         },
         {
             title: 'Competence',
             description: 'Our team consists of highly skilled professionals.',
-            image: 'https://images.pexels.com/photos/3184289/pexels-photo-3184289.jpeg',
+            image: '/images/competence.jpg',
         },
     ];
 
     return (
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-10">
-            <h2 className="text-3xl font-bold text-center mb-8">FEATURES</h2>
+            <div className="pb-[2vw] text-center">
+                <h2 className="font-medium text-[3vh] md:text-[4vw] text-black">
+                    Our <span className="text-[#ffab00]">Strengths</span>
+                </h2>
+            </div>
             <motion.div
                 className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6"
                 initial="hidden"
