@@ -22,7 +22,7 @@ const Footer = () => {
             </div>
 
             {/* our partners section */}
-            <h2 className='text-[#323131] font-medium text-[3vh] md:text-[2vw] lg:text-[1.8vw]'>Our Partners</h2>
+            {/* <h2 className='text-[#323131] font-medium text-[3vh] md:text-[2vw] lg:text-[1.8vw]'>Our Partners</h2>
 
             <div className="flex pt-[1vw] md:pt-0 lg:pt-[0.5vw] space-x-2 text-gray-600 justify-center lg:justify-center">
               <a href="https://www.goodfirms.co/" target="_blank" rel="noopener noreferrer">
@@ -61,7 +61,7 @@ const Footer = () => {
                   />
                 </div>
               </a>
-            </div>
+            </div> */}
 {/* 
             <div>
               <p className="pt-[1vw] md:pt-0 lg:pt-[0.1vw] text-[2vh] md:text-[2vw] lg:text-[1.3vw] text-gray-600 text-center">

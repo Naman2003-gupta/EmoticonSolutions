@@ -13,6 +13,7 @@ const WhyChooseUs = lazy(() => import('../components/aboutUs/WhyChooseUs'));
 const ContactForm = lazy(() => import('../components/contactForm/ContactForm'));
 const Blog = lazy(() => import('../components/home/Blog'));
 const Feature = lazy(() => import('../components/home/Feature'));
+const OurPartner = lazy(() => import('../components/home/OurPartner'));
 
 const Spinner = () => {
   return (
@@ -59,6 +60,13 @@ const Page = () => {
     ],
   };
 
+  const images = [
+    '/images/DesignRush.png',
+    'images/goodfirm.png',
+    '/images/clutchlogo.png',
+    '/images/reputedfirms.png',
+  ];
+
   const handleClick = () => {
     router.push('/aboutUs');
   };
@@ -104,6 +112,10 @@ const Page = () => {
 
       <Suspense fallback={<CustomLoader />}>
         <WhyChooseUs sectionData={sectionData} />
+      </Suspense>
+
+      <Suspense fallback={<CustomLoader />}>
+      <OurPartner images={images} />
       </Suspense>
 
       <div className="py-8">
