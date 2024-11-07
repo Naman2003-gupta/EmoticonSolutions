@@ -28,7 +28,7 @@ const Blog = () => {
     ];
 
     return (
-        <div className="container mx-auto px-4 sm:px-6 py-10 h-full">
+        <div className="container mx-auto px-4 sm:px-6 py-8 h-full">
             <h2 className="text-3xl font-bold text-center mb-8"></h2>
             <div className="text-center pb-[2vw]">
                 <h2 className="font-medium text-[3vh] md:text-[4vw] text-black">

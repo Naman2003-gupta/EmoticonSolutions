@@ -60,12 +60,12 @@ const Page = () => {
     ],
   };
 
-  const images = [
-    '/images/DesignRush.png',
-    'images/goodfirm.png',
-    '/images/clutchlogo.png',
-    '/images/reputedfirms.png',
-  ];
+  // const images = [
+  //   '/images/DesignRush.png',
+  //   'images/goodfirm.png',
+  //   '/images/clutchlogo.png',
+  //   '/images/reputedfirms.png',
+  // ];
 
   const handleClick = () => {
     router.push('/aboutUs');
@@ -115,10 +115,11 @@ const Page = () => {
       </Suspense>
 
       <Suspense fallback={<CustomLoader />}>
-      <OurPartner images={images} />
+      {/* <OurPartner images={images} /> */}
+      <OurPartner/>
       </Suspense>
 
-      <div className="py-8">
+      <div className="py-4">
         <Suspense fallback={<CustomLoader />}>
           <Blog />
         </Suspense>
