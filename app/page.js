@@ -18,24 +18,22 @@ const OurPartner = lazy(() => import('../components/home/OurPartner'));
 const Spinner = () => {
   return (
     <div className="flex justify-center items-center h-24">
-      <div className="spinner w-12 h-12 rounded-full border-4 border-t-4 border-t-[#1992B2] border-[#ffab00] animate-spin"></div>
+      <div className="w-12 h-12 rounded-full border-4 animate-spin" 
+           style={{
+             borderColor: '#d4af37 transparent #6ae3ff transparent'
+           }}></div>
       <style jsx>{`
-        .spinner {
-          border-radius: 50%;
-          animation: spin 1s linear infinite;
-        }
-
         @keyframes spin {
           0% {
             transform: rotate(0deg);
-            border-color: #1992B2 transparent #1992B2 transparent;
+            border-color: #d4af37 transparent #d4af37 transparent;
           }
           50% {
-            border-color: #ffab00 transparent #ffab00 transparent;
+            border-color: #6ae3ff transparent #6ae3ff transparent;
           }
           100% {
             transform: rotate(360deg);
-            border-color: #1992B2 transparent #1992B2 transparent;
+            border-color: #d4af37 transparent #d4af37 transparent;
           }
         }
       `}</style>
@@ -60,19 +58,12 @@ const Page = () => {
     ],
   };
 
-  // const images = [
-  //   '/images/DesignRush.png',
-  //   'images/goodfirm.png',
-  //   '/images/clutchlogo.png',
-  //   '/images/reputedfirms.png',
-  // ];
-
   const handleClick = () => {
     router.push('/aboutUs');
   };
 
   return (
-    <div className="px-6 z-10 ">
+    <div className="px-6 z-10 bg-[#0a0b10]">
       <Suspense fallback={<CustomLoader />}>
         <Hero />
       </Suspense>
@@ -115,7 +106,6 @@ const Page = () => {
       </Suspense>
 
       <Suspense fallback={<CustomLoader />}>
-      {/* <OurPartner images={images} /> */}
       <OurPartner/>
       </Suspense>
 
@@ -125,12 +115,11 @@ const Page = () => {
         </Suspense>
       </div>
 
-      <div className='flex justify-center bg-white p-1'>
+      <div className='flex justify-center bg-[#0a0b10] p-1'>
         <Suspense fallback={<CustomLoader />}>
           <ContactForm />
         </Suspense>
       </div>
-
 
       <div className="py-8">
         <Suspense fallback={<CustomLoader />}>

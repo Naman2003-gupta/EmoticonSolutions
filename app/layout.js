@@ -1,18 +1,21 @@
-import localFont from "next/font/local";
+import { Inter, Playfair_Display } from 'next/font/google';
 import "./globals.css";
 import Header from "@/components/header/Header";
 import Footer from "@/components/footer/Footer";
 import ClientLoader from "@/components/ClientLoader";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
-  weight: "100 900",
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  weight: ['400', '500', '600', '700'],
+  display: 'swap',
 });
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
+
+const playfair = Playfair_Display({
+  subsets: ['latin'],
+  variable: '--font-playfair',
+  weight: ['400', '700', '900'],
+  display: 'swap',
 });
 
 export const metadata = {
@@ -23,10 +26,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      {/* <Head>
-        <link rel="icon" href="/svg/favicon.ico" sizes="any"/> 
-      </Head> */}
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body className={`${inter.variable} ${playfair.variable} antialiased bg-[#0a0b10] text-[#e5e7eb]`}>
         <ClientLoader>{children}</ClientLoader>
       </body>
     </html>

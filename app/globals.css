@@ -2,57 +2,80 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --gold: #d4af37;
+  --cyan: #6ae3ff;
+  --dark: #0a0b10;
+  --muted: #cbd5e1;
+  --text: #e5e7eb;
+  --particle: #9adfff;
+  --glass: rgba(255, 255, 255, 0.04);
+  
+  --gradient-brand: linear-gradient(90deg, var(--gold), var(--cyan));
+  --gradient-accent-line: linear-gradient(90deg, var(--gold), transparent 40%, var(--cyan) 60%, transparent);
+  --gradient-scroll: linear-gradient(180deg, rgba(212, 175, 55, 0.25), rgba(106, 227, 255, 0.18) 35%, transparent 75%);
+  --gradient-header: linear-gradient(180deg, rgba(10, 11, 16, 0.92), rgba(10, 11, 16, 0.75));
+}
+
+@layer base {
+  body {
+    background-color: var(--dark);
+    color: var(--text);
+  }
+}
 
 ::-webkit-scrollbar {
-  width: 0;
-  height: 0;
+  width: 8px;
+  height: 8px;
 }
 
-/* General scrollbar styling for other browsers */
-html, body {
-  scrollbar-width: none; /* For Firefox */
-  -ms-overflow-style: none;  /* For Internet Explorer and Edge */
+::-webkit-scrollbar-track {
+  background: var(--dark);
 }
 
-/* Hide scrollbar for the entire page but still allow scrolling */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--gold), var(--cyan));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--cyan), var(--gold));
+}
+
 html, body {
-  overflow: -moz-scrollbars-none; /* Firefox specific */
-  -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) var(--dark);
+  -webkit-overflow-scrolling: touch;
 }
 
 a {
   display: inline-block;
   text-decoration: none;
-  /* color: #1993B3; */
-  
-  font-family: sans-serif;
-  transition: transform 250ms ease-in-out; 
-  /* background-image: linear-gradient(90deg, rgb(66, 63, 63),rgb(66, 63, 63), #1993B3);  */
-  /* -webkit-background-clip: text; */
-  /* background-clip: text; */
-  /* color: white;  */
+  color: var(--cyan);
+  font-family: 'Inter', sans-serif;
+  transition: all 250ms ease-in-out;
+  position: relative;
 }
+
 a:after {
   display: block;
   content: '';
   width: inherit;
-
+  height: 2px;
+  background: var(--gradient-brand);
   transform: scaleX(0);
   transition: transform 250ms ease-in-out;
 }
 
+a:hover {
+  color: var(--gold);
+  font-weight: 600;
+}
 
 a:hover:after {
-  
-  transform: none;
-}
-a:hover {
-  color: white;
-  font-weight: 700;
+  transform: scaleX(1);
 }
 
-
-/* Animation origins */
 a.from-left:after {
   transform-origin: left;
 }
@@ -65,115 +88,143 @@ a.from-center:after {
   transform-origin: center;
 }
 
-/* Apply border animation only for these classes */
 a.from-left:hover:after,
 a.from-right:hover:after,
 a.from-center:hover:after {
   transform: scaleX(1);
-  border-bottom: solid 3px #F9A91B;
 }
 
+a:hover {
+  transform: scale(1.05);
+}
 
-/* Small zoom effect (default) */
-a:hover {
-  transform: scale(1.05); /* Small zoom by default */
-}
-a:hover {
-  transform: scale(1.05); /* Small zoom by default */
-}
-/* Medium zoom effect */
 a.zoom-medium:hover {
   transform: scale(1.1);
 }
 
-/* Large zoom effect */
 a.zoom-large:hover {
   transform: scale(1.2);
 }
 
-  
+.btn-one {
+  color: var(--dark);
+  background: var(--gradient-brand);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: 2px solid transparent;
+}
 
+.btn-one span {
+  transition: all 0.3s;
+  position: relative;
+  z-index: 2;
+}
 
-  .btn-one {
-    color: #FFF;
-    transition: all 0.3s;
-    position: relative;
-  }
-  .btn-one span {
-    transition: all 0.3s;
-  }
-  .btn-one::before {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
-    opacity: 0;
-    transition: all 0.3s;
-    border-top-width: 3px;
-    border-bottom-width: 3px;
-    border-top-style: solid;
-    border-bottom-style: solid;
-    border-top-color: #F8A917;
-    border-bottom-color: #1993B3;
-    transform: scale(0.1, 1);
-  }
-  .btn-one:hover span {
-    letter-spacing: 2px;
-    transform: scale(1.3);
-  }
-  .btn-one:hover {
-    letter-spacing: 2px;
-    transform: scale(1.1);
-  }
-  .btn-one:hover::before {
-    opacity: 1; 
-    transform: scale(1, 1); 
-  }
-  .btn-one::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
-    transition: all 0.3s;
-    background-color: rgba(255,255,255,0.1);
-   
-  }
-  .btn-one:hover::after {
-    opacity: 0; 
-    transform: scale(0.1, 1);
-  
-  }
+.btn-one::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+  transition: all 0.3s;
+  background: var(--dark);
+  border: 2px solid var(--gold);
+  transform: scale(0.9);
+}
 
+.btn-one:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+}
 
-  @layer utilities {
-    a{
-        @apply hover:text-gray-200 text-blacktext
-    }
+.btn-one:hover span {
+  color: var(--gold);
+  letter-spacing: 1.5px;
+}
 
-    .hover-primary{
-        @apply hover:bg-[#FEA618] bg-opacity-50 
-    }
-  }
-  .perspective-1000 {
-    perspective: 1000px;
-  }
-  
-  .transform-style-preserve-3d {
-    transform-style: preserve-3d;
-  }
-  
-  .backface-hidden {
-    backface-visibility: hidden;
-  }
-  
-  .rotate-y-180 {
-    transform: rotateY(180deg);
+.btn-one:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.btn-one::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  transition: all 0.3s;
+  background-color: var(--glass);
+}
+
+.btn-one:hover::after {
+  opacity: 0;
+  transform: scale(0.1, 1);
+}
+
+@layer utilities {
+  a {
+    @apply hover:text-[#d4af37] text-[#e5e7eb]
   }
 
+  .hover-primary {
+    @apply hover:bg-[#d4af37] bg-opacity-50
+  }
   
+  .text-gradient {
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.spinner {
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  border-color: var(--gold) transparent var(--cyan) transparent;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+    border-color: var(--gold) transparent var(--gold) transparent;
+  }
+  50% {
+    border-color: var(--cyan) transparent var(--cyan) transparent;
+  }
+  100% {
+    transform: rotate(360deg);
+    border-color: var(--gold) transparent var(--gold) transparent;
+  }
+}

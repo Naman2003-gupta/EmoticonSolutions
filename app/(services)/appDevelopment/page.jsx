@@ -44,12 +44,7 @@ const App = () => {
     { src: "https://img.freepik.com/free-vector/symetrical-business-logo_1025-939.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid", alt: "AR Anatomy" },
   ];
 
-  const stats = [
-    // { value: "11+", label: "Years of Experience" },
-    // { value: "25+", label: "Countries Served" },
-    // { value: "250+", label: "Tech Enthusiasts" },
-    // { value: "1000+", label: "Products Delivered" },
-  ];
+  const stats = [];
 
   const count1 = useCountUp(250, 11, 2000);
   const count2 = useCountUp(250, 25, 2000);
@@ -65,43 +60,43 @@ const App = () => {
   const steps = [
     {
       stepNumber: 1,
-      icon: <FaBullhorn size={24} />,
+      icon: <FaBullhorn size={24} className="text-[#d4af37]" />,
       title: 'Cutting-Edge Digital Solutions',
       description: 'We manage your brands social media presence by creating engaging content, scheduling posts, and monitoring analytics to increase audience engagement.',
     },
     {
       stepNumber: 2,
-      icon: <FaSearch size={24} />,
+      icon: <FaSearch size={24} className="text-[#6ae3ff]" />,
       title: 'C-Suite Consultation',
       description: 'We enhance your online visibility through on-page and off-page SEO strategies, improving your sites ranking on search engines and driving organic traffic.',
     },
     {
       stepNumber: 3,
-      icon: <FaPenNib size={24} />,
+      icon: <FaPenNib size={24} className="text-[#d4af37]" />,
       title: 'Next-Gen Designs For Users',
       description: 'Our team crafts compelling content, including blog posts, videos, and infographics that resonate with your audience and build your brand authority.',
     },
     {
       stepNumber: 4,
-      icon: <FaEnvelope size={24} />,
+      icon: <FaEnvelope size={24} className="text-[#6ae3ff]" />,
       title: 'Mobile App Developers',
       description: 'We develop personalized email marketing campaigns that nurture leads, promote your services, and maintain communication with your customers.',
     },
     {
       stepNumber: 5,
-      icon: <FaChartLine size={24} />,
+      icon: <FaChartLine size={24} className="text-[#d4af37]" />,
       title: 'Quality Assurance & Testing',
       description: 'Our data-driven approach helps track performance metrics, providing insights into what works best and fine-tuning your digital marketing strategy accordingly.',
     },
     {
       stepNumber: 6,
-      icon: <FaUsers size={24} />,
+      icon: <FaUsers size={24} className="text-[#6ae3ff]" />,
       title: 'Agile methodology framework',
       description: 'We create paid advertising campaigns that target specific demographics and audiences, ensuring maximum ROI for your marketing spend.',
     },
     {
       stepNumber: 7,
-      icon: <FaLifeRing size={24} />,
+      icon: <FaLifeRing size={24} className="text-[#d4af37]" />,
       title: 'Secured NDA Agreements',
       description: 'We continuously monitor and optimize your marketing strategies to adapt to market trends and maintain a strong online presence for your business.',
     },
@@ -125,7 +120,7 @@ const App = () => {
 
 
   return (
-    <div>
+    <div className="bg-[#0a0b10]">
       <ServiceHeero
 
         title="Top Rated Mobile Application
@@ -145,12 +140,12 @@ Development Company"
       </div>
 
       <div className="block lg:hidden">
-        <h1 className="px-7 text-xl font-bold">Elevate User Experience with Emoticon</h1>
+        <h1 className="px-7 text-xl font-bold text-gradient">Elevate User Experience with Emoticon</h1>
         <DProcessmv
         />
       </div>
       
-      <div className="flex justify-center  items-center py-10 ">
+      <div className="flex justify-center items-center py-10">
     <Project
       cardData={cardData}
     />
@@ -211,7 +206,7 @@ Development Company"
           imageUrl="https://img.freepik.com/free-vector/smartwatches-mobile-apps-development-abstract-concept-illustration_335657-3857.jpg?uid=R162705907&ga=GA1.1.905242864.1725963012&semt=ais_hybrid"
         />;
         </div>
-        <div className="bg-gray-500 p-2">
+        <div className="bg-[#0a0b10] p-2">
         <WhatWeOffer />
         <CardsEvent />
         </div>
@@ -222,6 +217,3 @@ Development Company"
 };
 
 export default App;
-
-
-
